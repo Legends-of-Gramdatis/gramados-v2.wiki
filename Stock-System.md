@@ -21,7 +21,7 @@ Several key factors determine how item prices evolve within the Gramados stock m
 - Conversely, frequent sales will lower the price of the item due to higher availability.
 
 #### **B. Quantity Sold**
-- Each item has a **quantity factor**, usually ranging between 70 and 200 items. The price decreases for every batch of items sold that exceeds this factor. For instance, if you sell a large amount of an item, the price will drop accordingly.
+- Each item has a **quantity factor**, usually ranging between 100 and 300 items. The price decreases for every batch of items sold that exceeds this factor. For instance, if you sell a large amount of an item, the price will drop accordingly.
   
 #### **C. Price Evolution Factor**
 - The **Price Evolution Factor** controls how much a stock price changes with every sale or over time. When items are sold, this factor decreases their price relative to the quantity sold. Items left unsold for long periods will experience price increases.
