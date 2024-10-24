@@ -1,57 +1,88 @@
-### The History of Farmiston and Rivetshore: From Lords to Revolutionaries
+## **Gramados Server Lore**
 
-**Farmiston** and **Rivetshore** have a long, turbulent history that has shaped the politics and economy of these islands within the Gramados archipelago. Once independent regions ruled by different aristocratic families, their histories are marked by conquest, rebellion, revolution, and eventual independence. Here's the tale of how these two islands became intertwined under the banner of the **Realm of Verdonis**, and how their story unfolded through the centuries.
+### **Welcome to Gramados**
+Step into an immersive, role-playing experience set in the Gramados Archipelago, a meticulously crafted world filled with lore, history, and dynamic interactions. Explore pre-built towns, engage in a vibrant economy, and uncover the hidden stories of each island.
 
----
-
-### **The 16th Century: The Realm of Verdonis and the Conquest of Rivetshore**
-
-In the 16th century, **Farmiston**, known for its vast, fertile fields, was ruled by the powerful and feared **Lord Mathis Vernis**. Mathis was a ruthless leader who governed his land with an iron fist, using any means necessary to maintain his power. While the people of Farmiston suffered under heavy taxes and oppressive rule, Mathis set his sights on expanding his territory. His goal was to take control of the neighboring **Rivetshore Island**, which, at the time, was also fertile land, ripe for agricultural development.
-
-After a series of brutal, bloody battles, Lord Vernis successfully conquered Rivetshore, uniting the two islands under the banner of the **Realm of Verdonis**. This new realm, encompassing Farmiston and Rivetshore, represented a significant power shift in the region. To secure his hold on the islands, Vernis installed his loyal military commander, **Ulric Durnell**, as governor of Rivetshore. Although the islands were now united, the people of Rivetshore resented their new rulers and the heavy taxation imposed upon them.
-
-Vernis’ wife, **Lady Elira Vernis**, played a key role in stabilizing the internal politics of the realm. Known for her sharp diplomatic skills, she worked behind the scenes to ensure the union between the two islands remained strong. Despite their efforts, tension between the aristocracy and the people of both islands simmered, setting the stage for future conflicts.
+### **Key Features of the World**
+- **Pre-Built World**: Interact with a fully designed world featuring detailed towns, industries, and landscapes.
+- **Dynamic Economy**: Manage businesses, farms, or factories while keeping an eye on the ever-changing stock market.
+- **Custom Quests and NPCs**: Explore quests that tie into the deep lore of each island, shaping your character’s story in Gramados.
 
 ---
 
-### **The 17th Century: The Grainfire Rebellion**
+## **Islands of Gramados**
 
-By the 17th century, the people of **Rivetshore** and **Farmiston** had had enough. The overtaxed and oppressed farmers and workers of both islands banded together, led by a charismatic farmer from Farmiston named **Galen "The Red" Varris**. His leadership sparked the **Grainfire Rebellion**, a mass uprising against the aristocracy and the legacy of Lord Vernis. The rebellion quickly grew in strength, with peasants and workers from across the islands uniting under the banner of freedom from tyranny.
+### **Gramados Island**
+The central hub of the archipelago, **Gramados Island** is home to Gramados City, a bustling metropolis and industrial zone. This island is the heart of the server, where players can interact with major businesses, government systems, and the economy. It serves as the political and economic center of the Gramados Archipelago.
 
-However, the rebellion’s initial success turned sour when, after overthrowing the established lords, a new leader emerged from the chaos: **Tobias Draegor**, a former revolutionary who seized power for himself. Draegor proclaimed himself the new Lord of Verdonis and established a regime that, while less oppressive than Vernis', still failed to live up to the promises of the rebellion. The people had traded one autocrat for another.
-
-**Tobias Draegor’s family** ruled for generations, maintaining power over the islands through a mixture of populism and military might. His daughter, **Katria Draegor**, is remembered for strengthening the Draegor dynasty and managing the delicate balance between appeasing the people and maintaining control.
-
----
-
-### **The 18th Century: Fort Harbenshire and the Rise of Defenses**
-
-Fearing invasion from neighboring islands still loyal to the monarchy, **Lord Marek Draegor**, a descendant of Tobias, commissioned the construction of **Fort Harbenshire** in the 18th century. This massive fortress, located on both **Farmiston** and **Rivetshore**, symbolized the Draegor family’s desire to solidify their power and protect the realm from external threats.
-
-Fort Harbenshire was designed by the renowned military architect **General Faelan Warrick**, whose strategic brilliance turned the fort into one of the most formidable defensive structures in the region. The fort’s construction marked a period of heightened tension between the **Realm of Verdonis** and the other islands of the Gramados archipelago, as aristocrats loyal to the king sought to bring Farmiston and Rivetshore back under royal control.
+**WIP** – Additional details about its historical significance and notable landmarks will be added soon.
 
 ---
 
-### **The 19th Century: Industrial Revolution and the Transformation of Rivetshore**
+### **Farmiston and Rivetshore: From Lords to Revolutionaries**
 
-As the industrial revolution swept across the world in the 19th century, **Rivetshore** underwent a dramatic transformation. Once fertile and green, the island’s landscape was irrevocably changed with the discovery of vast oil reserves. **Milosz Varek**, a wealthy industrialist from Rivetshore, spearheaded the island’s development into a hub of heavy industry. Oil rigs, refineries, and factories replaced the farmlands, and the once-agrarian economy shifted to oil production and manufacturing.
+#### **The 16th Century: The Conquest of Rivetshore**
+In the 16th century, **Lord Mathis Vernis**, a powerful ruler of **Farmiston Island**, conquered the fertile lands of neighboring **Rivetshore Island**, uniting both islands under the banner of the **Realm of Verdonis**. The conquest was bloody, and resentment among the people of Rivetshore grew as Lord Vernis imposed heavy taxes and oppressive rule.
 
-While Milosz profited immensely from this transformation, the environmental impact was devastating. His wife, **Annika Varek**, was a vocal advocate for workers' rights and sought to improve conditions for the laborers toiling in Rivetshore’s refineries and factories. Thanks to her efforts, the first labor reforms on the island were passed, though the damage to the environment remained irreversible.
+#### **The Grainfire Rebellion (17th Century)**
+By the 17th century, the people of Farmiston and Rivetshore united under the leadership of **Galen "The Red" Varris**, sparking the **Grainfire Rebellion**. The rebellion overthrew the ruling aristocracy, only to have a new autocrat, **Tobias Draegor**, seize power, creating a new regime that disappointed the people’s expectations for freedom.
+
+#### **The 18th Century: Fort Harbenshire**
+To secure their power, the ruling Draegor family commissioned **Fort Harbenshire**, a massive fortress on both Farmiston and Rivetshore. Designed by military architect **General Faelan Warrick**, the fort became a symbol of the Draegor dynasty's efforts to maintain control amidst external threats.
+
+#### **The 19th Century: Industrial Revolution**
+Rivetshore transformed during the industrial revolution, led by the discovery of oil. **Milosz Varek**, an industrialist, converted the once-agrarian island into a hub of heavy industry. Although his wife, **Annika Varek**, fought for workers’ rights, the environmental damage to the island was severe and irreversible.
+
+#### **The 20th Century: The Communist Regime**
+In the 20th century, **Marshal Kolya Teranin** led a revolution that established a communist regime on both Farmiston and Rivetshore. The regime nationalized industries, but strict control over daily life bred widespread discontent. The communist era ended in **1991** with a peaceful transition led by **Irina Volkov**, marking the independence of Farmiston and Rivetshore.
 
 ---
 
-### **The 20th Century: The Communist Regime and the Fall of Verdonis**
+### **Monsalac Island**
+**Monsalac Island** is a cold, mountainous island, known for its production of milk, kumis, and cheese. Historically, it served as a "buffer" between the more industrialized **Rivetshore** and **Farmiston** and the political center, **Gramados Island**. Despite its harsh climate, Monsalac became a retreat for nobles and bourgeoisie, particularly around the village of **Chaseals**, which still boasts beautiful 17th- and 18th-century mansions, remnants of a once-glorious era.
 
-The 20th century brought yet another radical shift to Farmiston and Rivetshore. Amidst the global wave of political revolutions, the islands fell under the control of a communist regime led by **Marshal Kolya Teranin**. Teranin, a fierce revolutionary, overthrew the Draegor dynasty and established a state that nationalized the islands' industries and farms. While the regime aimed to create equality, it instead imposed strict government control over all aspects of life, leading to widespread discontent.
-
-**General Pavel Korovin**, Teranin's second-in-command, was known for his brutal methods in maintaining order. His harsh rule kept the regime in power but bred resentment among the people.
-
-The communist era ended in **1991** when **Irina Volkov**, a pragmatic political leader, brokered a peaceful transition of power. After the fall of communism, **Farmiston** and **Rivetshore** declared independence, becoming separate but cooperative islands once again. The two islands abandoned their shared communist past and began rebuilding their economies, with Rivetshore maintaining its focus on industry, while Farmiston returned to its agricultural roots.
+**WIP** – More details on Monsalac’s role in regional politics will be added soon.
 
 ---
 
-### **Legacy of the Realm of Verdonis**
+### **Greenfield Island**
+A peaceful, rural island primarily focused on small farming and lumber work. It is a serene place compared to the bustling industrial zones on other islands, offering a simpler lifestyle for those who prefer working with their hands in agriculture or forestry.
 
-The story of **Farmiston** and **Rivetshore** is one of conquest, rebellion, revolution, and reinvention. From the tyrannical rule of **Lord Mathis Vernis** to the short-lived people's rebellion led by **Galen "The Red" Varris**, and finally, to the rise and fall of the communist regime, the history of these islands is a reflection of the larger struggles for power and control within the **Gramados** archipelago.
+**WIP** – Lore on historical figures and events on Greenfield Island is still in progress.
 
-Today, the remnants of this history can be seen in landmarks like **Fort Harbenshire**, a symbol of a bygone era of aristocratic rule, and in the oil refineries and industrial centers that still dominate Rivetshore’s landscape, a testament to the island’s transformation during the industrial revolution.
+---
+
+### **Allenis Island**
+The most luxurious island in the archipelago, **Allenis** specializes in wine and prime meat production. With its beautiful vineyards and elite estates, it attracts the wealthiest individuals from across Gramados. It’s known for lavish gatherings and trade in high-end goods.
+
+**WIP** – Historical and economic significance details are to be added.
+
+---
+
+### **Feldpard Island**
+**Feldpard** is a charming island with a strong focus on traditional industries like ceramics, farming, and glassware. Its economy relies on a blend of artisanal craftsmanship and agriculture, making it a cultural gem in the archipelago.
+
+**WIP** – More details about its cultural heritage and historical events are forthcoming.
+
+---
+
+## **Historical Timelines**
+
+### **The Rise of Verdonis and the Rule of Lord Mathis Vernis (16th Century)**
+The story of the Gramados Archipelago begins with **Lord Mathis Vernis**, who ruled with an iron fist, conquering **Rivetshore** and uniting it with **Farmiston** under the **Realm of Verdonis**. His wife, **Lady Elira Vernis**, was key to stabilizing this union, though the heavy taxation and oppression of the people led to long-lasting resentment.
+
+### **The Grainfire Rebellion and the Fall of the Aristocracy (17th Century)**
+The united islands eventually rebelled under **Galen "The Red" Varris**, but the aftermath of the rebellion led to the rise of the Draegor dynasty, who established a new regime and ruled through a mix of populism and force.
+
+### **Industrial Boom and Environmental Decline (19th Century)**
+The 19th century saw the transformation of **Rivetshore** into an industrial powerhouse, driven by **Milosz Varek** and the discovery of oil. While the industrial boom brought wealth, it also devastated the environment, and **Annika Varek’s** labor reforms offered little respite.
+
+### **The Communist Revolution and Independence (20th Century)**
+Under **Marshal Kolya Teranin**, Farmiston and Rivetshore embraced communism, only to revert back to independence in **1991**. The post-communist era saw the islands beginning to rebuild their identities, with **Rivetshore** continuing its industrial focus and **Farmiston** returning to agriculture.
+
+---
+
+## **Legacy of the Gramados Archipelago**
+From the tyrannical rule of **Lord Mathis Vernis** to the modern, post-communist era, the islands of Gramados have undergone revolutions, industrial transformations, and shifts in power. Today, the remnants of this rich history can still be seen in landmarks like **Fort Harbenshire** and the oil refineries of **Rivetshore**. Each island tells its own story, tied together by centuries of conflict, change, and resilience.
+
+**WIP** – This section will expand on the contemporary politics and dynamics between the islands.
