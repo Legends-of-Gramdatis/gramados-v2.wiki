@@ -24,7 +24,7 @@ Several key factors determine how item prices evolve within the Gramados stock m
 - Each item has a **quantity factor**, usually ranging between 100 and 300 items. The price decreases for every batch of items sold that exceeds this factor. For instance, if you sell a large amount of an item, the price will drop accordingly.
   
 #### **C. Price Evolution Factor**
-- The **Price Evolution Factor** controls how much a stock price changes with every sale or over time. When items are sold, this factor decreases their price relative to the quantity sold. Items left unsold for long periods will experience price increases.
+- The **Price Evolution Factor** controls how much a stock price changes with every sale (5%) or over time (0.5%). When items are sold, this factor decreases their price relative to the quantity sold. Items left unsold for long periods will experience price increases.
 
 #### **D. Variety Bonus**
 - Each region provides a **variety bonus** or malus, which is an extra incentive based on the diversity of items sold in a single delivery. This bonus affects the overall earnings of a sale.
