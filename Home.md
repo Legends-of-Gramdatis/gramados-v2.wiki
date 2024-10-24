@@ -52,6 +52,9 @@ Special thanks to:
 Enjoy your time on **Gramados**, where your choices define your legacy!
 
 ---
+I've added the new category for the stock system page. Here's the updated section:
+
+---
 
 ## **Additional Wiki Pages**
 
@@ -73,3 +76,10 @@ Interested in helping to shape Gramados? Builders are crucial in expanding and i
 The economy of Gramados is dynamic and offers a wide range of items and services for trade. Here’s a detailed price list for different items in **Grons** (the server’s currency):
 
 [Go to Price List](Gron-Shop)
+
+---
+
+### **4. Stock Market System**
+Learn how to participate in the custom **Stock Market** system on the Gramados server. You can sell items for Grons, track prices, and understand how the market functions.
+
+[Go to Stock System Guide](Stock-System)
