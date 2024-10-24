@@ -17,7 +17,7 @@ Welcome to the **Gramados Era** of the Legend of Gramdatis! This is your guide t
 ---
 
 ### **Getting Started**
-New to Gramados? Visit our [Website<!-- Getting Started Guide-->](http://legends-of-gramdatis.com/gramados.html) <!-- for server setup, mods required, and basic gameplay mechanics -->.
+New to Gramados? Visit our [Website<!-- Getting Started Guide-->](https://legends-of-gramdatis.com/gramados_era/) <!-- for server setup, mods required, and basic gameplay mechanics -->.
 
 ### **Contribute to the Server**
 Want to help build, suggest features, or report issues? Visit our [GitHub Repository](https://github.com/Legends-of-Gramdatis/gramados-v2) for CraftTweaker scripts, NPC setups, and more.
