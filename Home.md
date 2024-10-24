@@ -12,7 +12,7 @@ Welcome to the **Gramados Era** of the Legend of Gramdatis! This is your guide t
 - **Custom Economy:** Earn the in-game currency, **Grons**, by completing quests, jobs, and trading.
 - **Reputation & Progression:** Your actions influence your standing on the server. Will you be a notorious criminal or a celebrated entrepreneur?
 - **CraftTweaker and CustomNPCs Integration:** Experience custom content like tailored NPCs, market systems, dialogues, quests, and interactive events.
-- **Stock Market System:** Buy and sell shares using **Grons** through a custom stock market, linked to a live website via a Python script.
+- **Stock Market System:** Sell items for **Grons** through a custom stock market, linked to a live website via a Python script.
 
 ---
 
@@ -21,6 +21,24 @@ New to Gramados? Visit our [Website<!-- Getting Started Guide-->](https://legend
 
 ### **Contribute to the Server**
 Want to help build, suggest features, or report issues? Visit our [GitHub Repository](https://github.com/Legends-of-Gramdatis/gramados-v2) for CraftTweaker scripts, NPC setups, and more.
+
+---
+
+### **Scripts Overview**
+
+- **[Custom NPCs JS Scripts](https://github.com/Legends-of-Gramdatis/gramados-v2/tree/main/CustomNPCsJS)**:
+  - **In-Game Mechanics**: These scripts enhance the in-game experience with systems for managing **stock values**, creating a **wholesale market**, simulating **trucking routes**, and even generating **battle simulations**.
+  - **Core Features**:
+    - **Stock Market System**: Dynamic tracking and fluctuations of stock values that tie into the server’s economic gameplay.
+    - **Wholesale Market**: Manage prices and goods via wholesale NPCs, creating an evolving economy.
+    - **Trucking System**: Automated road generation for trucks to transport goods across islands.
+    - **Combat Simulations**: Host battles or events with fully scripted battle simulations.
+
+- **[Python Backend Scripts](https://github.com/Legends-of-Gramdatis/gramados-v2/tree/main/PythonScripts)**:
+  - **Backend Systems**: These scripts manage the backend functions of the server, including the generation of real-time **stock graphs** and other background processes.
+  - **Core Features**:
+    - **Stock Graph Generation**: The Python scripts generate visual representations of stock fluctuations, which are displayed on the server’s website.
+    - **Server Maintenance**: Handling automated backend tasks to ensure smooth server operations.
 
 ---
 
