@@ -26,10 +26,10 @@ Want to help build, suggest features, or report issues? Visit our [GitHub Reposi
 
 ### **Scripts Overview**
 
-- **[Custom NPCs JS Scripts](https://github.com/Legends-of-Gramdatis/gramados-v2/tree/main/CustomNPCsJS)**:
+- **[Custom NPCs JS Scripts](CustomNPCsJS)**:
   - **In-Game Mechanics**: These scripts enhance the in-game experience with systems for managing **stock values**, creating a **wholesale market**, simulating **trucking routes**, and even generating **battle simulations**, and much more.
 
-- **[Python Backend Scripts](https://github.com/Legends-of-Gramdatis/gramados-v2/tree/main/PythonScripts)**:
+- **[Python Backend Scripts](PythonScripts)**:
   - **Backend Systems**: These scripts manage the backend functions of the server, including the generation of real-time **stock graphs** and other background processes.
   - **Core Features**:
     - **Stock Graph Generation**: The Python scripts generate visual representations of stock fluctuations, which are displayed on the server’s website.
