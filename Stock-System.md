@@ -52,10 +52,7 @@ Stock prices are updated at specific moments: during **server restarts** and aft
 At every server restart (which occurs four times a day), the system updates all stock prices based on the time elapsed since the last sale. Items that haven’t been sold for a while will see a **price increase** due to scarcity, while frequently sold items may experience **price decreases**.
 
 #### **B. Item Sales**
-When a player sells items to the stock market, prices are recalculated based on:
-1. **Quantity Sold:** The more of an item you sell, the greater the price decrease.
-2. **Regional Variety Bonus:** Depending on the region’s preference for polyculture or monoculture, your earnings are adjusted accordingly. This factor applies to single deliveries at a time, so planning your sales strategy can significantly boost your profits.
-3. **Price Evolution Factor:** The system dynamically adjusts the prices based on the impact of your sale.
+When a player sells items to the stock market, prices are recalculated based on **Quantity Sold**. The more of an item you sell, the greater the price decrease.
 
 ---
 
@@ -64,41 +61,25 @@ When a player sells items to the stock market, prices are recalculated based on:
 Bulk sales allow you to move large quantities of items, but they will significantly impact the market price. Be mindful of how much you're selling at once, as the price will drop after large deliveries.
 
 #### **A. Wholesale Deliveries**
-When players sell crates full of items, the system processes these bulk deliveries and adjusts the price based on the **quantity factor**. For example, if the **quantity factor** of wheat is 150, selling more than 150 units will cause a noticeable price drop.
-
-#### **B. Monoculture vs Polyculture**
-For industries that value **monoculture** (like Farmiston), selling large quantities of a single item will maximize your profits. For industries that prefer **polyculture** (like Greenfield Farming), you’ll earn more by delivering a diverse range of products.
+When players sell crates full of items, the system processes these bulk deliveries and adjusts the price based on the **quantity factor**. For example, if the **quantity factor** of wheat is 1000, selling more than 1000 units will cause a noticeable price drop.
 
 ---
 
-### **5. Earnings Multiplier and Variety Bonus**
-
-When calculating your total earnings from a delivery, the system applies an **earnings multiplier** that can be influenced by the region’s **variety bonus**.
-
-- The **earnings multiplier** starts at a base value of 1 and increases based on the diversity of items sold in the same delivery.
-- In polyculture regions, having a variety of goods increases the multiplier, while in monoculture regions, focusing on one product will yield higher rewards.
-  
-For example, if you’re farming in **Greenfield** and deliver a mix of crops (like wheat, carrots, and potatoes), the variety bonus will boost your total earnings. Conversely, in **Farmiston**, selling a crate of just wheat will be more profitable than mixing in other products.
-
----
-
-### **6. Tips for Using the Stock Market**
+### **5. Tips for Using the Stock Market**
 
 Here are some strategies to maximize your profits and influence stock prices:
 
 - **Time Your Sales:** If an item hasn’t been sold in a while, its price will likely be higher due to scarcity. Hold onto goods and sell them when prices peak.
-- **Sell in Bulk for Price Manipulation:** If you want to lower the price of an item, sell it in large quantities to flood the market.
-- **Leverage Variety Bonuses:** In regions like Greenfield, aim to sell a variety of items at once to benefit from the variety bonus. In regions like Farmiston, focus on monoculture to maximize your gains.
-- **Understand Regional Preferences:** Always pay attention to whether the region prefers polyculture or monoculture. This can drastically affect your earnings.
+- **Understand Regional Preferences:** Always pay attention to whether the region prefers diversification or specialisation. This can drastically affect your earnings.
 
 ---
 
-### **7. Conclusion**
+### **6. Conclusion**
 
 The Gramados Stock Market is a robust system that rewards strategic selling. By understanding how time, sales volume, and regional effects influence prices, you can maximize your earnings and manipulate the market in your favor.
 
 ---
 
-### **8. Editing the Stock Value JSON**
+### **7. Editing the Stock Value JSON**
 
 For server admins or contributors, you can [learn how to edit the stock value JSON here](StockValueJSONEditing) to manually adjust stock prices, quantities, and region-specific bonuses. This guide provides detailed instructions on how to update the stock market data to maintain balance and fun for players.
