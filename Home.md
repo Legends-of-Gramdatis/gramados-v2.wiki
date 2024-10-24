@@ -1,7 +1,3 @@
-Here’s a rework of the **Home** page and the structure for the rest of your wiki:
-
----
-
 ## **Gramados Modded Minecraft Server Wiki**
 
 Welcome to the **Gramados Era** of the Legend of Gramdatis! This is your guide to the custom-crafted, role-playing Minecraft 1.12.2 modded server, where every decision you make shapes your experience. From exploring vibrant islands with diverse jobs to progressing in a dynamic economy, immerse yourself in a unique modern-world adventure!
