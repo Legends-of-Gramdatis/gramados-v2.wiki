@@ -17,7 +17,7 @@ Welcome to the **Gramados Era** of the Legend of Gramdatis. Dive into a modern, 
 
 ## Getting Started
 
-http://legends-of-gramdatis.com/gramados.html
+[Gramados Website](https://legends-of-gramdatis.com/gramados_era/modpack.html)
 
 ## Contribute
 
@@ -26,7 +26,7 @@ http://legends-of-gramdatis.com/gramados.html
 
 ## Community and Support
 
-- **Discord:** Join our Discord server to chat, get help, and collaborate with other players https://discord.gg/zcjyXxK.
+- **Discord:** Join our Discord server to chat, get help, and collaborate with other players [Discord](https://discord.gg/zcjyXxK).
 
 ## Rules and Guidelines
 
