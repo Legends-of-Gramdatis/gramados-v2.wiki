@@ -6,6 +6,7 @@ This page provides an overview of the various CustomNPCs JavaScript (JS) scripts
 
 ### **Lumberjack Job Rework**  
 This rework has been delayed due to the complexity and workload involved. While significant progress has been made, the system became overwhelming, leading to burnout. It will be revisited at a later time.
+[Script](https://github.com/Legends-of-Gramdatis/gramados-v2/blob/main/world/customnpcs/scripts/ecmascript/Gramados-Custom-NPCs-scripts/tree_generator.js)
 
 ### **Smartphone Script**  
 Development on the smartphone feature has been postponed as it was intended to support another system that cannot progress until an MTS (Minecraft Transport Simulator) update is released. The script will be revisited when it’s needed for future features.
