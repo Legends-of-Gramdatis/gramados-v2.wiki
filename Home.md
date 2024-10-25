@@ -48,11 +48,9 @@ Special thanks to:
 - **TheOddlySeagull** - Project Owner, CustomNPCs Script Developer, Modpack Creator, Builder, and Quests Developer.  
 - **cowboycosmic** – Builder, RP, and Quests Developer.
 - **Runon** – Old CustomNPCs Script Developer.
+- **Chat GPT** - very useful to organize and redact wikis, dialogues, and texts.
 
 Enjoy your time on **Gramados**, where your choices define your legacy!
-
----
-I've added the new category for the stock system page. Here's the updated section:
 
 ---
 
