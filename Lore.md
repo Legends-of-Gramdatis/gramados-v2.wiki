@@ -70,9 +70,86 @@ Known for its luxury and elegance, **Allenis Island** is a premier destination i
 ---
 
 ### **Feldpard Island**
-**Feldpard** combines traditional industries like ceramics, farming, and glasswork, making it a cultural gem of the archipelago. Its economy is driven by artisanal craftsmanship and agriculture, highlighting the island’s commitment to preserving its unique cultural heritage.
 
-**WIP** – More lore on historical events and notable figures will be added.
+#### **Overview**
+Feldpard, a northern island renowned for its mineral resources, is a land shaped by both prosperity and rivalry among five powerful noble houses. Its landscape is a blend of fertile plains, rich forests, and mineral-laden mountains that support thriving ceramic and glass industries. This abundance has fueled Feldpard’s economy while inspiring both peace and conflict among its inhabitants. Each region, governed by a noble house, possesses unique qualities and histories, contributing to the island’s enduring mystique and its place within Gramados’ lore.
+
+---
+
+#### **Noble Houses and Regions of Feldpard**
+
+1. **House Trilnor of Trilnat Region**
+   - **Lord**: Eryndor Trilnor
+   - **Specialties**: Known for craftsmanship and industry, including Trin Motors.
+   - **Key Locations**:
+     - **Trinmot Castle**: House Trilnor's seat and a symbol of industry.
+     - **Solace Beach**: A serene coastal retreat popular among Feldpard's citizens.
+
+2. **House Veledar of Alden Peaks**
+   - **Lady**: Ilyana Veledar, "The Crystal Keeper"
+   - **Specialties**: Guardians of Feldpard’s feldspar and silica mines; esteemed for crystal production.
+   - **Key Locations**:
+     - **Alden Peaks**: Mineral-rich mountains housing Feldpard’s renowned crystal glass.
+     - **Valley of Betrayal**: Site of the Battle of the Betrayed and a historical landmark.
+
+3. **House Drasor of Thalora Plains**
+   - **Lady**: Alayna Drasor, "The Harvest Warden"
+   - **Specialties**: Agricultural leadership and diplomacy.
+   - **Key Locations**:
+     - **Verdance Hall**: House Drasor’s residence at the heart of Feldpard’s most fertile land.
+     - **Peace Meadows**: Historic location of significant peace treaties among Feldpard’s houses.
+
+4. **House Carral of Rivermarch**
+   - **Lord**: Soren Carral, "The Cliffwarden"
+   - **Specialties**: Coastal defense and maritime control.
+   - **Key Locations**:
+     - **Widow’s Cliff**: Site of Lord Adamar Veledar’s execution and a symbol of justice.
+     - **Carral Keep**: The defensive stronghold of House Carral overlooking the coast.
+
+5. **House Krelmor of Southwatch**
+   - **Lord**: Calder Krelmor
+   - **Specialties**: Spiritual leadership and control of maritime trade.
+   - **Key Locations**:
+     - **Mount Krelmor**: Revered by the house as a place of pilgrimage.
+     - **Crystal Cove**: A sacred lagoon with reputed healing properties.
+     - **Highward Bay**: A bustling fishing harbor and trade hub.
+
+---
+
+#### **Historical Highlights**
+
+- **The Rise of Feldpard Crystal (1627)**: Discovered by Lord Edrin Veledar, feldspar and silica revolutionized the island’s economy, making House Veledar famous as the "Crystal Keepers."
+  
+- **The Tyranny and Downfall of Adamar Veledar (1723-1724)**: Known as “The Feared,” Lord Adamar’s ruthless rule ended when the united houses led by Lady Alayna Drasor defeated his forces at the Battle of the Betrayed. His death at Widow’s Cliff remains a significant cultural symbol.
+
+- **The Peace of the Three Bells (1821)**: Mediated by High Priestess Lira Eldwen, this pact between houses marked the end of longstanding conflicts, creating an era of cooperation celebrated annually at Verdance Hall.
+
+- **Modern Era and Industrialization (1940s)**: Trin Motors, founded by Seagull Trin in Trilnat, brought industry to the island, transforming Trilnat Village into an industrial center while honoring Feldpard’s traditional craftsmanship.
+
+---
+
+#### **Cultural Traditions**
+
+1. **Festival of the Fallen**: Held at Widow’s Cliff every August 3rd to commemorate the end of Adamar Veledar’s rule.
+2. **Crystal Keepers’ Market**: Summer market showcasing Feldpard’s crystals and glass, celebrating House Veledar’s mineral wealth.
+3. **Three Bells of Peace**: Annual ceremony marking the peace accord with bells ringing at Trinmot Castle, Carral Keep, and Verdance Hall.
+4. **Trilnat’s Founding Day**: Celebrates the founding of Trin Motors with parades and festivities in Trilnat.
+5. **Highward Pilgrimage**: Spring pilgrimage to Mount Krelmor and Crystal Cove, highlighting House Krelmor’s spiritual heritage.
+
+---
+
+#### **Notable Figures**
+
+1. **Lord Edrin Veledar**: The visionary behind Feldpard’s crystal industry.
+2. **Lord Adamar Veledar, The Feared**: The tyrant who sought control of Feldpard and met his end at Widow’s Cliff.
+3. **Lady Alayna Drasor**: The diplomat and military leader who defeated Adamar and fostered peace.
+4. **Seagull Trin**: Innovator and founder of Trin Motors, changing the face of Feldpard’s economy.
+5. **High Priestess Lira Eldwen**: Key figure in the Peace of the Three Bells, remembered for her role in uniting the island.
+
+---
+
+#### **Legacy of the Five Noble Houses**
+Each house has distinct legacies and symbols rooted in the island’s shared history, forged through resilience and unity. Today, they maintain relative peace, honoring annual events and cultural traditions that reinforce both their identities and their unity. The people of Feldpard, bound by heritage and wary of the costs of division, celebrate their shared resilience through enduring symbols, battles, and alliances, commemorating the island’s unique journey toward unity.
 
 ---
 
