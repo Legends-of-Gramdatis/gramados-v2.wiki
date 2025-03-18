@@ -1,85 +1,71 @@
 ## **Stock Market System Guide**
 
-The **Gramados Stock Market** is a dynamic economic system where players can sell items for the in-game currency, **Grons**, while influencing item prices through supply and demand. Prices fluctuate based on how frequently items are sold, how much time has passed since their last sale, and the variety of items being sold. This guide explains the mechanics of the stock market and how players can maximize their earnings by understanding the factors that affect it.
+The **Gramados Stock Market** is a dynamic economic system where players can sell items for the in-game currency, **Grons**, while influencing item prices through supply and demand. Prices fluctuate based on sales frequency, time since the last sale, and regional factors. This guide explains the mechanics of the stock market and how players can maximize their earnings.
 
 ### **1. Stock Market Overview**
 
-The stock market in Gramados consists of several regions, each with its own unique economic variables that affect item prices. These regions are governed by **Region Generals**, which determine how item prices behave based on regional traits.
+The stock market in Gramados consists of several regions, each with unique economic traits that affect item prices. These regions are governed by **Region Generals**, which define stock multipliers, flexibility, and variety bonuses.
 
-- **Regions:** Different islands or areas represent distinct markets, each with unique **stock multipliers**, **stock flexibility**, and **variety bonuses**.
-- **Stock Prices:** Every item in the stock market has a **current price** that fluctuates based on the number of sales, time since last sale, and regional factors.
-- **Reference Price:** This is the baseline value for each item. Prices fluctuate above or below this value depending on market activity.
+- **Regions:** Different areas represent distinct markets with unique economic settings.
+- **Stock Prices:** Prices fluctuate based on sales, time, and regional factors.
+- **Reference Price:** The baseline value for each item, with prices fluctuating above or below this value.
 
 ---
 
 ### **2. Factors Influencing Stock Prices**
 
-Several key factors determine how item prices evolve within the Gramados stock market:
-
 #### **A. Time Since Last Sale**
-- The system tracks the **last sale time** of every item. If significant time passes without an item being sold, its price will increase due to scarcity.
-- Conversely, frequent sales will lower the price of the item due to higher availability.
+- Prices increase for items not sold for a long time (scarcity).
+- Frequent sales decrease prices (abundance).
 
 #### **B. Quantity Sold**
-- Each item has a **quantity factor**, usually ranging between 100 and 300 items. The price decreases for every batch of items sold that exceeds this factor. For instance, if you sell a large amount of an item, the price will drop accordingly.
-  
+- Large sales reduce prices proportionally to the quantity sold.
+
 #### **C. Price Evolution Factor**
-- The **Price Evolution Factor** controls how much a stock price changes with every sale (5%) or over time (0.5%). When items are sold, this factor decreases their price relative to the quantity sold. Items left unsold for long periods will experience price increases.
+- Controls how much prices change with sales (e.g., 0.5% per sale) or over time.
 
 #### **D. Variety Bonus**
-- Each region provides a **variety bonus** or malus, which is an extra incentive based on the diversity of items sold in a single delivery. This bonus affects the overall earnings of a sale.
-  - **Polyculture (Bonus):** In some regions, such as the **Greenfield Farming Industry**, players are rewarded for selling a variety of goods at once. Selling a mix of crops will increase your total earnings due to the variety bonus.
-  - **Monoculture (Malus):** Other regions, like **Farmiston**, prefer monoculture, where selling large quantities of a single item is more profitable than a diverse delivery. For example, selling crates of only wheat will yield better rewards than a mixed crate of wheat and chicken.
-
-  The variety bonus only applies to **individual deliveries**. If you make multiple deliveries, each one is calculated separately. For instance, in **Farmiston**, if you sell one crate of wheat and then a separate crate of chicken, you will benefit more than if both crates contained a mix of wheat and chicken.
+- Selling diverse items in a single delivery may yield higher earnings in certain regions.
 
 #### **E. Random Market Fluctuations**
-- The stock market introduces randomness into the price changes to reflect real-world unpredictability. This randomness is influenced by whether the **current price** is above or below the **reference price**. When the price is lower than usual, there’s a higher chance for a price increase, and vice versa.
+- Prices may randomly increase or decrease to simulate market unpredictability.
 
 #### **F. Regional Effects**
-- Each region has **general economic conditions** that include:
-  - **Stock Multiplier:** A regional multiplier that directly affects the price of all items sold in that region.
-  - **Stock Flexibility:** This determines how sensitive the region’s stock market is to fluctuations in price, either softening or amplifying the changes caused by sales.
-  - **Variety Bonus:** As explained, this either incentivizes diversity in deliveries or rewards players for specializing in a single product, depending on the region.
+- Each region has unique multipliers and flexibility settings that influence price changes.
 
 ---
 
 ### **3. How Item Prices Are Updated**
 
-Stock prices are updated at specific moments: during **server restarts** and after **item sales**.
+Prices are updated during **server restarts** and after **item sales**.
 
 #### **A. Server Restarts**
-At every server restart (which occurs four times a day), the system updates all stock prices based on the time elapsed since the last sale. Items that haven’t been sold for a while will see a **price increase** due to scarcity, while frequently sold items may experience **price decreases**.
+- Updates all stock prices based on time elapsed since the last sale.
 
 #### **B. Item Sales**
-When a player sells items to the stock market, prices are recalculated based on **Quantity Sold**. The more of an item you sell, the greater the price decrease.
+- Recalculates prices based on the quantity sold and regional settings.
 
 ---
 
 ### **4. Selling Goods in Bulk**
 
-Bulk sales allow you to move large quantities of items, but they will significantly impact the market price. Be mindful of how much you're selling at once, as the price will drop after large deliveries.
-
-#### **A. Wholesale Deliveries**
-When players sell crates full of items, the system processes these bulk deliveries and adjusts the price based on the **quantity factor**. For example, if the **quantity factor** of wheat is 1000, selling more than 1000 units will cause a noticeable price drop.
+Bulk sales allow players to sell large quantities of items, significantly impacting market prices. Be mindful of how much you sell at once to avoid drastic price drops.
 
 ---
 
 ### **5. Tips for Using the Stock Market**
 
-Here are some strategies to maximize your profits and influence stock prices:
-
-- **Time Your Sales:** If an item hasn’t been sold in a while, its price will likely be higher due to scarcity. Hold onto goods and sell them when prices peak.
-- **Understand Regional Preferences:** Always pay attention to whether the region prefers diversification or specialisation. This can drastically affect your earnings.
+- **Time Your Sales:** Sell items when prices peak due to scarcity.
+- **Understand Regional Preferences:** Pay attention to whether a region rewards diversity or specialization.
 
 ---
 
 ### **6. Conclusion**
 
-The Gramados Stock Market is a robust system that rewards strategic selling. By understanding how time, sales volume, and regional effects influence prices, you can maximize your earnings and manipulate the market in your favor.
+The Gramados Stock Market rewards strategic selling. By understanding how time, sales volume, and regional effects influence prices, players can maximize their earnings and manipulate the market.
 
 ---
 
 ### **7. Editing the Stock Value JSON**
 
-For server admins or contributors, you can [learn how to edit the stock value JSON here](StockValueJSONEditing) to manually adjust stock prices, quantities, and region-specific bonuses. This guide provides detailed instructions on how to update the stock market data to maintain balance and fun for players.
+For server admins or contributors, you can [learn how to edit the stock value JSON here](StockValueJSONEditing) to manually adjust stock prices, quantities, and region-specific bonuses.
