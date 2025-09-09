@@ -22,6 +22,7 @@ For the vehicles that aren't listed, here are the prices:
 - UNU Wolf: 45000 g (+10k for each .50 Cal MMG)
 - UNU Amphibious Mule: 55000 g
 - UNU Burro: 98500 g
+- UNU Salmon: 50000 g (70000 g with military equipment)
 
 ## BTM Vehicles
 - BTM K400: 145000 g
