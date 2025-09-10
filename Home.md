@@ -5,10 +5,16 @@ Welcome to the **Gramados Era** of the Legend of Gramdatis! This is a custom-cra
 
 ---
 
-## Quick Links
-
-- **[Server Lore (Main World Story)](Lore)**  
-  Discover the history, stories, and worldbuilding that shape Gramados. Start here for the main narrative and setting.
+## Gramados' Islands
+Gramados is an archipelago of diverse islands, each with its own culture, economy, and geography. Key islands include:
+* **[Solterra](Island-Solterra)** – Spiritual heartland, tied to the myth of the Holy Seagull and the Six Winds.
+* **[Feldpard](Island-Feldpard)** – Rural industries, origin of Trin Motors.
+* **[Rivetshore](Island-Rivetshore)** – Industrial core
+* **[Farmiston](Island-Farmiston)** – Agricultural, peasant legacy, tied to Rivetshore.
+* **[Monsalac](Island-Monsalac)** – Alpine, isolated, known for dairy, rebellion, and cold governance.
+* **[Allenis](Island-Allenis)** – Hilly, fertile, source of meat and wine, culturally quiet.
+* **[Verdanite](Island-Verdanite)** – Bureaucratic center of excavation and geological control.
+* **[Gramados Island](Island-Gramados)** – The capital and seat of power, a mix of modernity and historic collapse (like Citrus Alley).
 
 ---
 
