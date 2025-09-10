@@ -35,7 +35,7 @@ Feldpard is a vast island located north of Monsalac and northeast of Rivetshore.
    - **Region Characteristics**: A hilly, coastal region known for its steep cliffs and defensive positioning. This area serves as a trade and travel route, with House Carral playing a crucial role in safeguarding Feldpard’s eastern coastline.
    - **Notable Locations**:
      - **Widow’s Cliff**: Named after the infamous execution of **Lord Adamar Veledar, The Feared**. In 1724, he was thrown from this cliff by decree of the allied lords, ending his violent rule and symbolizing justice on Feldpard.
-     - **Carral Keep**: The fortress of House Carral, strategically located near Widow’s Cliff, overlooking the eastern coast.
+     - **Carral Keep**: The fortress of House Carral, strategically located in the most central part of Rivermarch, overseeing the cliffs and sea routes.
 
 5. **Southwatch**  
    - **House Krelmor**
