@@ -1,13 +1,13 @@
 # 🏙️ Gramados City – Capital of the Country of Gramados
 
-## 🌄 General Presentation
+## General Presentation
 Gramados City is the capital and largest city of the country of Gramados, located on Gramados Island. It is a layered industrial metropolis with a unique architectural style, a patchwork of contrasting districts, and a history shaped by trade, disaster, and renewal. The city is known for its cast-iron, brick, and wood facades, and for its blend of elegance, decay, and urban energy.
 
 ---
 
-## 🏢 Districts
+## Districts
 
-### 🍊 Citrus Alley
+### Citrus Alley
 #### 📌 Overview
 
 Citrus Alley is a prestigious **northern coastal district** of Gramados City, located between the **Gramados Port** and the **western forest edge**. It was once the epicenter of the citrus farming and trading economy of Gramados Island, before suffering a devastating collapse. Today, Citrus Alley stands as a luxurious, pedestrian-friendly neighborhood that honors its past through historical preservation, citrus-themed commerce, and upscale tourism.
@@ -16,32 +16,32 @@ The area is best known for its deep historical roots, the tragedy of **The Citru
 
 #### 🧾 Historical Timeline
 
-##### 🌿 1600s–1800s – Origins in Agriculture
+##### 1600s–1800s – Origins in Agriculture
 
 * Settlers recognized the region’s fertile soil for **citrus farming**.
 * Trade routes developed, supported by nearby **Gramados Port**.
 * By the 1800s, Citrus Alley was a thriving citrus depot.
 
-##### 🏛️ 1850 – Construction of Citrus Hall
+##### 1850 – Construction of Citrus Hall
 
 * Built underground beneath a hill to preserve fruit.
 * Became the **largest storage and logistics structure** in Gramados.
 * Supported economic and community life in the district.
 
-##### ⚠️ 1890–1920 – Decline and Disaster
+##### 1890–1920 – Decline and Disaster
 
 * Global trade shifts and industrial focus reduce the citrus economy.
 * Citrus Hall deteriorates due to overuse and lack of maintenance.
 * **1920 – The Citrus Fall**: Citrus Hall collapses, killing over 70 workers.
 * Citrus trade collapses entirely.
 
-##### 🏗️ 1925–1930 – Rebuilding and Rebirth
+##### 1925–1930 – Rebuilding and Rebirth
 
 * Citrus Hall rebuilt on a smaller scale.
 * District redesigned for tourism, culture, and commerce.
 * Citrus-themed design aesthetics adopted widely.
 
-##### 🌇 1930s–Present – Cultural Hub
+##### 1930s–Present – Cultural Hub
 
 * Citrus Alley evolves into a **luxury district** with historic flair.
 * Hotels, restaurants, and shops cater to tourists and wealthy locals.
@@ -49,44 +49,28 @@ The area is best known for its deep historical roots, the tragedy of **The Citru
 
 #### 🗺️ Landmarks
 
-##### 🏛️ **Citrus Hall**
+##### **Citrus Hall**
 
 * Originally built in 1850 as an underground fruit vault.
 * Collapsed in 1920; rebuilt by 1930 as a multi-purpose hall.
 * Today: commercial hub, hosting citrus-themed markets and cafés.
 
-**Lore:**
-
-> The fruit no longer rests here — but its memory perfumes the stone.
-
-##### 🌳 **Plaza of Remembrance**
+##### **Plaza of Remembrance**
 
 * Public square dedicated to the 70+ victims of the 1920 collapse.
 * Flanked by citrus trees, memorial stones, and quiet seating.
 * Located at the main entrance to Citrus Hall.
 
-**Lore:**
-
-> The scent of orange blossoms returns each spring, as if to say: we remember.
-
-##### 🏨 **Seaside Hotels & Promenade**
+##### **Seaside Hotels & Promenade**
 
 * Series of restored 1930s luxury hotels facing the northern coastline.
 * Art deco and Gramadosian architecture dominate the seafront.
 * Promenade lined with citrus lamp posts and artisan kiosks.
 
-**Lore:**
-
-> A place where porters once hauled crates now hosts orchestras and wine tastings.
-
-##### 🍋 **Citrus Alley Shops**
+##### **Citrus Alley Shops**
 
 * Street-level boutiques specializing in citrus-based goods: perfumes, candies, crafts, and preserved fruits.
 * Iconic for their hand-painted signs and carved wooden storefronts.
-
-**Lore:**
-
-> The fruit is gone, but the flavor lingers in every corner.
 
 #### 🌿 Cultural Role
 
@@ -97,21 +81,21 @@ Citrus Alley plays a central role in Gramados City’s **identity and tourism ec
 * Home to a select group of wealthy residents.
 * Important pilgrimage site for those studying the history of Gramados agriculture and trade.
 
-### 🚧 Drabus Strip
+### Drabus Strip
 A decaying, working-class district, partially demolished for the airport. Characterized by brick-and-wood townhouses, industrial ambiance, and proximity to Gramados International Airport.
 
-### 🏛️ Minchaly Block
+### Minchaly Block
 A massive brutalist housing district for workers, now crime-ridden but under renovation. Known for its dense concrete blocks and underground black markets.
 
-### 🏢 City Center
+### City Center
 The institutional and financial core, with civic towers, government buildings, and the Royal Hospital.
 
-### 🏔️ Billionaire's Mount
+### Billionaire's Mount
 A northern hill district with private mansions, pools, and luxury estates overlooking the city and sea.
 
 ---
 
-## 🏛️ Town Hall & City Services
+## Town Hall & City Services
 - Town Hall: Located in City Center, houses the city administration.
 - Police Station: Main station in City Center, with smaller posts in each district.
 - Hospital: Royal Hospital in City Center, clinics in other districts.
@@ -119,35 +103,9 @@ A northern hill district with private mansions, pools, and luxury estates overlo
 
 ---
 
-## 🛒 Shops by District
-
-### Citrus Alley
-- Citrus-themed shops (perfume, candy, crafts)
-- Luxury hotels
-- Cafés and restaurants
-
-### Drabus Strip
-- Tool shops
-- Workshops
-- Corner cafés
-
-### Minchaly Block
-- Black market stalls
-- Small groceries
-- Pawn shops
-
-### City Center
-- Bank
-- Government services
-- General stores
-
-### Billionaire's Mount
-- Luxury boutiques
-- Private service providers
-
----
-
 ## 🏗️ Server History
 - **Builders:** TheOddlySeagull (main builder, lore, and design)
-- **Inspiration:** Industrial European cities, art deco, brutalism, and real-world port towns
+- **Inspiration:** Every district has a very distinct source of inspiration, as this is the first city of the server, it was designed to be a patchwork of different architectural styles and urban planning concepts. Originally, Gramadops City was meant to be inspired by north American cities, but as the city grew, and building habbits changed, it became a mix of different styles, and most structures from this city end up not fitting any IRL counterpart. It evolved into its own unique style, which is now called "Gramadosian". Some aspects of Gramadosian architecture could be somewhat compared to cast iron architecture, where iron is wood, and glass is used a lot, but it is not a perfect match. But over the years of building, some districts ended up being inspired by specific real-world styles and locations.
+  Honorable mentions would be:
+  - **Citrus Alley:** This district was built with a huge focus on Art Deco and 1930s architecture, with a few old renovated industrial buildings. Most of the buildings were inspired by Tel Aviv's Bauhaus architecture. Most of the inspirationnal art came from TVL, by an artist called Avner Gicelter. You can find his work [here](https://www.greenprophet.com/2014/03/visit-the-worlds-largest-collection-of-bauhaus-architecture-from-your-desk/), [here](https://cargocollective.com/Avner/filter/TLV/Tel-Aviv-Buildings) or [here](https://tlvbuildings.tumblr.com/?fbclid=IwAR3bP9tgID6pIzD22GS8eT0uFL3ukePDl33xC9hQsc6aLOP6FPBN1hOTPaY), even though I usually rely on Pinterest for finding reference images.
 - **Development Notes:** Gramados City was designed to showcase urban contrast, with each district offering unique roleplay and quest opportunities. The city’s history is reflected in its architecture and the stories of its people.
