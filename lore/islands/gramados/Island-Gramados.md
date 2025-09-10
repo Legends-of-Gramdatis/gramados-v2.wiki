@@ -8,8 +8,8 @@
 
 ## 🏘️ Towns & Villages
 
-- **[Gramados City (City)](Towns/GramadosCity.md)** – The bustling capital city, known for its diverse districts, vibrant culture, and economic hub.
-- **[Petrolton (Town)](Towns/Petrolton.md)**
+- **[Gramados City (City)](City-Gramados-City)** – The bustling capital city, known for its diverse districts, vibrant culture, and economic hub.
+- **[Petrolton (Town)](Town-Petrolton)**
 
 ---
 
