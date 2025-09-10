@@ -8,5 +8,5 @@
 - Rise of isolated research labs and limited advanced tech
 
 ## See also
-- Before: [Gramados](Gramados)
-- After: [Gramthanix](Gramthanix)
+- Before: [Gramados](World-Era-Gramados)
+- After: [Gramthanix](World-Era-Gramthanix)

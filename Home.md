@@ -22,14 +22,14 @@ Gramados is an archipelago of diverse islands, each with its own culture, econom
 
 The world is told across three eras, marked by two cataclysms. The calendar used is GC (Gramados Calendar), which begins at the Sundering (Year 0 GC). Current year: 725 GC.
 
-- Gramdamus Era (pre–0 GC) — Mythic high civilization of empires and magic. Ends with the [The Sundering](The-Sundering).
-  - Learn more: [Gramdamus](Gramdamus)
+- Gramdamus Era (pre–0 GC) — Mythic high civilization of empires and magic. Ends with the [The Sundering](World-Event-The-Sundering).
+  - Learn more: [Gramdamus](World-Era-Gramdamus)
 - Gramados Era (1–725 GC, current) — Modern islands, industry, trade, and RP life. Magic is taboo, science ascends.
-  - Learn more: [Gramados](Gramados)
+  - Learn more: [Gramados](World-Era-Gramados)
 - Sunstorm (~850 GC, future) — A solar catastrophe collapses surface life; humanity retreats to bunkers.
-  - Event details: [Sunstorm](Sunstorm)
+  - Event details: [Sunstorm](World-Event-The-Sunstorm)
 - Gramthanix Era (post-Sunstorm) — Harsh wasteland future with rift tech reaching back in time.
-  - Learn more: [Gramthanix](Gramthanix)
+  - Learn more: [Gramthanix](World-Era-Gramthanix)
 
 ---
 

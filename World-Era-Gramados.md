@@ -26,6 +26,8 @@ In the final century of the **Gramdamus Era**, conflict erupted between **humans
 The event became known as **The Sundering of the Cradle**.
 And from its silence, a new world began.
 
+*You can learn more about this event in the article: [The Sundering](World-Event-The-Sundering).*
+
 ---
 
 ## 🛠️ **Rebuilding Civilization**
