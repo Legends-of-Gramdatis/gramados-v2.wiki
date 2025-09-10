@@ -7,7 +7,7 @@ Welcome to the **Gramados Era** of the Legend of Gramdatis! This is a custom-cra
 
 ## Quick Links
 
-- **[Server Lore (Main World Story)](https://github.com/Legends-of-Gramdatis/gramados-v2/wiki/lore/Lore.md)**  
+- **[Server Lore (Main World Story)](Lore)**  
   Discover the history, stories, and worldbuilding that shape Gramados. Start here for the main narrative and setting.
 
 ---
