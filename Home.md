@@ -12,6 +12,21 @@ Welcome to the **Gramados Era** of the Legend of Gramdatis! This is a custom-cra
 
 ---
 
+## Timeline & Calendars
+
+The world is told across three eras, marked by two cataclysms. The calendar used is GC (Gramados Calendar), which begins at the Sundering (Year 0 GC). Current year: 725 GC.
+
+- Gramdamus Era (pre–0 GC) — Mythic high civilization of empires and magic. Ends with the [The Sundering](The-Sundering).
+  - Learn more: [Gramdamus](Gramdamus)
+- Gramados Era (1–725 GC, current) — Modern islands, industry, trade, and RP life. Magic is taboo, science ascends.
+  - Learn more: [Gramados](Gramados)
+- Sunstorm (~850 GC, future) — A solar catastrophe collapses surface life; humanity retreats to bunkers.
+  - Event details: [Sunstorm](Sunstorm)
+- Gramthanix Era (post-Sunstorm) — Harsh wasteland future with rift tech reaching back in time.
+  - Learn more: [Gramthanix](Gramthanix)
+
+---
+
 ### More Information
 
 - [How to Become a Builder](builders) – Join the team and help expand the world.
@@ -32,9 +47,10 @@ Welcome to the **Gramados Era** of the Legend of Gramdatis! This is a custom-cra
 ### Credits
 
 **Slava** – Lead Mod Developer  
-**TheOddlySeagull** – Project Owner, Script Developer, Modpack Creator, Builder  
+**TheOddlySeagull** – Project Owner, Script Developer, Modpack Creator, Main Builder  
 **cowboycosmic** – Builder, RP, and Quests Developer  
 **Runon** – Old CustomNPCs Script Developer  
+**TheCactus27** - Old Builder  
 **ChatGPT** – Wiki and text organization
 
 ---
