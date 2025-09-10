@@ -103,8 +103,15 @@ A northern hill district with private mansions, pools, and luxury estates overlo
 
 ---
 
-## 🏗️ Server History
-- **Builders:** TheOddlySeagull (main builder, lore, and design)
+## 🏗️ Builder's Notes
+### **Builders**
+Across this city, multiple builders contributed to its development:
+* **TheOddlySeagull**
+  Responsible for building most of the city, including key districts such as Citrus Alley, Drabus Strip, and City Center. Also created the lore and overarching storyline that shaped the city’s identity.
+* **TheCactus27**
+  Contributed several houses, primarily in the western part of the city, along with clusters like the Oakrive Residence. Also constructed Bramley Hall, a factory located in the City Center, although the structure has since undergone significant modifications.
+* **Jebweeze**
+  Designed several large structures, including a hospital, a university, and a factory. While many of these builds were never completed and were later replaced after his departure from the server, some were preserved outside the world. Notable surviving contributions include the Gordigold Mansion in Billionaire’s Mount.
 - **Inspiration:** Every district has a very distinct source of inspiration. As the first city of the server, it was designed to be a patchwork of different architectural styles and urban planning concepts. Originally, Gramados City was meant to be inspired by North American cities, but as the city grew and building habits changed, it became a mix of different styles, with most structures not fitting any real-world counterpart. Over time, it evolved into its own unique style, now called *Gramadosian*. Some aspects of Gramadosian architecture can be loosely compared to cast iron architecture—where iron plays the role of wood and glass is used extensively—but the comparison is not a perfect match. Throughout the years of development, some districts still drew direct inspiration from specific real-world styles and locations.
   Honorable mentions include:
   - **Citrus Alley:** This district was developed with a strong focus on Art Deco and 1930s architecture, featuring several renovated industrial buildings. Many of the designs were inspired by Tel Aviv's Bauhaus architecture. Much of the reference art came from the TLV project by artist Avner Gicelter. His work can be found [here](https://www.greenprophet.com/2014/03/visit-the-worlds-largest-collection-of-bauhaus-architecture-from-your-desk/), [here](https://cargocollective.com/Avner/filter/TLV/Tel-Aviv-Buildings), or [here](https://tlvbuildings.tumblr.com/?fbclid=IwAR3bP9tgID6pIzD22GS8eT0uFL3ukePDl33xC9hQsc6aLOP6FPBN1hOTPaY). Additional inspiration was gathered from platforms such as Pinterest for references and Google Maps for real-world context.
