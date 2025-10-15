@@ -1,5 +1,4 @@
 # [Click here to access the server's Dynmap.](<http://legends-of-gramdatis.com:8125/>)
-***
 The staff of The Legends of Gramdatis have created this handbook to help people new and old get acquainted with various server functions. Read on and see what the server has to offer, or brush up on knowledge.
 ## I see out-of-place Chinese or Kanji characters in chat!
 This means you don't have the Gramados Resources resource pack enabled. You should be able to find the latest version of it in the announcements channel, but it should come bundled with the modpack. 
