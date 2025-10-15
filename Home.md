@@ -54,6 +54,7 @@ The world is told across three eras, marked by two cataclysms. The calendar used
 
 **TheOddlySeagull** – Project Owner, Script Developer, Modpack Creator, Main Builder  
 **cowboycosmic** – Builder, RP, and Quests Developer  
+**Peppermint** - Builder  
 **Slava** – Lead Mod Developer  
 **Runon** – Old CustomNPCs Script Developer  
 **TheCactus27** - Old Builder  
