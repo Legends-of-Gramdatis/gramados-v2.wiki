@@ -52,12 +52,12 @@ The world is told across three eras, marked by two cataclysms. The calendar used
 
 ### Credits
 
-**Slava** – Lead Mod Developer  
 **TheOddlySeagull** – Project Owner, Script Developer, Modpack Creator, Main Builder  
 **cowboycosmic** – Builder, RP, and Quests Developer  
+**Slava** – Lead Mod Developer  
 **Runon** – Old CustomNPCs Script Developer  
 **TheCactus27** - Old Builder  
-**ChatGPT** – Wiki and text organization
+**ChatGPT** – Wiki and text organization helper
 
 ---
 
