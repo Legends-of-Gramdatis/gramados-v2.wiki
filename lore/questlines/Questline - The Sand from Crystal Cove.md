@@ -2,7 +2,7 @@
 
 ## NPC: Maëline Courbe
 
-*Location: Atelier de la Verrière (Rivermarch, Feldpard)*
+*Location: Atelier de la Verrière (Feldpard)*
 *Glass artisan, known for her work with ultra-clear glass sourced from Crystal Cove*
 
 ---

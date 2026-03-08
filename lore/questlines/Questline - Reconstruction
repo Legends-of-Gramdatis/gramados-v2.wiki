@@ -1,0 +1,61 @@
+# Construction Leader - Dialogue
+
+## NPC: Construction Leader
+
+*Location: A falling down house at the angle of historical seagull road, west side of Gramados City*
+
+
+## initial page: "Start 1"
+Hello there, im sorry but you can't enter the property, this house is under construction.
+
+*Player input:*
+- Oh, what happend?
+
+## page: "Ask"
+Well, there was a storm a few weeks ago and the roof was hit by a tree, we managed to remove the tree but are a bit short on resources
+
+*Player input:*
+What a pity - CLOSES DIALOG
+Oh, how could i help? - opens "Quest Ask"
+
+## page: "Quest Ask"
+Well there is, we ARE really short on supplies and thus, we can not repair the building. If you were to supply us with materials we would be able to continue. We would, of course pay.
+
+*Player input:*
+Yes, i could supply 10 Dark Oak Logs [Quest] - opens "10Wooddialogue"
+Yes, I could supply you with 15 Glass [Quest] - opens "15Glassdialogue"
+
+
+## Page: "10Wooddialogue"
+Oh, yes. This will help us repair the roof. If you get me some dark Oak Logs i will of course pay you 15 G. Does that sound good?
+Triggers "Geather 10 Dark oak log" quest
+
+## Page: "15Glassdialogue"
+Oh yes. 15 Glass will be enough to repair the windows. They've taken quite a hit during the storm. I'll give you 25 G. How does that sound?
+Triggers "Geather 15 Glass" quest
+
+# Construction Leader - Quest
+
+## Geather 10 Dark oak Log
+
+### Completed text:
+Thanks @p, This will surely help. Here's your payment, 15 G
+
+### Questlog text:
+Geather 15 Dark oak Log for the construction Leader
+
+### Details:
+The quest can be repeated 1 times a day IRL
+rewards 15g in cash
+
+## Geather 15 Glass
+
+### Completed text:
+Thanks @p. This will surely help getting the windows back in order. Here's your pay.
+
+### Questlog text:
+Geather 15 Glass for  the Construction Leader
+
+### Details:
+The quest can be repeated 1 times a day IRL
+rewards 25g in cash
