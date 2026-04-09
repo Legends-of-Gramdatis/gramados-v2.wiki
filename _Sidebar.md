@@ -28,3 +28,6 @@ Project Management
 * [Information on scripts using CustomNPCsJS](CustomNPCsJS)
 * [Information on Python](PythonScripts)
 * [Information on the Stock System](Stock-System)
+
+Land value
+* [lang value graph](landValue)
