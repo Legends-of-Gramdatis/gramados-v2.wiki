@@ -1,7 +1,7 @@
 # [Click here to access the server's Dynmap.](<http://legends-of-gramdatis.com:8125/>)
 The staff of The Legends of Gramdatis have created this handbook to help people new and old get acquainted with various server functions. Read on and see what the server has to offer, or brush up on knowledge.
 ## I see out-of-place Chinese or Kanji characters in chat!
-This means you don't have the Gramados Resources resource pack enabled. You should be able to find the latest version of it in the announcements channel, but it should come bundled with the modpack. 
+This means you don't have the Gramados Resources resource pack enabled. You should be able to find the latest version of it in the announcements channel, but it should come bundled with the modpack.
 ## NPCs have a weird, messed up, apparently Steve-related skin.
 This is a result of the version of Java bundled with most launchers being so out of date that it can't download images from HTTPS-type URLs. Newer versions of Oracle Java 8 will work, some third-party editions of Java will work, but [Eclipse Adoptium Temurin](<https://adoptium.net/temurin/releases/?version=8&package=jre>) allows the game to download these files without pausing. Make sure to download the Java 8 JRE, and follow launcher-specific instructions to force Minecraft to use Adoptium Temurin instead of the bundled version.
 ***
@@ -20,7 +20,7 @@ Crates are similar to backpacks, but are used to package goods for sale. They ca
 There are three types of jobs: Starter, Advanced, and Prestige. Starter jobs require little to no investment, have little revenue, but are easy and quick to do repeatedly. Advanced jobs are the most common, and vary from small-time cheesemaking to running a repair shop out of your garage. These require the purchase of property, wherein the job will unlock automatically. Prestige jobs require a ton of investment, not just financially, but with activity. Income rises with your reputation, and items will rise in price the longer you are active. Currently, only Allenis Winemaking is available in this category.
 ***
 # How do I buy or obtain a new car?
-**Used cars can be purchased from other players who own dealerships, or purchased new directly from staff.** New cars will come with insurance included. For used ones without papers, read the next few sections.
+**Used cars can be purchased from other players who own dealerships, or purchased new from that brand's dealership.** New cars will come with insurance included. For used ones without papers, read the next few sections.
 ## Insurance papers?
 Insurance, denoted by 'Car Papers' in-game, is an item that denotes the original owner, make, model, paint, and other customization of a vehicle. If you have these papers, staff can recreate your vehicle in exchange for the listed cost on the papers. Needless to say, you should keep these precious items as safe as possible!
 ## I purchased a used car without receiving Car Papers, or lost the Papers for one of my current cars. How do I get new Papers?
