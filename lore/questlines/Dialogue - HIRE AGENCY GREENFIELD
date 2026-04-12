@@ -290,3 +290,78 @@ You may begin working at Timber Creek whenever you are ready.
 
 * Thank you.
 
+
+Got it — we’ll mirror the **Join structure**, but adapted for quitting:
+
+* One **job selection node**
+* One **confirmation flow**
+* A **single final page** (since backend handles conditions)
+* Include the **24h restriction warning** clearly before confirmation
+* Keep it scalable for future jobs
+
+---
+
+# Leave Trunk
+
+### p3-1 Leave Entry
+
+**NPC Text:**
+You want to leave a profession. I can record that for you.
+
+**Player Input:**
+
+* What can I leave?
+
+---
+
+### p3-2 Leave Jobs List
+
+**NPC Text:**
+Here are the professions you are currently registered in.
+
+**Player Input Options:**
+
+* I want to leave the lumberjack profession.
+* I want to leave the [job name] profession.
+* I changed my mind. *(→ back to hub)*
+
+---
+
+# Lumberjack Leave
+
+### p3.1.1-1 Leave Lumberjack Confirm
+
+**NPC Text:**
+You are registered as a lumberjack. Leaving this profession will prevent you from selling wood through official channels.
+
+**Player Input Options:**
+
+* I still want to leave.
+* I will keep working for now.
+
+---
+
+### p3.1.1-2 Leave Lumberjack Warning
+
+**NPC Text:**
+Be aware that a profession cannot be left within 24 hours of joining it.
+
+If you joined recently, this request will be refused.
+
+**Player Input Options:**
+
+* Understood. Proceed anyway.
+* I will wait.
+
+---
+
+### Quitting (Greenfield Lumberjack)
+
+**NPC Text:**
+Very well. I will process your request.
+
+If you are eligible, you will be removed from the lumberjack registry.
+
+**Player Input:**
+
+* Understood.

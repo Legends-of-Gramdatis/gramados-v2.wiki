@@ -34,7 +34,7 @@ Also, keep in mind: you can only have one starter job per region. But you're fre
           - NPC: "No problem! Let me know if there's anything else I can help with."
       - Player: "Yes, I want to quit my job." -> [446]
         - [446] p3.1 - Confirm Job Quitting
-          - NPC: "What job do you wish to quit?
+          - NPC: "What job do you wish to quit?  
 (only possible if you have had that job for over 24h)"
           - Player: "I want to quit Gramados Lumberjack" -> [441]
             - [441] Quitting (Gramados Lumberjack)
