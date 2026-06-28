@@ -55,7 +55,7 @@ The island divides into several distinct zones:
 
 ---
 
-### 🧀 **Chaseals Cheese Factory**
+### 🧀 **Laressier Creamery**
 
 * Built in the 19th century along the northwest coast.
 * Founded by **Marquis Etienne Laressier** to process milk into cheese.
