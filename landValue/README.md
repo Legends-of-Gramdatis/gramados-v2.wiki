@@ -10,3 +10,4 @@ Land value calculation:
 - farmland: + *price* * 0.01
 - infrastructure: + *price* * 0.18
 - housing: + *price* * 0.98
+- workspace: + *price* * 0.90
