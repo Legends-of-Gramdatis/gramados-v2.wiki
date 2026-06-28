@@ -26,11 +26,11 @@
 **Landmarks**
 - Chateau de la couronne Vermeille
 
-# Region 3: Southwatch
+# Region 3: Bellecôte
 (Orange on the map)
 
 **Towns and villages:**
-- Highward
+- Port-aux-Huîtres-sur-Bellecôte
 
 **Landmarks**
 
