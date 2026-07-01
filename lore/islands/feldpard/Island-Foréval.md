@@ -33,6 +33,7 @@
 - Port-aux-Huîtres-sur-Bellecôte
 
 **Landmarks**
+- Baie-aux-huitres
 
 # Region 4: Rivermarch
 (Yellow on the map)
