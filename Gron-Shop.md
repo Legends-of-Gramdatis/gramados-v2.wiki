@@ -4,10 +4,6 @@ Most of the Trin brand cars have their prices listed on the online trin configur
 
 For the vehicles that aren't listed, here are the prices:
 
-## Trin Vehicles (V2)
-
-- Trin Forester: 14900 g
-
 ## AliceMotors Vehicles
 
 (AliceMotors: + 1000g / 3000g import, + 500 / 1500g for taxes)
@@ -23,10 +19,6 @@ For the vehicles that aren't listed, here are the prices:
 - UNU Amphibious Mule: 55000 g
 - UNU Burro: 98500 g
 - UNU Salmon: 50000 g (70000 g with military equipment)
-
-## BTM Vehicles
-- BTM K400: 145000 g
-- BTK X23: 119500 g
 
 ## Syndicate Vehicles
 - Syndicate Attributer: 18000 g (+ 3000g import fee, 6k for sidecar)
