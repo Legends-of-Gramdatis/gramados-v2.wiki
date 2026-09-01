@@ -37,6 +37,7 @@ If you don't already know what you're looking for, you can also search for prope
 
 * How can I find properties for sale?
 * What if the property I want isn't available for purchase?
+* What if I can't afford the property?
 * Back to Real Estate Overview
 
 ---
@@ -98,6 +99,27 @@ So if you find somewhere you really like, don't be afraid to ask!
 
 * How can I find properties already for sale?
 * Back to Buying a Property
+* Back to Real Estate Overview
+
+---
+
+## p1.3 - Financing a Property
+
+**NPC Text**
+
+Property can be a significant investment, especially when you're moving into farms, businesses, or other professional properties.
+
+If you don't have enough money available immediately, Gramados' banking system also offers loans.
+
+Loans are managed separately from the real estate system, so I'll point you toward the Economy and Banking section if you'd like to learn how they work.
+
+**Player Input Options**
+
+* Tell me about Loans.
+  → **Economy and Banking / Loans**
+
+* Back to Buying a Property
+
 * Back to Real Estate Overview
 
 ---
