@@ -29,7 +29,7 @@ If you're standing inside a region that has been prepared for sale, you can usua
 
 The command will tell you whether the region is available and guide you through the purchase.
 
-There are properties all across Gramados, from houses and offices to farms, garages, dealerships, and much larger estates.
+There are properties all across Gramados, from houses and offices to farms, garages, dealerships, fishing huts, domains, and much larger estates.
 
 If you don't already know what you're looking for, you can also search for properties currently on the market.
 
@@ -117,9 +117,7 @@ Loans are managed separately from the real estate system, so I'll point you towa
 
 * Tell me about Loans.
   → **Economy and Banking / Loans**
-
 * Back to Buying a Property
-
 * Back to Real Estate Overview
 
 ---
@@ -195,14 +193,24 @@ Examples include:
 - Garages for mechanics
 - Dealerships for automobile businesses
 - Fishing Huts for fishermen
+- Domains for some higher-level professions and activities
 
 These properties are part of the profession itself. Buying the correct region can therefore unlock new economic opportunities that aren't available through ordinary Starter Jobs.
+
+If you're looking for one of these workplaces, you can use:
+
+`!region lookFor <type>`
+
+For example, `!region lookFor Farm` or `!region lookFor Garage` will show the matching properties currently available for purchase and their prices.
 
 If you're interested in one of these careers, make sure you understand the property requirements before making your investment.
 
 **Player Input Options**
 
 * Tell me more about Jobs and Professions.
+  → **Jobs and Professions**
+* How can I find properties for sale?
+  → **Real Estate / Finding Properties for Sale**
 * Back to Real Estate Overview
 
 ---
