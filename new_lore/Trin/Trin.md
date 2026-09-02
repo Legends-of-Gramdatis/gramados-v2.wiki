@@ -6,7 +6,7 @@
 
 ### **Origins: Trilnat Village**
 
-The Trin story begins in **Trilnat Village**, a modest stone-built settlement on the east coast of **Feldpard Island**. Inspired by the rural French countryside, Trilnat was isolated and economically fragile. Its economy revolved around three humble pillars:
+The Trin story begins in **Trilnat Village**, a modest stone-built settlement on the east coast of **Foréval Island**. Inspired by the rural French countryside, Trilnat was isolated and economically fragile. Its economy revolved around three humble pillars:
 
 * A **small feldspar mine**
 * A **struggling porcelain factory**, known as **Ateliers de la Roche Brune**

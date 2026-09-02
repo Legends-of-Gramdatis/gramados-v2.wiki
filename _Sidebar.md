@@ -9,7 +9,7 @@ Lore
   * Gramadosian Archipelago 
     * [Gramados Island](Island-Gramados)
     * [Solterra Island](Island-Solterra)
-    * [Feldpard Island](Island-Feldpard)
+    * [Foréval Island](Island-Foréval)
     * [Rivetshore Island](Island-Rivetshore)
     * [Farmiston Island](Island-Farmiston)
     * [Monsalac Island](Island-Monsalac)

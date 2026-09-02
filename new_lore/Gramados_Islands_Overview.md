@@ -58,14 +58,28 @@ This document provides a structured overview of all currently defined islands wi
 
 ---
 
-## 🔧 4. Feldpard Island
+## 🔧 4. Foréval Island
 
 **Inspiration**: France (Forez)  
 **Significance**: Birthplace of Trin Motors  
-**Notable Town**: Trilnat  
-**Landmark**: Ateliers de la Roche Brune
+**Noble Houses**: Valdorne, Corsinet, Carral, Trilnor and Krelmor
+**Settlements**: Montaigarde, Trilnat Village and Highward
+**Notable landmarks and places**:
+- Les Monts de Vermeil
+- Château de la Couronne Vermeille
+- Les Jardins en Terrasses de Montaigarde
+- Peace Meadows Bell Tower
+- Les Courneilles
+- Carral Keep
+- Lucucon Feldspar Quarry and Porcelain Factory
+- Atelier de la Verrière
+- Trinmot Castle
+- Ambert Paper Mill
+- Highward Bay
+- Crystal Cove
+- Mont Krelmor
 
-**Themes**: Innovation, modest tradition
+**Themes**: Noble rivalry, rural industry, artisan production and innovation
 
 ---
 

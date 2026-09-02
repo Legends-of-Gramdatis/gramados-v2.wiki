@@ -138,7 +138,7 @@ I'll be here when you return.
 
 For the windows, I want proper artisan glass.
 
-There's a glassmaker on Feldpard - **Atelier de la Verrière**. Their panes are strong and clear, just like the old ones.
+There's a glassmaker on Foréval - **Atelier de la Verrière**. Their panes are strong and clear, just like the old ones.
 
 Bring me **15 Hand-crafted Glass Panes** - the dungeon ones, and I'll trade you some of the valuable scrap I've recovered.
 
@@ -226,7 +226,7 @@ Find Item
 
 Tomás refuses to install cheap factory windows in the historic house he is restoring.
 
-He asked for 15 Hand-crafted Glass Panes, the kind made at Atelier de la Verrière on Feldpard Island.
+He asked for 15 Hand-crafted Glass Panes, the kind made at Atelier de la Verrière on Foréval Island.
 
 ### Completion Text
 

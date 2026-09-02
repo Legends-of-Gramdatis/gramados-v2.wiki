@@ -2,7 +2,7 @@
 
 ## NPC: Maëline Courbe
 
-*Location: Atelier de la Verrière (Feldpard)*
+*Location: Atelier de la Verrière (Foréval)*
 *Glass artisan, known for her work with ultra-clear glass sourced from Crystal Cove*
 
 ---
@@ -41,7 +41,7 @@ Every pane, every shelf - handmade. And hot as a furnace in summer.
 ### **Page Title**: *Rivermarch's Edge*
 
 **Text**:
-This ridge is the very border of Rivermarch and Alden Peaks. Carral lands end where the tree line fades.
+This ridge is the very border of Rivermarch and Les Monts de Vermeil. Carral lands end where the tree line fades.
 *She taps the window.*
 Everything here must be hauled in. That's why I make my own.
 
@@ -95,7 +95,7 @@ It glimmers in the light. You'll know it when you see it.
 ### **Page Title**: *Back Again?*
 
 **Text**:
-Ah, the dune-runner returns! Here to browse, chat, or take another scenic drive across Feldpard?
+Ah, the dune-runner returns! Here to browse, chat, or take another scenic drive across Foréval?
 
 **Player Input**:
 
@@ -110,7 +110,7 @@ Ah, the dune-runner returns! Here to browse, chat, or take another scenic drive 
 ### QUEST 1: **Across the Island**
 
 **Quest Log (Objective Text)**:
-Maëline told me about a unique dune at the center of Crystal Cove - the finest glass sand comes from there. I need to travel all the way across Feldpard to the southwest and stand on the dune to collect it.
+Maëline told me about a unique dune at the center of Crystal Cove - the finest glass sand comes from there. I need to travel all the way across Foréval to the southwest and stand on the dune to collect it.
 
 **Objective**:
 

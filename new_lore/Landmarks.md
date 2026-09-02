@@ -1,13 +1,13 @@
 # Gramados Landmarks and Locations
 
-This document serves as a comprehensive guide to the landmarks and locations within the Gramados universe, including the islands of Solterra, Allenis, Feldpard, and others. Each section provides detailed information about the geography, culture, and notable sites of each island.
+This document serves as a comprehensive guide to the landmarks and locations within the Gramados universe, including the islands of Solterra, Allenis, Foréval, and others. Each section provides detailed information about the geography, culture, and notable sites of each island.
 
 ## Table of Contents
 
 1. [Gramados Island](#gramados-island)  
 2. [Solterra Island](#solterra-island)  
 3. [Allenis Island](#allenis-island)  
-4. [Feldpard Island](#feldpard-island)  
+4. [Foréval Island](#foréval-island)
 5. [Monsalac Island](#monsalac-island)  
 6. [Farmiston Island](#farmiston-island)  
 7. [Greenfield Island](#greenfield-island)  
@@ -43,7 +43,24 @@ Sealed in 1947, the old coal mine represents the peak and fall of Allenis’ ind
 - 🏘️ **Prime Meat & Wine Market**  
 Housed in the old Allen Point train station, this market transformed from an ore-shipping hub into the heart of the island’s luxury meat and wine trade. It hosts the annual *Fête du Sol Retrouvé*, celebrating the land’s recovery. The market is where tradition, protest, and prosperity now converge.
 
-## Feldpard Island
+## Foréval Island
+
+- **Montaigarde** — Settlement of House Valdorne beneath Les Monts de Vermeil.
+- **Valley of Betrayal** — Site of the Battle of the Betrayed.
+- **Château de la Couronne Vermeille** — Principal château of the Valdorne territory.
+- **Les Jardins en Terrasses de Montaigarde** — Terraced gardens overlooking Montaigarde.
+- **Peace Meadows Bell Tower** — Landmark commemorating the Peace of the Three Bells.
+- **Les Courneilles** — Junkyard and fuel-station site in Corsinet territory.
+- **Carral Keep** — Historic stronghold of House Carral.
+- **Lucucon Feldspar Quarry and Porcelain Factory** — Carral territory's linked extraction and porcelain complex.
+- **Atelier de la Verrière** — Artisan glass workshop associated with Foréval's exceptionally clear glass.
+- **Trinmot Castle** — Seat of House Trilnor near Trilnat Village.
+- **Ambert Paper Mill** — Paper mill in the Trilnor territory.
+- **Solace Beach** — Coastal site in the Trilnor territory.
+- **Highward Bay** — Fishing harbor associated with House Krelmor.
+- **Crystal Cove** — Clear-water lagoon known for its fine glassmaking sand.
+- **Mont Krelmor** — Sacred mountain associated with House Krelmor.
+
 ## Monsalac Island
 ## Farmiston Island
 ## Greenfield Island

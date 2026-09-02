@@ -1,7 +1,7 @@
 **QUESTLINE OVERVIEW: Under Pressure**
 *A legacy hidden in dust, a boiler reborn.*
 
-A seemingly mundane boiler malfunction at the Moulin-Fournelet bakery in Trilnat (Feldpard) sends the player on a journey across multiple islands, into the industrial past of Trin Motors. From forgotten warehouses to hostile fuel stations, the search for a rare prototype Trin part slowly unravels a broader picture — one that hints at the black-market demand for vintage tech and ties to organized crime.
+A seemingly mundane boiler malfunction at the Moulin-Fournelet bakery in Trilnat (Foréval) sends the player on a journey across multiple islands, into the industrial past of Trin Motors. From forgotten warehouses to hostile fuel stations, the search for a rare prototype Trin part slowly unravels a broader picture — one that hints at the black-market demand for vintage tech and ties to organized crime.
 
 ---
 
@@ -9,7 +9,7 @@ A seemingly mundane boiler malfunction at the Moulin-Fournelet bakery in Trilnat
 
 | Step | Quest Name                  | Type                | Summary                                                                                      |
 | ---- | --------------------------- | ------------------- | -------------------------------------------------------------------------------------------- |
-| 1    | Whispers in the Pipes       | Location            | Investigate the broken boiler in Julien's bakery (Trilnat, Feldpard).                        |
+| 1    | Whispers in the Pipes       | Location            | Investigate the broken boiler in Julien's bakery (Trilnat, Foréval).                        |
 | 2    | Ghosts of the Kiln          | Dialogue            | Julien reveals the boiler was custom-patched by Seagull Trin with rare components.           |
 | 3    | Route to Records            | Location            | Head to the Trin dealership in Trilnat, behind the Atelier de la Roche Brune.                |
 | 4    | Speak to the Clerk          | Dialogue            | Talk to the front clerk at the Trin dealership and explain what you’re looking for.          |

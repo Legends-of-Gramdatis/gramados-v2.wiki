@@ -254,7 +254,7 @@ That’s like tossing spices into soup without checking if it’s soup or solven
 **Choices**:
 
 1. Monsalac Island
-2. Feldpard Island ✅
+2. Foréval Island ✅
 3. Gramados Island
 4. Solterra Island
 5. Rivetshore Island

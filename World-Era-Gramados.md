@@ -61,7 +61,7 @@ Some islands are industrial giants. Others are rooted in tradition, religion, or
 The Gramados era is driven by:
 
 * **Factories** and **mines** (Verdanite, Rivetshore, Monsalac)
-* **Vehicle manufacturing** (Trin Motors, Feldpard origin)
+* **Vehicle manufacturing** (Trin Motors, Foréval origin)
 * **Tech labs** like **TFJ**, **Aurec Dynamics**, and **Neonvale**
 * **Real estate, tourism**, and **regional exports** (Solterra, Allenis)
 
@@ -111,7 +111,7 @@ The future is calling — and Gramados is not listening.
 The Gramados era spans a diverse set of islands:
 
 * **Solterra** – Spiritual heartland, tied to the myth of the Holy Seagull and the Six Winds.
-* **Feldpard** – Rural industries, origin of Trin Motors.
+* **Foréval** – Rural industries, origin of Trin Motors.
 * **Rivetshore** – Industrial core, once communist, still gritty.
 * **Farmiston** – Agricultural, peasant legacy, tied to Rivetshore.
 * **Monsalac** – Alpine, isolated, known for dairy, rebellion, and cold governance.
