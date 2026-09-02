@@ -183,34 +183,68 @@ As your activities expand across Gramados, keeping track of your regions becomes
 
 **NPC Text**
 
-Some properties do much more than give you ownership of a building.
+Some properties do more than simply give you ownership of a building.
 
-Certain professions require you to own the appropriate workplace before you can access the job.
-
-Examples include:
-
-- Farms for farming professions
-- Garages for mechanics
-- Dealerships for automobile businesses
-- Fishing Huts for fishermen
-- Domains for some higher-level professions and activities
-
-These properties are part of the profession itself. Buying the correct region can therefore unlock new economic opportunities that aren't available through ordinary Starter Jobs.
-
-If you're looking for one of these workplaces, you can use:
-
-`!region lookFor <type>`
-
-For example, `!region lookFor Farm` or `!region lookFor Garage` will show the matching properties currently available for purchase and their prices.
-
-If you're interested in one of these careers, make sure you understand the property requirements before making your investment.
+Certain professions require you to own the appropriate workplace before you can access the job. Owning the correct property can therefore unlock new economic opportunities that aren't available through ordinary Starter Jobs.
 
 **Player Input Options**
 
+* Which properties unlock professions?
+* How can I find these properties for sale?
 * Tell me more about Jobs and Professions.
   → **Jobs and Professions**
-* How can I find properties for sale?
+* Back to Real Estate Overview
+
+---
+
+## p4.1 - Profession Properties
+
+**NPC Text**
+
+Different workplaces are tied to different professions:
+
+* Farms for farming professions
+* Garages for mechanics
+* Dealerships for automobile businesses
+* Fishing Huts for fishermen
+* Domains for some higher-level professions and activities
+
+If you're interested in one of these careers, make sure you understand its property requirements before making your investment.
+
+**Player Input Options**
+
+* How can I find these properties for sale?
+* Tell me more about Jobs and Professions.
+  → **Jobs and Professions**
+* Back to Properties and Professions
+* Back to Real Estate Overview
+
+---
+
+## p4.2 - Finding a Workplace
+
+**NPC Text**
+
+You can search for available profession properties using:
+
+`!region lookFor <type>`
+
+For example:
+
+`!region lookFor Farm`
+
+or:
+
+`!region lookFor Garage`
+
+The command lists matching properties currently for sale and their prices.
+
+**Player Input Options**
+
+* Which properties unlock professions?
+* How does property search work?
   → **Real Estate / Finding Properties for Sale**
+* Back to Properties and Professions
 * Back to Real Estate Overview
 
 ---
