@@ -22,7 +22,7 @@ Explore the lore of each major island and its landmarks:
 
 Discover the main and side quests that drive the narrative:
 
-- [Questlines Index](questlines/README.md)
+- [Questlines Index](../questlines/README.md)
 
 ---
 

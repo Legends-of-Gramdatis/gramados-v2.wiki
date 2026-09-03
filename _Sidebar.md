@@ -5,6 +5,7 @@ Welcome to the [Gramados](Home) Codex, a compilation of knowledge of Gramados v2
 * [Main Repo](https://github.com/Legends-of-Gramdatis/gramados-v2)
 ***
 Lore
+* [Questlines](questlines/README.md)
 * Locations
   * Gramadosian Archipelago 
     * [Gramados Island](Island-Gramados)
