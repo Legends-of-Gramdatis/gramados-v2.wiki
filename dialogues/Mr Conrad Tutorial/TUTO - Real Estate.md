@@ -203,11 +203,11 @@ Certain professions require you to own the appropriate workplace before you can 
 
 Different workplaces are tied to different professions:
 
-* Farms for farming professions
-* Garages for mechanics
-* Dealerships for automobile businesses
-* Fishing Huts for fishermen
-* Domains for some higher-level professions and activities
+- Farms for farming professions
+- Garages for mechanics
+- Dealerships for automobile businesses
+- Fishing Huts for fishermen
+- Domains for some higher-level professions and activities
 
 If you're interested in one of these careers, make sure you understand its property requirements before making your investment.
 
