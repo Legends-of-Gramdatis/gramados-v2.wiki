@@ -15,11 +15,6 @@
 | Dialogue | Source file |
 |---|---|
 | **rd_favors_alldone** (`82`) | `world/customnpcs/dialogs/IVLabs/82.json` |
-| **TESTING - Chapter 1** (`235`) | `world/customnpcs/dialogs/PERMIT - ML - Marcus Eldridge/235.json` |
-| **TESTING - Chapter 2** (`250`) | `world/customnpcs/dialogs/PERMIT - ML - Marcus Eldridge/250.json` |
-| **TESTING - Chapter 3** (`282`) | `world/customnpcs/dialogs/PERMIT - ML - Marcus Eldridge/282.json` |
-| **TESTING - Chapter 4** (`296`) | `world/customnpcs/dialogs/PERMIT - ML - Marcus Eldridge/296.json` |
-| **TESTING - Chapter 6** (`304`) | `world/customnpcs/dialogs/PERMIT - ML - Marcus Eldridge/304.json` |
 | **Lumberjack Questions 2** (`572`) | `world/customnpcs/dialogs/Job Tour - Gramados Lumberjack/572.json` |
 
 ## Preserved Wiki Documents
