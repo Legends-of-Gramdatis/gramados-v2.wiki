@@ -1,6 +1,6 @@
 # Dialogue - Timber Creek Sawmill Tour
 
-> Generated from the live CustomNPCs data at main-repository revision `962d385`.
+> Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
 > Page IDs, links, quest triggers, locks, and commands are retained for maintenance.
 
 ## p0-1 Welcome

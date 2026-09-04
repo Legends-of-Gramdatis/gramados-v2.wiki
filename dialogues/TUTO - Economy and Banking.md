@@ -281,3 +281,29 @@ Pillaging banks is dangerous but lucrative. Successfully robbing a bank can yiel
 
 * What else can I learn about Gramados?
   → **349 — p0.4**
+
+---
+
+---
+
+<!-- BEGIN GENERATED LIVE SOURCE MAP -->
+## Live Source Mapping
+
+> Live CustomNPCs revision: `8b58c03`. The existing prose above is preserved as maintained wiki content.
+
+| Dialogue ID | Live page title | Source |
+|---:|---|---|
+| `394` | p0 -  Introduction to Gramados Economy | `world/customnpcs/dialogs/TUTO - Economy and Banking/394.json` |
+| `395` | p1 - Money Commands Tutorial | `world/customnpcs/dialogs/TUTO - Economy and Banking/395.json` |
+| `396` | p2 - Banking System | `world/customnpcs/dialogs/TUTO - Economy and Banking/396.json` |
+| `397` | p3 - Loans | `world/customnpcs/dialogs/TUTO - Economy and Banking/397.json` |
+| `398` | p4 - Stock Market | `world/customnpcs/dialogs/TUTO - Economy and Banking/398.json` |
+| `399` | p5 - Banks and Structures | `world/customnpcs/dialogs/TUTO - Economy and Banking/399.json` |
+| `400` | p1.1 - Money on death | `world/customnpcs/dialogs/TUTO - Economy and Banking/400.json` |
+| `401` | p2.1 - Remove or rename bank | `world/customnpcs/dialogs/TUTO - Economy and Banking/401.json` |
+| `402` | p2.2 - Banks Autopay | `world/customnpcs/dialogs/TUTO - Economy and Banking/402.json` |
+| `403` | p4.1 - Wholesales | `world/customnpcs/dialogs/TUTO - Economy and Banking/403.json` |
+| `404` | p4.1.1 - Track Stock Prices | `world/customnpcs/dialogs/TUTO - Economy and Banking/404.json` |
+| `405` | p3.1 - Criminality | `world/customnpcs/dialogs/TUTO - Economy and Banking/405.json` |
+| `406` | p3.1.1 - Robbing Banks | `world/customnpcs/dialogs/TUTO - Economy and Banking/406.json` |
+<!-- END GENERATED LIVE SOURCE MAP -->

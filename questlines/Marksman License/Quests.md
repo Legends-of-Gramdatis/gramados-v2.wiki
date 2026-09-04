@@ -1,6 +1,6 @@
 # Quests - Marksman License
 
-> Generated from the live CustomNPCs data at main-repository revision `962d385`.
+> Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
 > Source paths and IDs are retained so this page can be maintained against the game files.
 
 ## Step 1: Finding the Museum
@@ -704,11 +704,11 @@ I’ve returned the hunting gun to Ranger Samuel and discussed the hunt. I shoul
 
 **Quest Log**
 
-I need to travel to Feldpard Island to find the taxidermist. The taxidermist is located at the Truck Stop, which is on the south-west side of the island, right after crossing the bridge from Rivetshore Island.
+I need to travel to Foréval Island to find the taxidermist. The taxidermist is located at the Truck Stop, which is on the south-west side of the island, right after crossing the bridge from Rivetshore Island.
 
 **Objective**
 
-* Travel to **Feldpard Truck Stop Taxidermist**.
+* Travel to **Foréval Truck Stop Taxidermist**.
 
 **Completion**
 
@@ -717,7 +717,7 @@ I need to travel to Feldpard Island to find the taxidermist. The taxidermist is 
 
 **On Completion**
 
-I've reached the Truck Stop on Feldpard Island and found the taxidermist. Now, I can deliver the White Stag’s carcass for processing.
+I've reached the Truck Stop on Foréval Island and found the taxidermist. Now, I can deliver the White Stag’s carcass for processing.
 
 **Reward**
 
@@ -776,7 +776,7 @@ I have talken with Edwin Kellen. I now must give him the carcass, and he will co
 
 **Quest Log**
 
-I need to deliver the White Stag's carcass to the taxidermist at the Truck Stop on Feldpard Island. Once I hand over the carcass, I'll need to wait for the taxidermist to process it.
+I need to deliver the White Stag's carcass to the taxidermist at the Truck Stop on Foréval Island. Once I hand over the carcass, I'll need to wait for the taxidermist to process it.
 
 **Objective**
 
@@ -839,7 +839,7 @@ Message:
 
    Edwin Kellen
 
-   Feldpard Island Taxidermist
+   Foréval Island Taxidermist
 
 Attached items:
 

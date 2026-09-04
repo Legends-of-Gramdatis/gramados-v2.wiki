@@ -184,3 +184,24 @@ When you buy a Trin car, you can use the Trin Online Configurator to create a ve
 
 * Back to Automobile Overview
   → **386 — p0 - Automobile**
+
+---
+
+---
+
+<!-- BEGIN GENERATED LIVE SOURCE MAP -->
+## Live Source Mapping
+
+> Live CustomNPCs revision: `8b58c03`. The existing prose above is preserved as maintained wiki content.
+
+| Dialogue ID | Live page title | Source |
+|---:|---|---|
+| `386` | p0 - Automobile | `world/customnpcs/dialogs/TUTO - Automobile/386.json` |
+| `387` | p1 - How do I buy a car? | `world/customnpcs/dialogs/TUTO - Automobile/387.json` |
+| `388` | p1.1 - What paperwork do I need? | `world/customnpcs/dialogs/TUTO - Automobile/388.json` |
+| `389` | p2 - What types of vehicles are available? | `world/customnpcs/dialogs/TUTO - Automobile/389.json` |
+| `390` | p2.1 - What is the Trin Configurator? | `world/customnpcs/dialogs/TUTO - Automobile/390.json` |
+| `391` | p3 - What should I know about fuel and maintenance? | `world/customnpcs/dialogs/TUTO - Automobile/391.json` |
+| `392` | p4 - Tell me about trucks and truck stops. | `world/customnpcs/dialogs/TUTO - Automobile/392.json` |
+| `393` | p5 - What is Trin, and why is it special? | `world/customnpcs/dialogs/TUTO - Automobile/393.json` |
+<!-- END GENERATED LIVE SOURCE MAP -->

@@ -1,6 +1,6 @@
 # Quests - The Sand from Crystal Cove
 
-> Generated from the live CustomNPCs data at main-repository revision `962d385`.
+> Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
 > Source paths and IDs are retained so this page can be maintained against the game files.
 
 ## Across the Island
@@ -11,7 +11,7 @@
 
 **Quest Log**
 
-Maëline told me about a unique dune at the center of Crystal Cove — the finest glass sand comes from there. I need to travel all the way across Feldpard to the southwest and stand on the dune to collect it.
+Maëline told me about a unique dune at the center of Crystal Cove — the finest glass sand comes from there. I need to travel all the way across Foréval to the southwest and stand on the dune to collect it.
 
 **Objective**
 

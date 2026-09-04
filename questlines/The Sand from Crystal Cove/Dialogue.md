@@ -1,6 +1,6 @@
 # Dialogue - The Sand from Crystal Cove
 
-> Generated from the live CustomNPCs data at main-repository revision `962d385`.
+> Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
 > Page IDs, links, quest triggers, locks, and commands are retained for maintenance.
 
 ## Glass or Gossip?
@@ -151,7 +151,7 @@ It glimmers in the light. You'll know it when you see it.
 
 **NPC Text**
 
-Ah, the dune-runner returns! Here to browse, chat, or take another scenic drive across Feldpard?
+Ah, the dune-runner returns! Here to browse, chat, or take another scenic drive across Foréval?
 
 **Player Input Options**
 

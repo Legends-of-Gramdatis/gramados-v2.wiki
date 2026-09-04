@@ -225,3 +225,28 @@ If you're looking for guidance on getting started, I recommend speaking with our
 **Player Input Options**
 
 *No player input options.*
+
+---
+
+---
+
+<!-- BEGIN GENERATED LIVE SOURCE MAP -->
+## Live Source Mapping
+
+> Live CustomNPCs revision: `8b58c03`. The existing prose above is preserved as maintained wiki content.
+
+| Dialogue ID | Live page title | Source |
+|---:|---|---|
+| `345` | p0.0 - Welcome | `world/customnpcs/dialogs/TUTO - Getting Started/345.json` |
+| `346` | p0.1 | `world/customnpcs/dialogs/TUTO - Getting Started/346.json` |
+| `347` | p0.2 | `world/customnpcs/dialogs/TUTO - Getting Started/347.json` |
+| `348` | p0.3 | `world/customnpcs/dialogs/TUTO - Getting Started/348.json` |
+| `349` | p0.4 | `world/customnpcs/dialogs/TUTO - Getting Started/349.json` |
+| `350` | p1.0 - Other Currencies | `world/customnpcs/dialogs/TUTO - Getting Started/350.json` |
+| `351` | p1.1 - Vote money | `world/customnpcs/dialogs/TUTO - Getting Started/351.json` |
+| `352` | p1.2 - Arcade Money | `world/customnpcs/dialogs/TUTO - Getting Started/352.json` |
+| `353` | p1.3 - Shop Money | `world/customnpcs/dialogs/TUTO - Getting Started/353.json` |
+| `354` | p1.4 - Exchange For Grons | `world/customnpcs/dialogs/TUTO - Getting Started/354.json` |
+| `355` | p1.5 - Loss on Death | `world/customnpcs/dialogs/TUTO - Getting Started/355.json` |
+| `407` | How to get started? | `world/customnpcs/dialogs/TUTO - Getting Started/407.json` |
+<!-- END GENERATED LIVE SOURCE MAP -->

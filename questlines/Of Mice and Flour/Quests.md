@@ -1,6 +1,6 @@
 # Quests - Of Mice and Flour
 
-> Generated from the live CustomNPCs data at main-repository revision `962d385`.
+> Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
 > Source paths and IDs are retained so this page can be maintained against the game files.
 
 ## Tools of the Trade

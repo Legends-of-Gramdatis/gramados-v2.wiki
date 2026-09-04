@@ -66,3 +66,21 @@ This edition has been tested and approved for Gramados. Once installed, all skin
 **Player Input:**
 "Thank you."
 
+---
+
+---
+
+<!-- BEGIN GENERATED LIVE SOURCE MAP -->
+## Live Source Mapping
+
+> Live CustomNPCs revision: `8b58c03`. The existing prose above is preserved as maintained wiki content.
+
+| Dialogue ID | Live page title | Source |
+|---:|---|---|
+| `598` | Greeting | `world/customnpcs/dialogs/Empire Block (Skin Check)/598.json` |
+| `599` | Correct Vision | `world/customnpcs/dialogs/Empire Block (Skin Check)/599.json` |
+| `600` | Broken Vision | `world/customnpcs/dialogs/Empire Block (Skin Check)/600.json` |
+| `601` | Solution | `world/customnpcs/dialogs/Empire Block (Skin Check)/601.json` |
+| `602` | Link | `world/customnpcs/dialogs/Empire Block (Skin Check)/602.json` |
+| `603` | Closing (shared) | `world/customnpcs/dialogs/Empire Block (Skin Check)/603.json` |
+<!-- END GENERATED LIVE SOURCE MAP -->

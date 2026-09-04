@@ -1,6 +1,6 @@
 # Dialogue - Marksman License
 
-> Generated from the live CustomNPCs data at main-repository revision `962d385`.
+> Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
 > Page IDs, links, quest triggers, locks, and commands are retained for maintenance.
 
 ## TESTING - Chapter 1
@@ -1207,7 +1207,7 @@ Ah, you're back! Thanks for returning the hunting gun. I hope the hunt went well
 
 Excellent work! The White Stag is a rare and elusive creature. I'm sure it'll make for a fine trophy. I'll make sure the gun is in good shape for the next hunter.
 
-Now that you've completed the hunt, you'll need to take the White Stag's carcass to a taxidermist to have it preserved properly. The taxidermist is located on Feldpard Island at the Truck Stop. It's on the south side of the island, right after the bridge leading to Feldpard Island.
+Now that you've completed the hunt, you'll need to take the White Stag's carcass to a taxidermist to have it preserved properly. The taxidermist is located on Foréval Island at the Truck Stop. It's on the south side of the island, right after the bridge leading to Foréval Island.
 
 Once you've done that, be sure to return to Marcus Eldridge at the Gramados Town Hall to report your progress and find out what comes next.
 

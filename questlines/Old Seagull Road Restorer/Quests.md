@@ -1,6 +1,6 @@
 # Quests - Old Seagull Road Restorer
 
-> Generated from the live CustomNPCs data at main-repository revision `962d385`.
+> Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
 > Source paths and IDs are retained so this page can be maintained against the game files.
 
 ## Rebuild the Roof Frame
@@ -64,7 +64,7 @@ The wood should help him rebuild the roof beams of the old house. He gives me a 
 
 Tomás refuses to install cheap factory windows in the historic house he is restoring.
 
-He asked for 15 Hand-crafted Glass Panes - dungeon style, the kind made at Atelier de la Verrière on Feldpard Island.
+He asked for 15 Hand-crafted Glass Panes - dungeon style, the kind made at Atelier de la Verrière on Foréval Island.
 
 **Objective**
 

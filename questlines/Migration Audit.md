@@ -1,6 +1,6 @@
 # Questline Migration Audit
 
-> Audit of the live CustomNPCs data at main-repository revision `962d385`.
+> Audit of the live CustomNPCs data at main-repository revision `8b58c03`.
 > These are source-data findings, not mistakes introduced by the Markdown migration.
 
 ## Broken References
@@ -46,15 +46,7 @@ The imported text is intentionally unchanged from the live files. These occurren
 
 | Record | Source | Outdated name | Current name |
 |---|---|---|---|
-| Quest **Restore the Windows** (`2`) | `world/customnpcs/quests/Old Seagull Road Restorer/2.json` | Feldpard | Foréval |
-| Quest **Step 5: Find the Taxidermist** (`82`) | `world/customnpcs/quests/PERMIT - ML - Chapter 3/82.json` | Feldpard | Foréval |
-| Quest **Step 7: Deliver the Carcass** (`83`) | `world/customnpcs/quests/PERMIT - ML - Chapter 3/83.json` | Feldpard | Foréval |
-| Quest **Step 8: Return to Marcus Eldridge** (`84`) | `world/customnpcs/quests/PERMIT - ML - Chapter 3/84.json` | Feldpard | Foréval |
-| Quest **Across the Island** (`159`) | `world/customnpcs/quests/The Sand from Crystal Cove/159.json` | Feldpard | Foréval |
-| Dialogue **p2.1 - Return** (`278`) | `world/customnpcs/dialogs/PERMIT - ML - Ranger Samuel/278.json` | Feldpard | Foréval |
-| Dialogue **Question 1 - Island of Origin** (`506`) | `world/customnpcs/dialogs/Under Pressure Quizz/506.json` | Feldpard | Foréval |
-| Dialogue **Back Again?** (`592`) | `world/customnpcs/dialogs/The Sand from Crystal Cove/592.json` | Feldpard | Foréval |
-| Dialogue **p6.2.1 - Accept Glass Offer** (`613`) | `world/customnpcs/dialogs/Old Seagull Road Restorer/613.json` | Feldpard | Foréval |
+| — | — | — | No known outdated names detected. |
 
 ## Coverage Notes
 

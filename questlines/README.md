@@ -2,7 +2,7 @@
 
 This directory is the wiki maintenance view of the CustomNPCs quest and quest-related dialogue data in the main Gramados repository.
 
-**Imported source revision:** [`962d385`](https://github.com/Legends-of-Gramdatis/gramados-v2/commit/962d3859563855531093096f55f0065f99fc83da)
+**Imported source revision:** [`8b58c03`](https://github.com/Legends-of-Gramdatis/gramados-v2/commit/8b58c03d7a8f4d8a0fb264d85013984bcb652c65)
 
 See [Migration Audit](Migration%20Audit.md) for broken references, placeholders, stale labels, and other source issues exposed during this import.
 

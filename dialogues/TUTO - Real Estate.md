@@ -282,3 +282,27 @@ Naturally, finding another player willing to buy directly may still be preferabl
 
 * Back to Selling a Property
 * Back to Real Estate Overview
+
+---
+
+---
+
+<!-- BEGIN GENERATED LIVE SOURCE MAP -->
+## Live Source Mapping
+
+> Live CustomNPCs revision: `8b58c03`. The existing prose above is preserved as maintained wiki content.
+
+| Dialogue ID | Live page title | Source |
+|---:|---|---|
+| `667` | p0 - Real Estate and Housing | `world/customnpcs/dialogs/TUTO - Real Estate/667.json` |
+| `668` | p1 - Buying a Property | `world/customnpcs/dialogs/TUTO - Real Estate/668.json` |
+| `669` | p1.2 - Requesting a Region | `world/customnpcs/dialogs/TUTO - Real Estate/669.json` |
+| `670` | p2 - Property Values | `world/customnpcs/dialogs/TUTO - Real Estate/670.json` |
+| `671` | p2.1 - Requesting a Revaluation | `world/customnpcs/dialogs/TUTO - Real Estate/671.json` |
+| `672` | p3 - My Properties | `world/customnpcs/dialogs/TUTO - Real Estate/672.json` |
+| `673` | p4 - Properties and Professions | `world/customnpcs/dialogs/TUTO - Real Estate/673.json` |
+| `674` | p5 - Selling a Property | `world/customnpcs/dialogs/TUTO - Real Estate/674.json` |
+| `675` | p5.1 - Selling Quickly | `world/customnpcs/dialogs/TUTO - Real Estate/675.json` |
+| `676` | p1.1 - Finding Properties for Sale | `world/customnpcs/dialogs/TUTO - Real Estate/676.json` |
+| `677` | p1.3 - Financing a Property | `world/customnpcs/dialogs/TUTO - Real Estate/677.json` |
+<!-- END GENERATED LIVE SOURCE MAP -->
