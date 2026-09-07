@@ -1,15 +1,55 @@
 # Gramados Island GeoPres - Gramados City
 
-> Maintained city-wide presentation for Gramados City. This document contains the main city presentation and the district-selection page only. Each district presentation is maintained as a separate linear dialogue.
+> Maintained Town Hall entry and city-wide presentation for Gramados City. Each district presentation is maintained as a separate linear dialogue.
 
 # Structure
 
 | Component | Pages | Purpose |
 |---|---|---|
+| Gramados City Town Hall entry | `GCE.0 → GCE.1` | Welcomes the player after the newcomer arrival process and offers the three standard island-presentation subjects |
 | Gramados City presentation | `GC.0 → GC.1 → GC.2 → GC.3 → GC.4` | Gives a concise city-wide introduction without replacing the district presentations |
 | District selection | `GC.D0` | Lets the player choose one of the city's five established district presentations or close the dialogue |
 
-The city presentation may be entered from the Gramados City Town Hall introduction or from the Gramados Island settlements selection. It is always read linearly and leads to the district selection only after the city-wide presentation is complete.
+The Town Hall entry acknowledges that newcomers first pass through the Immigration Office and State Hotels. Its second page offers **The Island**, **The Town**, and **The Jobs**. The city presentation may be entered from that choice or from the Gramados Island settlements selection. It is always read linearly and leads to the district selection only after the city-wide presentation is complete.
+
+---
+
+# Gramados City Town Hall Entry
+
+## GCE.0 - Welcome to Gramados City Town Hall
+
+**Dialogue ID:** *Unassigned*  
+**Source group:** `GeoPres - Gramados Island`
+
+**NPC Text**
+
+Welcome to Gramados City Town Hall. The Immigration Office and State Hotels now handle a newcomer's first arrival, but Town Hall remains one of the first civic places most people encounter once their onboarding is complete.
+
+From here, I can help you understand the capital and the island around it.
+
+**Player Input Options**
+
+* What can you tell me about this place?
+  → **GCE.1 - What Can I Present?**
+
+---
+
+## GCE.1 - What Can I Present?
+
+**Dialogue ID:** *Unassigned*
+
+**NPC Text**
+
+Gramados City is only one part of Gramados Island, though it is by far its largest settlement. I can present the wider island, explain how the capital developed, or show you what kinds of work are available locally.
+
+**Player Input Options**
+
+* Tell me about Gramados Island.
+  → **GI-ISLAND-INTRODUCTION - Reserved island-presentation target**
+* Tell me about Gramados City.
+  → **GC.0 - The Capital**
+* What work is available here?
+  → **GI-JOBS-NODE - Reserved Gramados Island jobs target**
 
 ---
 
@@ -22,9 +62,9 @@ The city presentation may be entered from the Gramados City Town Hall introducti
 
 **NPC Text**
 
-Gramados City is the largest city on Gramados Island and the capital of the country of Gramados. For many newcomers, its Town Hall is their first point of arrival, but the city stretches far beyond this civic centre.
+Gramados City is the largest city on Gramados Island and the capital of the country of Gramados. Although the Immigration Office and State Hotels receive newcomers first, Town Hall is often one of the next landmarks they encounter.
 
-It is a layered metropolis shaped by trade, industry, migration, and generations of rebuilding.
+The city itself stretches far beyond this civic center. It is a layered metropolis shaped by trade, industry, migration, and generations of rebuilding.
 
 **Player Input Options**
 
@@ -90,7 +130,7 @@ Some places recovered through reinvention, while others still carry the scars of
 
 **NPC Text**
 
-Modern Gramados City is a major centre of administration, commerce, services, industry, and transport. Civic towers, factories, workshops, dense housing, coastal destinations, and hillside estates all belong to the same city.
+Modern Gramados City is a major center of administration, commerce, services, industry, and transport. Civic towers, factories, workshops, dense housing, coastal destinations, and hillside estates all belong to the same city.
 
 Its brick, wood, iron, and glass architecture is often called Gramadosian, but no single style defines it. The contrast between its districts is the clearest expression of its character.
 
@@ -138,7 +178,11 @@ These notes are not player-facing dialogue.
 
 | Origin | Target |
 |---|---|
-| Gramados City Town Hall introduction — **The Town** | `GC.0 - The Capital` |
+| Gramados City Town Hall NPC | `GCE.0 - Welcome to Gramados City Town Hall` |
+| Mr Conrad tutorial hand-off | `GCE.0 - Welcome to Gramados City Town Hall` |
+| `GCE.1` option **The Island** | `GI-ISLAND-INTRODUCTION` |
+| `GCE.1` option **The Town** | `GC.0 - The Capital` |
+| `GCE.1` option **The Jobs** | `GI-JOBS-NODE` |
 | Gramados Island settlements selection — **Gramados City** | `GC.0 - The Capital` |
 | `GC.4 - A City of Contrasts` | `GC.D0 - Districts of Gramados City` |
 
@@ -157,6 +201,8 @@ The five targets remain reserved until their dedicated district presentations ar
 ## Content Boundaries
 
 * The city-wide presentation establishes Gramados City's identity, broad development, present role, and architectural character.
+* The Town Hall is presented as an early post-arrival civic destination, not as the newcomer's first arrival point.
+* The Immigration Office and State Hotels are acknowledged without reproducing the onboarding dialogue or their procedures.
 * Detailed district histories, landmarks, streets, services, businesses, local warnings, and named redevelopment projects belong to the relevant district presentations.
 * Jobs and their mechanics remain in the Gramados Island Jobs presentation.
 * The Citrus Fall is acknowledged as a city-defining event, but its date, victims, locations, and reconstruction belong to the Citrus Alley presentation.
