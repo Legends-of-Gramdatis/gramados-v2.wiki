@@ -241,14 +241,14 @@ They belong to one country without becoming identical parts of it.
 
 Gramados Island is the main island of the country and one of its most important centres of population, trade, and development.
 
-It contains Gramados City, but the island and city are not the same thing. The island also includes land, communities, infrastructure, and activities beyond the capital itself.
+It contains Gramados City, but the island and city are not the same thing. The island also includes other settlements, landscapes, infrastructure, and activities beyond the capital itself.
 
-I can give you a separate local presentation when you are ready to learn those details.
+Those local details belong to a separate island-wide presentation. I can direct you to it when you are ready.
 
 **Player Input Options**
 
-- Tell me about Gramados Island.
-  → **LOCAL-GI-ENTRY - Gramados Island Local Presentation**
+- How can I learn more about Gramados Island?
+  → **p6.5 - Gramados Island Introduction**
 - What is Gramados City?
   → **p3.3 - Gramados City**
 - What is Gramados Royal Island?
@@ -272,8 +272,8 @@ The royal family also resides elsewhere, on Gramados Royal Island.
 
 **Player Input Options**
 
-- Tell me about Gramados City.
-  → **LOCAL-GC-ENTRY - Gramados City Local Presentation**
+- How can I learn more about Gramados City?
+  → **p6.5 - Gramados Island Introduction**
 - Where is the rest of the government located?
   → **p4.3 - Government Across the Archipelago**
 - Tell me about Gramados Royal Island.
@@ -622,24 +622,24 @@ Modern Gramados is therefore one connected country whose institutions and commun
 
 **NPC Text**
 
-The broad history of Gramados is only the beginning. Each island, town, and city has its own identity and its own stories.
+The broad history of Gramados is only the beginning. Each island and each of its settlements has its own identity and stories.
 
-Town Halls are the best place to begin. Their local guides can introduce the surrounding area and point you toward places worth visiting.
+Town Hall guides can introduce the island around them. The place where you meet a guide determines where the explanation begins, but you can continue from there to learn about the wider island.
 
-Since you are here in Gramados City, I can personally present both Gramados Island and the city to you.
+Here, I can do the same for Gramados Island.
 
 **Player Input Options**
 
-- Tell me about Gramados Island.
-  → **LOCAL-GI-ENTRY - Gramados Island Local Presentation**
-- Tell me about Gramados City.
-  → **LOCAL-GC-ENTRY - Gramados City Local Presentation**
-- Who explains the other islands, towns, and cities?
+- How do local Town Hall guides work?
   → **p6.1 - Local Guides in Town Halls**
-- What do local presentations cover?
-  → **p6.2 - What Local Presentations Cover**
+- What can a local guide explain?
+  → **p6.2 - What Island Presentations Cover**
+- Why does the starting point change between Town Halls?
+  → **p6.3 - Different Town Halls, Different Starting Points**
 - How else can I discover lore?
-  → **p6.3 - Lore Beyond Town Halls**
+  → **p6.4 - Lore Beyond Town Halls**
+- Can you introduce me to Gramados Island?
+  → **p6.5 - Gramados Island Introduction**
 - Back to Lore and History
   → **p0 - Lore and History**
 
@@ -649,20 +649,20 @@ Since you are here in Gramados City, I can personally present both Gramados Isla
 
 **NPC Text**
 
-When you arrive somewhere new, visit its Town Hall and look for a local guide.
+When you arrive on an unfamiliar island, one of its Town Halls is a good place to begin.
 
-That person can introduce the island, town, or city, explain what makes it distinctive, and direct you toward its important places and opportunities.
+The guides across that island draw from the same island-wide presentation. You do not have to visit every settlement simply to understand the whole island.
 
-I fulfil that role here for Gramados Island and Gramados City. Elsewhere, you will need to speak with the guide responsible for that area.
+Where you ask still matters, however: the guide begins with the place where you are standing before offering subjects from farther afield.
 
 **Player Input Options**
 
 - What do local guides explain?
-  → **p6.2 - What Local Presentations Cover**
-- Tell me about Gramados Island.
-  → **LOCAL-GI-ENTRY - Gramados Island Local Presentation**
-- Tell me about Gramados City.
-  → **LOCAL-GC-ENTRY - Gramados City Local Presentation**
+  → **p6.2 - What Island Presentations Cover**
+- Why does their starting point change?
+  → **p6.3 - Different Town Halls, Different Starting Points**
+- Can you introduce me to Gramados Island?
+  → **p6.5 - Gramados Island Introduction**
 - Back to Learning About Local Places
   → **p6 - Learning About Local Places**
 - Back to Lore and History
@@ -670,22 +670,47 @@ I fulfil that role here for Gramados Island and Gramados City. Elsewhere, you wi
 
 ---
 
-## p6.2 - What Local Presentations Cover
+## p6.2 - What Island Presentations Cover
 
 **NPC Text**
 
-A local guide may explain the area's geography, settlements, districts, transport, services, jobs, industries, landmarks, traditions, and public history.
+A local guide may explain an island's geography, settlements, districts, transport, services, jobs, industries, landmarks, traditions, and public history.
 
-The available subjects depend on the place. A large city may require several topics, while a small settlement may have only a short presentation.
+The available subjects depend on the island and on what is known about it. These presentations are meant to orient you, not replace every tutorial or discovery.
 
-These introductions cover public knowledge. More personal, uncertain, or hidden stories must be discovered elsewhere.
+Detailed mechanics belong in the other tutorials, while personal, disputed, or hidden stories must be found elsewhere.
 
 **Player Input Options**
 
 - Who provides these presentations?
   → **p6.1 - Local Guides in Town Halls**
+- Why does the starting point change?
+  → **p6.3 - Different Town Halls, Different Starting Points**
 - How else can I discover lore?
-  → **p6.3 - Lore Beyond Town Halls**
+  → **p6.4 - Lore Beyond Town Halls**
+- Back to Learning About Local Places
+  → **p6 - Learning About Local Places**
+- Back to Lore and History
+  → **p0 - Lore and History**
+
+---
+
+## p6.3 - Different Town Halls, Different Starting Points
+
+**NPC Text**
+
+A guide begins with the settlement where you meet them. In another Town Hall, the same island-wide presentation may begin with that community instead.
+
+Those are different entrances to the same body of information, not separate town-only guides. From either entrance, you can continue toward the wider island and its other settlements.
+
+That is also why there is no single opening conversation to which every local guide can send you back.
+
+**Player Input Options**
+
+- What does an island presentation cover?
+  → **p6.2 - What Island Presentations Cover**
+- Can you introduce me to Gramados Island?
+  → **p6.5 - Gramados Island Introduction**
 - Back to Learning About Local Places
   → **p6 - Learning About Local Places**
 - Back to Lore and History
@@ -695,20 +720,20 @@ These introductions cover public knowledge. More personal, uncertain, or hidden 
 
 ---
 
-## p6.3 - Lore Beyond Town Halls
+## p6.4 - Lore Beyond Town Halls
 
 **NPC Text**
 
-Town Hall guides provide a public overview, but much of Gramados's history is found by exploring.
+Town Hall guides provide public orientation, but much of Gramados's history is found by exploring.
 
-Read plaques, monuments, books, and archives. Speak with local inhabitants. Visit historic buildings, working industries, ruins, and abandoned sites. Quests may also reveal stories that are not available through an ordinary presentation.
+Read plaques, monuments, books, and archives. Speak with local inhabitants. Visit historic buildings, working industries, ruins, and abandoned sites. Quests may reveal stories that do not belong in an ordinary public presentation.
 
 Remember that people can offer opinions, memories, or legends rather than unquestionable facts.
 
 **Player Input Options**
 
 - What do Town Hall presentations cover?
-  → **p6.2 - What Local Presentations Cover**
+  → **p6.2 - What Island Presentations Cover**
 - Where can I find a local guide?
   → **p6.1 - Local Guides in Town Halls**
 - Back to Learning About Local Places
@@ -720,13 +745,41 @@ Remember that people can offer opinions, memories, or legends rather than unques
 
 ---
 
+## p6.5 - Gramados Island Introduction
+
+**NPC Text**
+
+Here in Gramados City Town Hall, I can set the general tutorial aside and introduce Gramados Island as a local guide.
+
+That presentation covers Gramados City, the island's other settlements, and the wider island itself. Since you are speaking with me in Gramados City, we will begin there rather than with a generic island opening.
+
+Once we begin, the local presentation continues independently and closes when you are finished.
+
+**Player Input Options**
+
+- Yes. Introduce me to Gramados Island.
+  → **GRAMADOS-ISLAND-GP-CITY-ENTRY - Gramados Island presentation, Gramados City entry**
+- How would this work in another Town Hall?
+  → **p6.3 - Different Town Halls, Different Starting Points**
+- What can you explain there?
+  → **p6.2 - What Island Presentations Cover**
+- Back to Learning About Local Places
+  → **p6 - Learning About Local Places**
+- Thank you!
+  → **Closes the dialogue**
+
+---
+
 # Backend Integration Notes
 
 These notes are not player-facing dialogue.
 
-- `LOCAL-GI-ENTRY` should link to the reworked **Gramados Island local presentation**, currently organized under the backend source group `GeoPres - Gramados Island`.
-- `LOCAL-GC-ENTRY` should link to the reworked **Gramados City local presentation**, currently organized under the backend source group `GeoPres - Gramados City`.
-- The term `GeoPres` must not appear in any NPC text or player option.
-- Both local branches are presented by Mr Conrad.
-- Both local branches should provide a route back to **p6 - Learning About Local Places**.
-- The numeric dialogue IDs should be assigned when the pages are implemented in CustomNPCs.
+- `GRAMADOS-ISLAND-GP-CITY-ENTRY` belongs to the separate `dialogues/Geo Pres/GeoPres - Gramados Island.md` maintenance file.
+- It is the Gramados City Town Hall entry into the shared Gramados Island presentation, not a universal first page.
+- Future Town Halls elsewhere on Gramados Island must enter the same dialogue through their own settlement-specific pages.
+- The only direct link from this tutorial to that local presentation is on **p6.5 - Gramados Island Introduction**.
+- Pages p3.2 and p3.3 lead to p6.5 instead of linking independently into local material.
+- Navigation is one-way: the Gramados Island presentation must not link back to p6.5, p6, p0, or any tutorial page.
+- The island-wide presentation must not offer a universal **Back to the first page** shortcut. Terminal pages should use **Thank you!** or another natural closing option.
+- The backend term `GeoPres` must not appear in any NPC text or player option.
+- Numeric dialogue IDs should be assigned when the pages are implemented in CustomNPCs.

@@ -1,6 +1,6 @@
 # TUTO - Lore and History - General Dialogue Architecture
 
-This document defines the structure of Mr Conrad's general **Lore and History** tutorial branch. It intentionally contains no NPC dialogue text and does not define the detailed local presentation pages for Gramados Island or Gramados City.
+This document defines the structure of Mr Conrad's general **Lore and History** tutorial branch. It intentionally contains no NPC dialogue text and does not define the island-wide local presentation for Gramados Island.
 
 ## Scope
 
@@ -13,8 +13,8 @@ Detailed local presentations belong to guides in Town Halls. The existing `GeoPr
 | **Gramados Era** | The historical and gameplay setting in which modern Gramados exists | Yes |
 | **Gramados Archipelago** | The geographical group of islands | Yes, at overview level only |
 | **Country of Gramados** | The country extending across the Gramados Archipelago, with government institutions spread across most of it | Yes |
-| **Gramados Island** | The main island of the archipelago and country | Entry point only; details belong to its local presentation |
-| **Gramados City** | The main city of Gramados Island and capital of the country | Entry point only; details belong to its local presentation |
+| **Gramados Island** | The main island of the archipelago and country | General definition and one hand-off to its separate island-wide presentation |
+| **Gramados City** | The main city of Gramados Island and capital of the country | General definition only; local details belong to the Gramados Island presentation |
 | **Gramados Royal Island** | The island south of Gramados Island where the royal family resides | Yes, at overview level only |
 
 ## Division of Responsibilities
@@ -25,9 +25,11 @@ Detailed local presentations belong to guides in Town Halls. The existing `GeoPr
 | Country, archipelago, island, and city distinction | Settlements and districts | Personal stories |
 | National political structure | Local transport and services | Quest-sensitive discoveries |
 | Broad archipelago-wide history | Local jobs and industries | Secret sites and records |
-| How to find local lore | Landmarks, traditions, and public local history | Spoiler-sensitive lore |
+| How local guides and entry points work | Landmarks, traditions, and public local history | Spoiler-sensitive lore |
 
 The general tutorial must never reproduce an island directory, a district guide, or the detailed history of an individual region. Its role is to give the player the framework needed to understand those local presentations.
+
+Local presentations are organized **per island**, not per town. Every Town Hall on an island uses the same island-wide dialogue, but enters it through a page appropriate to that Town Hall. The player can then learn about the rest of the island and its settlements from that starting point.
 
 ## Structural Rules
 
@@ -35,6 +37,7 @@ The general tutorial must never reproduce an island directory, a district guide,
 - The main **Lore and History** hub uses all six choices and therefore has no **Back to Tutorial Overview** option.
 - Every secondary hub provides a route back to **Lore and History**.
 - Every leaf provides a route back to its local hub.
+- Those return-route rules apply only inside this tutorial branch, not after the hand-off to an island presentation.
 - Related cross-links may replace duplicate explanations.
 - Mr Conrad provides general orientation rather than reproducing wiki articles.
 - The Gramados Era calendar is used by default.
@@ -44,6 +47,11 @@ The general tutorial must never reproduce an island directory, a district guide,
 - Detailed regional conflicts, traditions, personalities, settlements, and landmarks belong to the relevant local presentation or discovery content.
 - Spoiler-sensitive information remains attached to quests, discoveries, or conditional dialogues.
 - **Gramthanix, the Sunstorm, rifts, and other future knowledge are not part of this public general branch.**
+- The Gramados Island presentation is stored outside the `Mr Conrad Tutorial` folder.
+- The tutorial has only one outbound hand-off to that presentation.
+- That hand-off uses the **Gramados City entry point**, because the tutorial is delivered by Mr Conrad in Gramados City Town Hall.
+- The hand-off is one-way. The island-wide presentation never links back to this tutorial.
+- An island-wide presentation has no universal **Back to the first page** option. Its terminal pages use natural closing choices such as **Thank you!** because different Town Halls enter through different pages.
 
 ---
 
@@ -120,8 +128,10 @@ There is deliberately no route from this page back to the Tutorial Overview.
 ### Navigation
 
 - How did this world develop? → p5
+- How can one country contain so many different regions? → p3.5
 - Back to the Gramados Era → p2
 - Back to Lore and History → p0
+- Thank you! → Close dialogue
 
 ## p2.2 - Before the Gramados Era
 
@@ -134,9 +144,11 @@ There is deliberately no route from this page back to the Tutorial Overview.
 
 ### Navigation
 
-- What ended the old era? → p2.3
+- What was the Sundering? → p2.3
+- What happened after it? → p5.1
 - Back to the Gramados Era → p2
 - Back to Lore and History → p0
+- Thank you! → Close dialogue
 
 ## p2.3 - The Sundering and Year 0
 
@@ -151,6 +163,7 @@ There is deliberately no route from this page back to the Tutorial Overview.
 
 - What happened after the Sundering? → p5.1
 - How does the calendar work? → p2.4
+- What existed before the Sundering? → p2.2
 - Back to the Gramados Era → p2
 - Back to Lore and History → p0
 
@@ -170,6 +183,7 @@ There is deliberately no route from this page back to the Tutorial Overview.
 - What are the broad periods of Gramados history? → p5
 - Back to the Gramados Era → p2
 - Back to Lore and History → p0
+- Thank you! → Close dialogue
 
 ---
 
@@ -201,6 +215,7 @@ There is deliberately no route from this page back to the Tutorial Overview.
 
 - Why are the islands so different? → p3.5
 - How is the country governed? → p4
+- Where can I learn about individual islands? → p6
 - Back to General Geography → p3
 - Back to Lore and History → p0
 
@@ -214,7 +229,7 @@ There is deliberately no route from this page back to the Tutorial Overview.
 
 ### Navigation
 
-- Tell me about Gramados Island → **LOCAL-GI-ENTRY** *(reserved local-presentation target)*
+- How can I learn more about Gramados Island? → p6.5
 - What is Gramados City? → p3.3
 - What is Gramados Royal Island? → p3.4
 - Back to General Geography → p3
@@ -233,8 +248,9 @@ There is deliberately no route from this page back to the Tutorial Overview.
 
 ### Navigation
 
-- Tell me about Gramados City → **LOCAL-GC-ENTRY** *(reserved local-presentation target)*
-- How does the capital relate to the government? → p4.2
+- How can I learn more about Gramados City? → p6.5
+- Where is the rest of the government located? → p4.3
+- Tell me about Gramados Royal Island. → p3.4
 - Back to General Geography → p3
 - Back to Lore and History → p0
 
@@ -254,6 +270,7 @@ There is deliberately no route from this page back to the Tutorial Overview.
 - What is Gramados Island? → p3.2
 - Back to General Geography → p3
 - Back to Lore and History → p0
+- Thank you! → Close dialogue
 
 ## p3.5 - Regional Identity Within Gramados
 
@@ -269,6 +286,7 @@ There is deliberately no route from this page back to the Tutorial Overview.
 - How does local government work? → p4.5
 - Back to General Geography → p3
 - Back to Lore and History → p0
+- Thank you! → Close dialogue
 
 ---
 
@@ -298,6 +316,7 @@ There is deliberately no route from this page back to the Tutorial Overview.
 
 - What is the role of the royal family? → p4.2
 - Where is the government located? → p4.3
+- How does local government work? → p4.5
 - Back to Government of Gramados → p4
 - Back to Lore and History → p0
 
@@ -317,6 +336,7 @@ There is deliberately no route from this page back to the Tutorial Overview.
 - Where is the government located? → p4.3
 - Back to Government of Gramados → p4
 - Back to Lore and History → p0
+- Thank you! → Close dialogue
 
 ## p4.3 - Government Across the Archipelago
 
@@ -331,6 +351,7 @@ There is deliberately no route from this page back to the Tutorial Overview.
 
 - Why are many ministries on Verdanite? → p4.4
 - How does local administration work? → p4.5
+- What role does Gramados City play? → p3.3
 - Back to Government of Gramados → p4
 - Back to Lore and History → p0
 
@@ -349,6 +370,7 @@ There is deliberately no route from this page back to the Tutorial Overview.
 - Where can I learn about Verdanite? → p6.1
 - Back to Government of Gramados → p4
 - Back to Lore and History → p0
+- Thank you! → Close dialogue
 
 ## p4.5 - Local Government and Town Halls
 
@@ -365,6 +387,7 @@ There is deliberately no route from this page back to the Tutorial Overview.
 - Tell me about regional identity. → p3.5
 - Back to Government of Gramados → p4
 - Back to Lore and History → p0
+- Thank you! → Close dialogue
 
 ---
 
@@ -398,6 +421,7 @@ This branch provides a shared historical spine only. Named regional wars, revolu
 - What happened at Year 0? → p2.3
 - Back to Development of Modern Gramados → p5
 - Back to Lore and History → p0
+- Thank you! → Close dialogue
 
 ## p5.2 - Regional Powers and Societies
 
@@ -413,6 +437,7 @@ This branch provides a shared historical spine only. Named regional wars, revolu
 - Where can I learn the history of a particular island? → p6
 - Back to Development of Modern Gramados → p5
 - Back to Lore and History → p0
+- Thank you! → Close dialogue
 
 ## p5.3 - Industrial Transformation
 
@@ -426,6 +451,7 @@ This branch provides a shared historical spine only. Named regional wars, revolu
 
 - How did the modern country emerge? → p5.4
 - What defines the Gramados Era today? → p2.1
+- Where can I learn about local industries? → p6
 - Back to Development of Modern Gramados → p5
 - Back to Lore and History → p0
 
@@ -442,6 +468,7 @@ This branch provides a shared historical spine only. Named regional wars, revolu
 
 - How is the country governed today? → p4
 - How is Gramados organized geographically? → p3
+- Where can I learn about regional history? → p6
 - Back to Development of Modern Gramados → p5
 - Back to Lore and History → p0
 
@@ -449,54 +476,73 @@ This branch provides a shared historical spine only. Named regional wars, revolu
 
 # Branch 6 - Discovering Local Lore
 
-## p6 - Local Lore and Town Hall Guides
+## p6 - Learning About Local Places
 
 | Player choice | Target |
 |---|---|
-| Tell me about Gramados Island. | **LOCAL-GI-ENTRY** *(reserved)* |
-| Tell me about Gramados City. | **LOCAL-GC-ENTRY** *(reserved)* |
-| Who explains the other islands, towns, and cities? | p6.1 |
-| What do local presentations cover? | p6.2 |
-| How else can I discover lore? | p6.3 |
+| How do local Town Hall guides work? | p6.1 |
+| What can a local guide explain? | p6.2 |
+| Why does the starting point change between Town Halls? | p6.3 |
+| How else can I discover lore? | p6.4 |
+| Can you introduce me to Gramados Island? | p6.5 |
 | Back to Lore and History | p0 |
 
-Mr Conrad is both the general tutorial guide and the local guide for Gramados Island and Gramados City. The first two targets are intentionally reserved and are not developed in this document.
+Mr Conrad is both the general tutorial guide and one of the local guides for Gramados Island. The tutorial remains separate from the island-wide local dialogue even though he presents both.
 
 ## p6.1 - Local Guides in Town Halls
 
 ### Purpose
 
-- Explain that Town Halls contain someone able to present the relevant island, town, or city.
+- Explain that Town Halls contain someone able to present the island and its settlements.
 - Establish local guides as the primary entry point for regional public lore.
-- Tell players to visit the Town Hall of the place they want to understand.
-- Establish that Mr Conrad fulfils this role for Gramados Island and Gramados City.
+- Tell players to visit a Town Hall on the island they want to understand.
+- Explain that every Town Hall on an island uses the same island-wide body of information.
+- Establish that Mr Conrad fulfils this role in Gramados City for Gramados Island.
 - Avoid creating a remote island directory inside the general tutorial.
 
 ### Navigation
 
 - What do local guides explain? → p6.2
-- Tell me about Gramados Island → **LOCAL-GI-ENTRY** *(reserved)*
-- Tell me about Gramados City → **LOCAL-GC-ENTRY** *(reserved)*
-- Back to Local Lore and Town Hall Guides → p6
+- Why does their starting point change? → p6.3
+- Can you introduce me to Gramados Island? → p6.5
+- Back to Learning About Local Places → p6
 - Back to Lore and History → p0
 
-## p6.2 - What Local Presentations Cover
+## p6.2 - What Island Presentations Cover
 
 ### Purpose
 
-- Explain that local guides may cover local identity, geography, settlements, districts, transport, public services, jobs, industries, landmarks, traditions, and public history.
-- Clarify that the available subjects depend on the place and on how much established lore it currently has.
+- Explain that local guides may cover island identity, geography, settlements, districts, transport, public services, jobs, industries, landmarks, traditions, and public history.
+- Clarify that the available subjects depend on the island and on how much established lore it currently has.
 - Keep detailed gameplay instructions in the appropriate Mr Conrad tutorial branches.
 - Keep hidden or quest-sensitive information outside the public local presentation.
 
 ### Navigation
 
 - Who provides these presentations? → p6.1
-- How else can I discover lore? → p6.3
-- Back to Local Lore and Town Hall Guides → p6
+- Why does the starting point change? → p6.3
+- How else can I discover lore? → p6.4
+- Back to Learning About Local Places → p6
 - Back to Lore and History → p0
 
-## p6.3 - Lore Beyond Town Halls
+## p6.3 - Different Town Halls, Different Starting Points
+
+### Purpose
+
+- Explain that the local presentation begins with the settlement where the player meets the guide.
+- Explain that this is only an entry point into a shared island-wide dialogue, not a separate town-only presentation.
+- Establish that the player can continue from that local starting point to information about the wider island and its other settlements.
+- Avoid exposing backend terminology or implementation details.
+
+### Navigation
+
+- What does an island presentation cover? → p6.2
+- Can you introduce me to Gramados Island? → p6.5
+- Back to Learning About Local Places → p6
+- Back to Lore and History → p0
+- Thank you! → Close dialogue
+
+## p6.4 - Lore Beyond Town Halls
 
 ### Purpose
 
@@ -507,21 +553,41 @@ Mr Conrad is both the general tutorial guide and the local guide for Gramados Is
 ### Navigation
 
 - What do Town Hall presentations cover? → p6.2
-- Back to Local Lore and Town Hall Guides → p6
+- Where can I find a local guide? → p6.1
+- Back to Learning About Local Places → p6
 - Back to Lore and History → p0
+- Thank you! → Close dialogue
+
+## p6.5 - Gramados Island Hand-off
+
+### Purpose
+
+- Establish that Mr Conrad can also provide the local presentation for Gramados Island.
+- Explain that this presentation includes Gramados City and the island's other settlements.
+- Explain that it will begin at the Gramados City entry point because that is where the player is speaking to him.
+- Keep all actual island and town information outside the tutorial.
+
+### Navigation
+
+- Introduce me to Gramados Island. → **GRAMADOS-ISLAND-GP-CITY-ENTRY**
+- How would this work in another Town Hall? → p6.3
+- What will the presentation cover? → p6.2
+- Back to Learning About Local Places → p6
+- Thank you! → Close dialogue
 
 ---
 
-# Reserved Local-Presentation Entry Points
+# Gramados Island Presentation Integration
 
-These targets are defined only so the general branch can be wired correctly. Their internal architecture and dialogue text will be designed separately. In the game data they may still use `GeoPres` as a backend source-group name, but the term must not be displayed to players.
+The target below is defined only so the general branch can be wired correctly. The island-wide architecture and dialogue text will be designed separately. In the game data it may still use `GeoPres` as a backend source-group name, but the term must not be displayed to players.
 
-| Reserved target | Future responsibility | Presenter |
-|---|---|---|
-| **LOCAL-GI-ENTRY** | Gramados Island local presentation | Mr Conrad |
-| **LOCAL-GC-ENTRY** | Gramados City local presentation | Mr Conrad |
+| Reserved target | Future responsibility | Entry context | Presenter |
+|---|---|---|---|
+| **GRAMADOS-ISLAND-GP-CITY-ENTRY** | Gramados Island and all of its settlements | Gramados City Town Hall | Mr Conrad |
 
-The general branch may link to these targets from p3, p4, and p6. The local branches should provide a route back to **Local Lore and Town Hall Guides** without reproducing the general Era, geography, politics, or calendar explanations.
+Only p6.5 links directly to this target. Pages p3.2 and p3.3 lead to p6.5 so the boundary between general and local material is explicit.
+
+The future `GeoPres - Gramados Island` file will contain every entry point used across Gramados Island. The Gramados City entry will be one of them; other settlements will enter through their own pages. No local page links back to p6.5, p6, p0, or a universal GeoPres opening page. Terminal choices close the dialogue.
 
 ---
 
@@ -565,7 +631,8 @@ No unconfirmed detail should be invented merely to fill one of these pages.
 3. Implement general geography and the country hierarchy.
 4. Confirm political canon, then implement the government branch.
 5. Implement the broad historical spine using only archipelago-wide developments.
-6. Implement the local-lore guidance pages and reserve both local-presentation entry targets.
-7. Build the Gramados Island local presentation separately.
-8. Build the Gramados City local presentation separately.
-9. Perform a final pass for page length, duplicate information, hardcoded years, local-history leakage, and missing return routes.
+6. Implement the local-lore guidance pages and the single tutorial hand-off.
+7. Build the complete Gramados Island presentation, including Gramados City and every other settlement, in the separate `Geo Pres` folder.
+8. Give each Town Hall its own entry point into that shared island-wide dialogue.
+9. Verify that the tutorial hand-off reaches the Gramados City entry and that the local dialogue contains no shortcut to a universal first page.
+10. Perform a final pass for page length, duplicate information, hardcoded years, local-history leakage, and missing or incorrect routes.
