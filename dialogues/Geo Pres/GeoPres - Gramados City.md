@@ -19,7 +19,7 @@ The Town Hall entry acknowledges that newcomers first pass through the Immigrati
 ## GCE.0 - Welcome to Gramados City Town Hall
 
 **Dialogue ID:** `730`
-**Source group:** `GeoPres - Gramados Island`
+**Source group:** `GeoPres - Gramados City`
 
 **NPC Text**
 
@@ -49,7 +49,7 @@ Gramados City is only one part of Gramados Island, though it is by far its large
 * Tell me about Gramados City.
   → **GC.0 - The Capital** (`724`)
 * What work is available here?
-  → **GIJ.0 - Starter Jobs on Gramados Island** (`123`)
+  → **GIJ.0 - Jobs and Opportunities on Gramados Island** (`123`)
 
 ---
 
@@ -58,7 +58,7 @@ Gramados City is only one part of Gramados Island, though it is by far its large
 ## GC.0 - The Capital
 
 **Dialogue ID:** `724`
-**Source group:** `GeoPres - Gramados Island`
+**Source group:** `GeoPres - Gramados City`
 
 **NPC Text**
 
@@ -182,7 +182,7 @@ These notes are not player-facing dialogue.
 | Mr Conrad tutorial hand-off | `GCE.0 - Welcome to Gramados City Town Hall` (`730`) |
 | `GCE.1` option **The Island** | `GI-ISLAND-INTRODUCTION` |
 | `GCE.1` option **The Town** | `GC.0 - The Capital` (`724`) |
-| `GCE.1` option **The Jobs** | `GIJ.0 - Starter Jobs on Gramados Island` (`123`) |
+| `GCE.1` option **The Jobs** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
 | Gramados Island settlements selection — **Gramados City** | `GC.0 - The Capital` (`724`) |
 | `GC.4 - A City of Contrasts` | `GC.D0 - Districts of Gramados City` (`729`) |
 

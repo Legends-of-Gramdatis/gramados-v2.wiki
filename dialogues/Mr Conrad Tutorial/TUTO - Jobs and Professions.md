@@ -1,6 +1,6 @@
 # TUTO - Jobs and Professions
 
-> The general tutorial explains the kinds of work available in Gramados. Island-specific Starter Jobs, their local presentations, and access to Hiring Agencies belong to the corresponding local GeoPres.
+> The general tutorial explains the kinds of work available in Gramados. Island-specific jobs, property-based professions, and access to Hiring Agencies belong to the corresponding local presentation.
 >
 > `ZEPRECATED` is the intentional maintenance prefix used to sort retired pages at the end of the CustomNPCs dialogue list.
 
@@ -16,8 +16,8 @@ To help you navigate, let's break things down into three main categories of jobs
 
 **Player Input Options**
 
-* Tell me about Starter Jobs on Gramados Island.
-  → **GIJ.0 - Starter Jobs on Gramados Island**, maintained in `dialogues/Geo Pres/GeoPres - Jobs.md`
+* Tell me about jobs on Gramados Island.
+  → **GIJ.0 - Jobs and Opportunities on Gramados Island** (`123`), maintained in `dialogues/Geo Pres/GeoPres - Jobs.md`
 * What are Established Professions?
   → **361 — p2.0 - Established Professions**
 * How do I found my own industry?
@@ -125,11 +125,14 @@ To start, you'll need to buy materials like clay, fuel, and mortar from the quar
 
 Established Professions are more advanced and often require investments in specific assets, like land or specialized equipment. They yield higher profits and offer more control over what you produce and how you operate. I can give you more information on these jobs once you're ready.
 
-*Placeholder*
+Farms, Garages, and Dealerships can unlock professions that are not available through a Hiring Agency. The exact opportunities vary between islands, so the local Town Hall guide is the best place to discover them.
 
 **Player Input Options**
 
-*No player input options.*
+* Show me the property-based professions on Gramados Island.
+  → **GIJ.P0 - Property-Based Professions**, maintained in `dialogues/Geo Pres/GeoPres - Jobs.md`
+* Back to Jobs Overview
+  → **356 — p0.0 - Jobs and Professions Branch**
 
 ---
 

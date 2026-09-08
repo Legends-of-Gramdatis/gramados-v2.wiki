@@ -29,11 +29,11 @@ Welcome to Gramados Island, the largest and most developed island in the Gramado
 
 **Player Input Options**
 
-* [Continue] — opens **Island Presentation p2** (`115`)
+* [Continue] — opens **p0.1 - Island Topics** (`115`)
 
 ---
 
-## Island Presentation p2
+## p0.1 - Island Topics
 
 <!-- Source: world/customnpcs/dialogs/GeoPres - Gramados Island/115.json -->
 **Dialogue ID:** `115`
@@ -56,7 +56,7 @@ Now, if you're looking for specific information about our island, feel free to c
 **Player Input Options**
 
 * [Transportation Details] — opens **p1.0 - Island Infrastructure** (`118`)
-* [Island Job Opportunities] — opens **GIJ.0 - Starter Jobs on Gramados Island** (`123`), maintained in `GeoPres - Jobs.md`
+* [Island Job Opportunities] — opens **GIJ.0 - Jobs and Opportunities on Gramados Island** (`123`), maintained in `GeoPres - Jobs.md`
 * [Towns and Villages of Gramados Island] — opens **p3.0 - Settlements of Gramados Island** (`122`)
 * [Explore Gramados Island's Landmarks] — opens **p2.0 - Island Landmarks** (`120`)
 

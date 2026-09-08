@@ -19,7 +19,7 @@ The town presentation can be entered from either `BE.1` or the future Gramados I
 ## BE.0 - Welcome to Blackrode
 
 **Dialogue ID:** `716`
-**Source group:** `GeoPres - Gramados Island`
+**Source group:** `GeoPres - Blackrode`
 
 **NPC Text**
 
@@ -51,7 +51,7 @@ I can introduce you to the wider island, explain Blackrode itself, or show you w
 * Tell me about Blackrode.
   → **BT.0 - Blackrode Today** (`718`)
 * What work is available here?
-  → **GIJ.0 - Starter Jobs on Gramados Island** (`123`)
+  → **GIJ.0 - Jobs and Opportunities on Gramados Island** (`123`)
 
 ---
 
@@ -60,7 +60,7 @@ I can introduce you to the wider island, explain Blackrode itself, or show you w
 ## BT.0 - Blackrode Today
 
 **Dialogue ID:** `718`
-**Source group:** `GeoPres - Gramados Island`
+**Source group:** `GeoPres - Blackrode`
 
 **NPC Text**
 
@@ -171,7 +171,7 @@ These notes are not player-facing dialogue.
 | Blackrode Town Hall NPC | `BE.0 - Welcome to Blackrode` (`716`) |
 | `BE.1` option **The Island** | `GI-ISLAND-INTRODUCTION` |
 | `BE.1` option **The Town** | `BT.0 - Blackrode Today` (`718`) |
-| `BE.1` option **The Jobs** | `GIJ.0 - Starter Jobs on Gramados Island` (`123`) |
+| `BE.1` option **The Jobs** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
 | Future Gramados Island settlements node | `BT.0 - Blackrode Today` (`718`) |
 
 `GI-ISLAND-INTRODUCTION` remains reserved until the main Gramados Island structure is rewritten. The Jobs route is now implemented as `GIJ.0` in `GeoPres - Jobs.md`.
