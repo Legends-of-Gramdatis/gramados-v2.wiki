@@ -18,7 +18,7 @@ The Town Hall entry acknowledges that newcomers first pass through the Immigrati
 
 ## GCE.0 - Welcome to Gramados City Town Hall
 
-**Dialogue ID:** *Unassigned*  
+**Dialogue ID:** `730`
 **Source group:** `GeoPres - Gramados Island`
 
 **NPC Text**
@@ -30,13 +30,13 @@ From here, I can help you understand the capital and the island around it.
 **Player Input Options**
 
 * What can you tell me about this place?
-  → **GCE.1 - What Can I Present?**
+  → **GCE.1 - What Can I Present?** (`731`)
 
 ---
 
 ## GCE.1 - What Can I Present?
 
-**Dialogue ID:** *Unassigned*
+**Dialogue ID:** `731`
 
 **NPC Text**
 
@@ -47,9 +47,9 @@ Gramados City is only one part of Gramados Island, though it is by far its large
 * Tell me about Gramados Island.
   → **GI-ISLAND-INTRODUCTION - Reserved island-presentation target**
 * Tell me about Gramados City.
-  → **GC.0 - The Capital**
+  → **GC.0 - The Capital** (`724`)
 * What work is available here?
-  → **GI-JOBS-NODE - Reserved Gramados Island jobs target**
+  → **GIJ.0 - Starter Jobs on Gramados Island** (`123`)
 
 ---
 
@@ -57,7 +57,7 @@ Gramados City is only one part of Gramados Island, though it is by far its large
 
 ## GC.0 - The Capital
 
-**Dialogue ID:** *Unassigned*  
+**Dialogue ID:** `724`
 **Source group:** `GeoPres - Gramados Island`
 
 **NPC Text**
@@ -69,13 +69,13 @@ The city itself stretches far beyond this civic center. It is a layered metropol
 **Player Input Options**
 
 * How did the city begin?
-  → **GC.1 - A City Rooted in Citrus**
+  → **GC.1 - A City Rooted in Citrus** (`725`)
 
 ---
 
 ## GC.1 - A City Rooted in Citrus
 
-**Dialogue ID:** *Unassigned*
+**Dialogue ID:** `725`
 
 **NPC Text**
 
@@ -86,13 +86,13 @@ That early trade shaped the city's northern coast and identity, even after citru
 **Player Input Options**
 
 * What replaced the citrus economy?
-  → **GC.2 - Industry and Expansion**
+  → **GC.2 - Industry and Expansion** (`726`)
 
 ---
 
 ## GC.2 - Industry and Expansion
 
-**Dialogue ID:** *Unassigned*
+**Dialogue ID:** `726`
 
 **NPC Text**
 
@@ -103,13 +103,13 @@ The city did not grow according to one plan. Each generation built for different
 **Player Input Options**
 
 * Did that growth continue smoothly?
-  → **GC.3 - Loss and Reinvention**
+  → **GC.3 - Loss and Reinvention** (`727`)
 
 ---
 
 ## GC.3 - Loss and Reinvention
 
-**Dialogue ID:** *Unassigned*
+**Dialogue ID:** `727`
 
 **NPC Text**
 
@@ -120,13 +120,13 @@ Some places recovered through reinvention, while others still carry the scars of
 **Player Input Options**
 
 * What kind of city emerged from all of that?
-  → **GC.4 - A City of Contrasts**
+  → **GC.4 - A City of Contrasts** (`728`)
 
 ---
 
 ## GC.4 - A City of Contrasts
 
-**Dialogue ID:** *Unassigned*
+**Dialogue ID:** `728`
 
 **NPC Text**
 
@@ -137,7 +137,7 @@ Its brick, wood, iron, and glass architecture is often called Gramadosian, but n
 **Player Input Options**
 
 * Could you introduce me to those districts?
-  → **GC.D0 - Districts of Gramados City**
+  → **GC.D0 - Districts of Gramados City** (`729`)
 
 ---
 
@@ -145,7 +145,7 @@ Its brick, wood, iron, and glass architecture is often called Gramadosian, but n
 
 ## GC.D0 - Districts of Gramados City
 
-**Dialogue ID:** *Unassigned*
+**Dialogue ID:** `729`
 
 **NPC Text**
 
@@ -178,13 +178,13 @@ These notes are not player-facing dialogue.
 
 | Origin | Target |
 |---|---|
-| Gramados City Town Hall NPC | `GCE.0 - Welcome to Gramados City Town Hall` |
-| Mr Conrad tutorial hand-off | `GCE.0 - Welcome to Gramados City Town Hall` |
+| Gramados City Town Hall NPC | `GCE.0 - Welcome to Gramados City Town Hall` (`730`) |
+| Mr Conrad tutorial hand-off | `GCE.0 - Welcome to Gramados City Town Hall` (`730`) |
 | `GCE.1` option **The Island** | `GI-ISLAND-INTRODUCTION` |
-| `GCE.1` option **The Town** | `GC.0 - The Capital` |
-| `GCE.1` option **The Jobs** | `GI-JOBS-NODE` |
-| Gramados Island settlements selection — **Gramados City** | `GC.0 - The Capital` |
-| `GC.4 - A City of Contrasts` | `GC.D0 - Districts of Gramados City` |
+| `GCE.1` option **The Town** | `GC.0 - The Capital` (`724`) |
+| `GCE.1` option **The Jobs** | `GIJ.0 - Starter Jobs on Gramados Island` (`123`) |
+| Gramados Island settlements selection — **Gramados City** | `GC.0 - The Capital` (`724`) |
+| `GC.4 - A City of Contrasts` | `GC.D0 - Districts of Gramados City` (`729`) |
 
 ## District Wiring
 

@@ -1,3 +1,9 @@
+# TUTO - Jobs and Professions
+
+> The general tutorial explains the kinds of work available in Gramados. Island-specific Starter Jobs, their local presentations, and access to Hiring Agencies belong to the corresponding local GeoPres.
+>
+> `ZEPRECATED` is the intentional maintenance prefix used to sort retired pages at the end of the CustomNPCs dialogue list.
+
 ## p0.0 - Jobs and Professions Branch
 
 **Dialogue ID:** `356`
@@ -10,24 +16,24 @@ To help you navigate, let's break things down into three main categories of jobs
 
 **Player Input Options**
 
-* Tell me about Starter Jobs.
-  → **357 — p1.0 - Starter Jobs**
+* Tell me about Starter Jobs on Gramados Island.
+  → **GIJ.0 - Starter Jobs on Gramados Island**, maintained in `dialogues/Geo Pres/GeoPres - Jobs.md`
 * What are Established Professions?
   → **361 — p2.0 - Established Professions**
 * How do I found my own industry?
   → **362 — p3.0 - Founding Your Own Industry**
 * Can you explain how the wholesale system works?
   → **Unlinked target (`Dialog: -1`)**
-* I'd like to take a tour to locate each starter job across Gramados.
-  → **366 — p4.0 - trip to starter jobs (quest)**
 * Back to Tutorial Overview
   → **349 — p0.4**
 
 ---
 
-## p1.0 - Starter Jobs
+## ZEPRECATED - p1.0 - Starter Jobs
 
 **Dialogue ID:** `357`
+
+**Page Status:** Retired. The overview now links to **Starter Jobs on Gramados Island** in the local GeoPres.
 
 **NPC Text**
 
@@ -48,9 +54,11 @@ Here are the current Starter Jobs available. Choose one to learn more.
 
 ---
 
-## p1.1.0 - Lumberjack
+## ZEPRECATED - p1.1.0 - Lumberjack
 
 **Dialogue ID:** `358`
+
+**Page Status:** Retired. The maintained local presentation is **Gramados Royal Lumberjack** in `GeoPres - Jobs.md`.
 
 **NPC Text**
 
@@ -67,9 +75,11 @@ For higher profits, it's recommended to deliver a variety of logs rather than ju
 
 ---
 
-## p1.2.0 - Concrete Worker
+## ZEPRECATED - p1.2.0 - Concrete Worker
 
 **Dialogue ID:** `359`
+
+**Page Status:** Retired. The maintained local presentation is **Concrete Factory Worker** in `GeoPres - Jobs.md`.
 
 **NPC Text**
 
@@ -86,9 +96,11 @@ To make concrete, you'll need to purchase sand, gravel and clay from quarries. T
 
 ---
 
-## p1.3.0 - Terracotta Worker
+## ZEPRECATED - p1.3.0 - Terracotta Worker
 
 **Dialogue ID:** `360`
+
+**Page Status:** Retired. The maintained local presentation is **Terracotta Factory Worker** in `GeoPres - Jobs.md`.
 
 **NPC Text**
 
@@ -189,9 +201,13 @@ Founding your own industry lets you have a direct impact on Gramados' economy. Y
 
 ---
 
-## p4.0 - trip to starter jobs (quest)
+## ZEPRECATED - p4.0 - trip to starter jobs (quest)
 
 **Dialogue ID:** `366`
+
+**Page Status:** Retired. Remove this option from the Jobs and Professions overview.
+
+**Quest Behavior:** Must not start a Hiring Agency quest.
 
 **NPC Text**
 
@@ -208,9 +224,13 @@ Ah, so you're interested in finding where all the starter jobs are located! Grea
 
 ---
 
-## p4.1
+## ZEPRECATED - p4.1
 
 **Dialogue ID:** `367`
+
+**Page Status:** Retired and no longer reachable from the maintained tutorial.
+
+**Quest Behavior:** Set the page's quest trigger to none. The Gramados Hiring Agency quest starts only from the **Gramados Hiring Agency Hook**.
 
 **NPC Text**
 
@@ -225,9 +245,13 @@ Your first stop will be the Gramados City Hiring Agency, just a few blocks west.
 
 ---
 
-## p4.2
+## ZEPRECATED - p4.2
 
 **Dialogue ID:** `368`
+
+**Page Status:** Retired and no longer reachable from the maintained tutorial.
+
+**Quest Behavior:** Set the page's quest trigger to none. The Gramados Hiring Agency quest starts only from the **Gramados Hiring Agency Hook**.
 
 **NPC Text**
 

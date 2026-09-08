@@ -3,36 +3,7 @@
 > Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
 > Page IDs, links, quest triggers, locks, and commands are retained for maintenance.
 
-## Island Presentation p2
-
-<!-- Source: world/customnpcs/dialogs/GeoPres - Gramados Island/115.json -->
-**Dialogue ID:** `115`
-**Source group:** `GeoPres - Gramados Island`
-
-**NPC Text**
-
-**Cities and Towns:**
-
-- Gramados Island is home to the thriving Gramados City, our capital and largest city.
-
-- You'll also find the charming small town of Petrolhead, offering its unique charm and services.
-
-**Industrial Heritage:**
-
-- During the industrial revolution, Gramados Island embraced industrialization wholeheartedly. As a result, you can discover many factories across the island, some of which have been left in a state of abandonment.
-
-Now, if you're looking for specific information about our island, feel free to choose one of the following options:
-
-**Player Input Options**
-
-* [Transportation Details] — opens **Island Transportation p1** (`118`)
-* [Island Job Opportunities] — opens **Job List** (`123`)
-* [Towns and Villages of Gramados Island] — opens **Town List** (`122`)
-* [Explore Gramados Island's Landmarks] — opens **Landmarks p1** (`120`)
-
----
-
-## Island Presentation p1
+## p0.0 - Gramados Island
 
 <!-- Source: world/customnpcs/dialogs/GeoPres - Gramados Island/117.json -->
 **Dialogue ID:** `117`
@@ -62,7 +33,36 @@ Welcome to Gramados Island, the largest and most developed island in the Gramado
 
 ---
 
-## Island Transportation p1
+## Island Presentation p2
+
+<!-- Source: world/customnpcs/dialogs/GeoPres - Gramados Island/115.json -->
+**Dialogue ID:** `115`
+**Source group:** `GeoPres - Gramados Island`
+
+**NPC Text**
+
+**Cities and Towns:**
+
+- Gramados Island is home to the thriving Gramados City, our capital and largest city.
+
+- You'll also find the charming small town of Petrolhead, offering its unique charm and services.
+
+**Industrial Heritage:**
+
+- During the industrial revolution, Gramados Island embraced industrialization wholeheartedly. As a result, you can discover many factories across the island, some of which have been left in a state of abandonment.
+
+Now, if you're looking for specific information about our island, feel free to choose one of the following options:
+
+**Player Input Options**
+
+* [Transportation Details] — opens **p1.0 - Island Infrastructure** (`118`)
+* [Island Job Opportunities] — opens **GIJ.0 - Starter Jobs on Gramados Island** (`123`), maintained in `GeoPres - Jobs.md`
+* [Towns and Villages of Gramados Island] — opens **p3.0 - Settlements of Gramados Island** (`122`)
+* [Explore Gramados Island's Landmarks] — opens **p2.0 - Island Landmarks** (`120`)
+
+---
+
+## p1.0 - Island Infrastructure
 
 <!-- Source: world/customnpcs/dialogs/GeoPres - Gramados Island/118.json -->
 **Dialogue ID:** `118`
@@ -82,11 +82,11 @@ Transportation on Gramados Island is quite well-developed, and we're proud to of
 
 **Player Input Options**
 
-* [Continue] — opens **Island Transportation p2** (`119`)
+* [Continue] — opens **p1.1 - Transport Connections** (`119`)
 
 ---
 
-## Island Transportation p2
+## p1.1 - Transport Connections
 
 <!-- Source: world/customnpcs/dialogs/GeoPres - Gramados Island/119.json -->
 **Dialogue ID:** `119`
@@ -116,7 +116,7 @@ Whether you're traveling by road, air, or sea, we strive to make your transporta
 
 ---
 
-## Landmarks p1
+## p2.0 - Island Landmarks
 
 <!-- Source: world/customnpcs/dialogs/GeoPres - Gramados Island/120.json -->
 **Dialogue ID:** `120`
@@ -136,11 +136,11 @@ Gramados Island is not only known for its economy and transportation but also bo
 
 **Player Input Options**
 
-* [Continue] — opens **Landmarks p2** (`121`)
+* [Continue] — opens **p2.1 - Notable Landmarks** (`121`)
 
 ---
 
-## Landmarks p2
+## p2.1 - Notable Landmarks
 
 <!-- Source: world/customnpcs/dialogs/GeoPres - Gramados Island/121.json -->
 **Dialogue ID:** `121`
@@ -164,7 +164,7 @@ Feel free to explore these landmarks, and if you have any questions or need dire
 
 ---
 
-## Town List
+## p3.0 - Settlements of Gramados Island
 
 <!-- Source: world/customnpcs/dialogs/GeoPres - Gramados Island/122.json -->
 **Dialogue ID:** `122`
@@ -198,36 +198,3 @@ Both towns offer their unique experiences, and you're welcome to explore either,
 
 * [Gramados] — opens **Gramados City p1 Presentation** (`125`)
 * [Petrolton] — dialogue
-
----
-
-## Job List
-
-<!-- Source: world/customnpcs/dialogs/GeoPres - Gramados Island/123.json -->
-**Dialogue ID:** `123`
-**Source group:** `GeoPres - Gramados Island`
-
-**NPC Text**
-
-Gramados Island offers a range of job opportunities to cater to various interests and skills. Here are a couple of the island-specific jobs:
-
-1. **Citrus Farmer:**
-
-- While the island no longer has active citrus farmers due to the industrial revolution, Gramados Island is committed to reviving this historical occupation.
-
-- If you're passionate about citrus farming and wish to bring this job back to life, we're here to support you. We can help finance your citrus farm, ensuring this tradition continues to thrive.
-
-2. **Lumberjack:**
-
-- Gramados Island is renowned for its large lumber production, making lumberjack work a prevalent job.
-
-- As a lumberjack, you'll contribute to our island's thriving wood industry, ensuring a steady supply of wood for various purposes.
-
-These are just a couple of the island-specific job options. For additional job opportunities, I'd recommend exploring the towns of Gramados Island, particularly Gramados City and Petrolton. Each town offers its unique employment opportunities to suit different skill sets and interests.
-
-If you have any specific questions about these jobs or wish to explore other opportunities in the towns, please feel free to inquire further.
-
-**Player Input Options**
-
-* [Citrus Farmer] — opens **HTGAJ - Gramados Citrus Farmer** (`124`)
-* [Lumberjack] — opens **HTGAJ - lumberjack** (`110`)

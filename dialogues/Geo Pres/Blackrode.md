@@ -18,7 +18,7 @@ The town presentation can be entered from either `BE.1` or the future Gramados I
 
 ## BE.0 - Welcome to Blackrode
 
-**Dialogue ID:** *Unassigned*  
+**Dialogue ID:** `716`
 **Source group:** `GeoPres - Gramados Island`
 
 **NPC Text**
@@ -30,13 +30,13 @@ An old village survives beneath layers of worker housing, roadside development, 
 **Player Input Options**
 
 * How did Blackrode become like this?
-  → **BE.1 - What Can I Present?**
+  → **BE.1 - What Can I Present?** (`717`)
 
 ---
 
 ## BE.1 - What Can I Present?
 
-**Dialogue ID:** *Unassigned*
+**Dialogue ID:** `717`
 
 **NPC Text**
 
@@ -49,9 +49,9 @@ I can introduce you to the wider island, explain Blackrode itself, or show you w
 * Tell me about Gramados Island.
   → **GI-ISLAND-INTRODUCTION - Reserved island-presentation target**
 * Tell me about Blackrode.
-  → **BT.0 - Blackrode Today**
+  → **BT.0 - Blackrode Today** (`718`)
 * What work is available here?
-  → **GI-JOBS-NODE - Reserved Gramados Island jobs target**
+  → **GIJ.0 - Starter Jobs on Gramados Island** (`123`)
 
 ---
 
@@ -59,7 +59,7 @@ I can introduce you to the wider island, explain Blackrode itself, or show you w
 
 ## BT.0 - Blackrode Today
 
-**Dialogue ID:** *Unassigned*  
+**Dialogue ID:** `718`
 **Source group:** `GeoPres - Gramados Island`
 
 **NPC Text**
@@ -71,13 +71,13 @@ It can appear disorderly, but every layer reflects a different attempt to keep t
 **Player Input Options**
 
 * What stood here before all of that?
-  → **BT.1 - The Citrus Village**
+  → **BT.1 - The Citrus Village** (`719`)
 
 ---
 
 ## BT.1 - The Citrus Village
 
-**Dialogue ID:** *Unassigned*
+**Dialogue ID:** `719`
 
 **NPC Text**
 
@@ -88,13 +88,13 @@ That quiet identity began to disappear when the Twingo Juice Factory established
 **Player Input Options**
 
 * What changed when the factory arrived?
-  → **BT.2 - Becoming a Factory Town**
+  → **BT.2 - Becoming a Factory Town** (`720`)
 
 ---
 
 ## BT.2 - Becoming a Factory Town
 
-**Dialogue ID:** *Unassigned*
+**Dialogue ID:** `720`
 
 **NPC Text**
 
@@ -105,13 +105,13 @@ The factory brought work and population, but it also reshaped Blackrode faster t
 **Player Input Options**
 
 * What happened when the factory needed fewer workers?
-  → **BT.3 - Automation and Decline**
+  → **BT.3 - Automation and Decline** (`721`)
 
 ---
 
 ## BT.3 - Automation and Decline
 
-**Dialogue ID:** *Unassigned*
+**Dialogue ID:** `721`
 
 **NPC Text**
 
@@ -122,13 +122,13 @@ Shops closed, houses emptied, and neglected buildings fell into ruin. The town t
 **Player Input Options**
 
 * Was anything done to revive the town?
-  → **BT.4 - The Freight Revival**
+  → **BT.4 - The Freight Revival** (`722`)
 
 ---
 
 ## BT.4 - The Freight Revival
 
-**Dialogue ID:** *Unassigned*
+**Dialogue ID:** `722`
 
 **NPC Text**
 
@@ -139,13 +139,13 @@ It helped create a new roadside economy, but much of Blackrode's historic centre
 **Player Input Options**
 
 * What is Blackrode like now?
-  → **BT.5 - A Town of Many Layers**
+  → **BT.5 - A Town of Many Layers** (`723`)
 
 ---
 
 ## BT.5 - A Town of Many Layers
 
-**Dialogue ID:** *Unassigned*
+**Dialogue ID:** `723`
 
 **NPC Text**
 
@@ -168,13 +168,13 @@ These notes are not player-facing dialogue.
 
 | Origin | Target |
 |---|---|
-| Blackrode Town Hall NPC | `BE.0 - Welcome to Blackrode` |
+| Blackrode Town Hall NPC | `BE.0 - Welcome to Blackrode` (`716`) |
 | `BE.1` option **The Island** | `GI-ISLAND-INTRODUCTION` |
-| `BE.1` option **The Town** | `BT.0 - Blackrode Today` |
-| `BE.1` option **The Jobs** | `GI-JOBS-NODE` |
-| Future Gramados Island settlements node | `BT.0 - Blackrode Today` |
+| `BE.1` option **The Town** | `BT.0 - Blackrode Today` (`718`) |
+| `BE.1` option **The Jobs** | `GIJ.0 - Starter Jobs on Gramados Island` (`123`) |
+| Future Gramados Island settlements node | `BT.0 - Blackrode Today` (`718`) |
 
-`GI-ISLAND-INTRODUCTION` and `GI-JOBS-NODE` are reserved until the main Gramados Island structure is written.
+`GI-ISLAND-INTRODUCTION` remains reserved until the main Gramados Island structure is rewritten. The Jobs route is now implemented as `GIJ.0` in `GeoPres - Jobs.md`.
 
 ## Content Boundaries
 

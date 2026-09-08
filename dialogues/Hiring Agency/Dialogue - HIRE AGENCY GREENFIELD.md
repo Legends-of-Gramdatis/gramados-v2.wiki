@@ -1,6 +1,31 @@
+# Greenfield Hiring Agency - Dialogue Tree
+
+## Entry Availability
+
+The agency is unlocked by the **Greenfield Hiring Agency Hook** in `HIRE AGENCY - Greenfield Hook.md`.
+
+### p-1 Unavailable
+
+**Dialogue ID:** *Unassigned*
+
+**Availability:** Before **Greenfield Hiring Agency Hook** (`710`) has been seen.
+
+**NPC Text:**
+Hello. Before I can register you for work, speak with a local guide and review the jobs available on Greenfield Island. Once that guide directs you to this agency, return and I will explain your options.
+
+**Player Input:**
+
+* I will speak with a local guide first. *(→ close)*
+
+---
+
 # Welcome branch
 
 ### p0-1 Welcome
+
+**Dialogue ID:** `615`
+
+**Availability:** After **Greenfield Hiring Agency Hook** (`710`) has been seen.
 
 **NPC Text:**
 Welcome to the Greenfield Hire Agency. If you are looking for work on this island, I can help you understand how employment works here.

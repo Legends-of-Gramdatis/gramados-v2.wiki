@@ -1,170 +1,160 @@
-# Dialogue - GeoPres - Jobs
+# Gramados Island GeoPres - Local Starter Jobs
 
-> Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
-> Page IDs, links, quest triggers, locks, and commands are retained for maintenance.
+> Maintained local jobs presentation for Gramados Island. It introduces the three Starter Jobs handled by the Gramados Island Hiring Agency and uses the shared hiring hook for every application route.
 
-## HTGAJ - lumberjack
+# Structure
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Jobs/110.json -->
+| Component | Page | Purpose |
+|---|---|---|
+| Local jobs selection | `GIJ.0` | Presents the three Starter Jobs available through the island's Hiring Agency |
+| Royal Lumberjack | `GIJ.1` | Gives a short introduction to the island's forestry job |
+| Concrete Factory Worker | `GIJ.2` | Gives a short introduction to concrete production |
+| Terracotta Factory Worker | `GIJ.3` | Gives a short introduction to terracotta production |
+| Shared application hook | Dialogue `623` | Starts the travel quest, unlocks the Hiring Agency, and closes the presentation |
+
+`GIJ.0` can be reached from every Gramados Island Town Hall entry or from the island opportunities section. Each job page either leads to the shared Hiring Agency hook or ends with a natural closing phrase. There is no shortcut back to the selection page.
+
+---
+
+# Local Jobs Selection
+
+## GIJ.0 - Starter Jobs on Gramados Island
+
+<!-- Replaces: world/customnpcs/dialogs/GeoPres - Gramados Island/123.json -->
+**Dialogue ID:** `123`
+**Source group:** `GeoPres - Gramados Island`
+
+**NPC Text**
+
+Gramados Island offers three Starter Jobs for people who want to earn their first income without purchasing a workplace: Royal Lumberjack, Concrete Factory Worker, and Terracotta Factory Worker.
+
+The island also has professions tied to privately owned farms, garages, and other properties, but those follow a different path. Which Starter Job would you like to hear about?
+
+**Player Input Options**
+
+* Tell me about the Royal Lumberjack job.
+  → **GIJ.1 - Gramados Royal Lumberjack**
+* Tell me about concrete work.
+  → **GIJ.2 - Concrete Factory Worker**
+* Tell me about terracotta work.
+  → **GIJ.3 - Terracotta Factory Worker**
+* How do I apply for one of these jobs?
+  → **Gramados Hiring Agency Hook** (`623`)
+* That is all I needed, thank you.
+  → **Closes the dialogue**
+
+---
+
+# Job Presentations
+
+## GIJ.1 - Gramados Royal Lumberjack
+
+<!-- Rewrites: world/customnpcs/dialogs/GeoPres - Jobs/110.json -->
 **Dialogue ID:** `110`
 **Source group:** `GeoPres - Jobs`
 
 **NPC Text**
 
-To secure a job, simply reach out to one of our staff members. They will guide you through the process, which involves interacting with a designated NPC. After this interaction, you'll be added to the Tree Farm region, granting you the necessary permissions for block breaking and placement. It's a straightforward and quick process to get you started on your new job.
+The Gramados Royal Lumberjack works from the Royal Sawmill in Pinoros Forest. Lumberjacks harvest trees from the designated worksite and deliver their logs into the island's timber market.
+
+Different species carry different values, and varied deliveries are generally worth more than relying on a single kind of wood. The job requires little equipment, making it well suited to newcomers.
 
 **Player Input Options**
 
-* *No player options are configured.*
+* How do I apply for this job?
+  → **Gramados Hiring Agency Hook** (`623`)
+* Thank you. I know what to expect now.
+  → **Closes the dialogue**
 
 ---
 
-## HTGAJ - Farmer
+## GIJ.2 - Concrete Factory Worker
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Jobs/114.json -->
-**Dialogue ID:** `114`
-**Source group:** `GeoPres - Jobs`
-
-**NPC Text**
-
-If you're interested in securing a job, you can reach out to one of our staff members. They will guide you through the process, which involves interacting with a designated NPC. This interaction will grant you access to the linked Wholesalers, where you can purchase seeds and saplings for planting, as well as sell your harvested crops and fruits.
-
-**Player Input Options**
-
-* *No player options are configured.*
-
----
-
-## HTGAJ - Gramados Citrus Farmer
-
-<!-- Source: world/customnpcs/dialogs/GeoPres - Jobs/124.json -->
-**Dialogue ID:** `124`
-**Source group:** `GeoPres - Jobs`
-
-**NPC Text**
-
-Becoming a Citrus Farmer on Gramados Island is a unique opportunity, and it begins with your commitment and the help of our dedicated staff. Here's how you can embark on this journey:
-
-1. **Getting Started:**
-
-- To become a Citrus Farmer, you need to reach out to one of our staff members. They will guide you through the initial steps.
-
-- You'll be offered a Citrus Farm structure, which may sometimes be in need of restoration or even a mere ruin. These structures are available at a very affordable price, significantly below the actual land value.
-
-2. **Unlocking Wholesalers:**
-
-- To kickstart your Citrus Farm, you'll need to interact with a designated NPC who is instrumental in this process.
-
-- Once you've established your connection with this NPC, you'll unlock access to related wholesalers.
-
-- These wholesalers will provide you with the necessary resources, support, and expertise to cultivate your Citrus Farm successfully.
-
-Embracing the Citrus Farmer role is a rewarding endeavor, and we're committed to helping you make it a reality. Our island has a rich history of citrus farming, and we're excited to see this tradition thrive once again.
-
-If you have any questions or need more details about becoming a Citrus Farmer on Gramados Island, don't hesitate to ask.
-
-**Player Input Options**
-
-* *No player options are configured.*
-
----
-
-## HTGAJ - Concrete Factory - gramados
-
-<!-- Source: world/customnpcs/dialogs/GeoPres - Jobs/130.json -->
+<!-- Rewrites and consolidates: world/customnpcs/dialogs/GeoPres - Jobs/130.json and 131.json -->
 **Dialogue ID:** `130`
 **Source group:** `GeoPres - Jobs`
 
 **NPC Text**
 
-Becoming a Concrete Factory Worker at Blacksby Concrete in Gramados City is an opportunity to step into the industrial legacy of our city. Let's delve into the details of this role:
+Concrete Factory Workers produce construction materials at the Gramados Concrete Factory in Gramados City. Workers obtain sand, gravel, and clay, operate the factory's production machinery, then deliver the finished concrete through its export market.
 
-**Blacksby Concrete:**
-
-- Blacksby Concrete, our city's concrete factory, boasts a rich history dating back to the Industrial Revolution. The factory got its name due to significant investments made by a dedicated player who has breathed new life into this iconic establishment.
-
-- While the system may initially seem complex, it becomes intuitive once you get the hang of it. The factory's age brings an element of required maintenance, but it's worth the effort.
+The factory provides the costly industrial equipment, though workers must still manage their supply of raw materials and choose production according to demand.
 
 **Player Input Options**
 
-* [Continue] — opens **HTGAJ - Concrete Factory - Gramados - p2** (`131`)
+* How do I apply for this job?
+  → **Gramados Hiring Agency Hook** (`623`)
+* Thank you. I know what to expect now.
+  → **Closes the dialogue**
 
 ---
 
-## HTGAJ - Concrete Factory - Gramados - p2
+## GIJ.3 - Terracotta Factory Worker
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Jobs/131.json -->
-**Dialogue ID:** `131`
-**Source group:** `GeoPres - Jobs`
-
-**NPC Text**
-
-**Operational Process:**
-
-- As a Concrete Factory Worker, your primary tasks involve operating the Immersive Engineering mod concrete-making machines. These machines are responsible for producing concrete slabs and other concrete-related items, catering to the specific orders placed with the factory.
-
-- To source raw materials for concrete production, the factory office occasionally provides special offers, allowing you to acquire them at a lower cost. However, most of the time, you'll need to make a trip to the Quarry, located on the east side of Gramados City, to purchase your own raw materials.
-
-- Once the concrete has been produced, you'll return to the factory office to complete the final step: exporting the concrete products to generate a profit.
-
-**Getting Started:**
-
-- To embark on your journey as a Concrete Factory Worker, all you need to do is reach out to a staff member. They will guide you through the initial steps and introduce you to an NPC who holds the key to unlocking the necessary wholesalers and regions.
-
-Working at Blacksby Concrete offers a unique blend of tradition and modern industry, giving you the opportunity to contribute to Gramados City's industrial legacy. If you have any questions or require further information about this job, please don't hesitate to ask.
-
-**Player Input Options**
-
-* *No player options are configured.*
-
----
-
-## HTGAJ - Terracotta Factory - p1
-
-<!-- Source: world/customnpcs/dialogs/GeoPres - Jobs/132.json -->
+<!-- Rewrites and consolidates: world/customnpcs/dialogs/GeoPres - Jobs/132.json and 133.json -->
 **Dialogue ID:** `132`
 **Source group:** `GeoPres - Jobs`
 
 **NPC Text**
 
-As a Terracotta Factory Worker in Gramados City, you have the opportunity to be a part of the city's industrial heritage, dating back to the time of the Industrial Revolution. Let's explore the intricacies of this unique job:
+Terracotta Factory Workers continue one of Gramados City's older industries. They obtain clay, fuel, and mortar, then use the factory to produce bricks, pots, and other terracotta goods for export.
 
-**Terracotta Factory Evolution:**
-
-- The Gramados City Terracotta Factory has a rich history that stretches back to the Industrial Revolution. Originally, its primary focus was on brick production, a vital component for constructing buildings of that era.
-
-- However, as the advent of concrete began to replace brick buildings, the factory underwent a significant transformation. It diversified its product line and ventured into the production of pots and terracotta items. This transition necessitated substantial changes in the factory's operational systems.
-
-- Today, while the factory still continues to produce bricks, its primary focus lies in the creation of pottery and terracotta products, reflecting the evolving architectural and decorative preferences.
+The work offers several possible products rather than one fixed output, allowing workers to adapt their production to available materials and changing demand.
 
 **Player Input Options**
 
-* [Continue] — opens **HTGAJ - terracotta Factory - p2** (`133`)
+* How do I apply for this job?
+  → **Gramados Hiring Agency Hook** (`623`)
+* Thank you. I know what to expect now.
+  → **Closes the dialogue**
 
 ---
 
-## HTGAJ - terracotta Factory - p2
+# Backend Integration Notes
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Jobs/133.json -->
-**Dialogue ID:** `133`
-**Source group:** `GeoPres - Jobs`
+These notes are not player-facing dialogue.
 
-**NPC Text**
+## Entry Wiring
 
-**Token-Based System:**
+| Origin | Target |
+|---|---|
+| Gramados City Town Hall entry — **The Jobs** | `GIJ.0 - Starter Jobs on Gramados Island` (`123`) |
+| Blackrode Town Hall entry — **The Jobs** | `GIJ.0 - Starter Jobs on Gramados Island` (`123`) |
+| Future Gramados Island Town Hall entries — **The Jobs** | `GIJ.0 - Starter Jobs on Gramados Island` (`123`) |
+| Gramados Island opportunities section | `GIJ.0 - Starter Jobs on Gramados Island` (`123`) |
 
-- One unique feature of the Terracotta Factory job is its reliance on a token-based system. At the factory office, you'll receive a random allocation of tokens at regular intervals. These tokens play a crucial role in your job.
+## Hook Wiring
 
-- They are mandatory for purchasing the raw materials needed for production. While some resourceful workers may find alternative ways to acquire raw materials, the official channels involve utilizing these tokens.
+Every **How do I apply?** option targets **Gramados Hiring Agency Hook** (`623`), maintained in:
 
-- Moreover, when it comes to selling the finished terracotta and pottery products, tokens are also used as a currency.
+`dialogues/Hiring Agency/HIRE AGENCY - Gramados Hook.md`
 
-**Getting Started:**
+Opening dialogue `623` must:
 
-- To commence your journey as a Terracotta Factory Worker, simply approach a staff member and express your interest in the position. They will guide you through the initial steps and introduce you to an NPC who holds the key to unlocking the essential wholesalers and regions associated with this job.
+* start **Gramados Hiring Agency** quest `115`;
+* unlock the main Gramados Island Hiring Agency dialogue;
+* close without returning to `GIJ.0`.
 
-Working at the Gramados City Terracotta Factory provides a unique opportunity to be a part of the city's industrial history and contribute to its ongoing legacy. If you have any questions or require further information about this job, please feel free to ask.
+## Reused and Retired Pages
 
-**Player Input Options**
+| Dialogue ID | Treatment |
+|---|---|
+| `123` | Rewritten as `GIJ.0` |
+| `110` | Rewritten as `GIJ.1` |
+| `130` | Rewritten and shortened as `GIJ.2` |
+| `132` | Rewritten and shortened as `GIJ.3` |
+| `114` | Rename **ZEPRECATED - HTGAJ - Farmer** and retire the old generic Farmer application page |
+| `124` | Rename **ZEPRECATED - HTGAJ - Gramados Citrus Farmer** and retire it; citrus farming is an Advanced property-based profession |
+| `131` | Rename **ZEPRECATED - HTGAJ - Concrete Factory - Gramados - p2** and retire it after consolidation into **Concrete Factory Worker** |
+| `133` | Rename **ZEPRECATED - HTGAJ - Terracotta Factory - p2** and retire it after consolidation into **Terracotta Factory Worker** |
 
-* *No player options are configured.*
+`ZEPRECATED` is the intentional maintenance prefix used to sort retired pages at the end of the CustomNPCs dialogue list.
+
+## Content Boundaries
+
+* This branch presents only the Starter Jobs directly managed by the Gramados Island Hiring Agency.
+* Gramados Island currently permits up to two simultaneous Starter Jobs, but the exact limit is not stated in the presentation pages so configuration can change without making the guide obsolete.
+* Citrus Farmer and Mechanic are Advanced professions unlocked through qualifying property ownership or trusted access. They are acknowledged but not presented as Hiring Agency jobs.
+* Exact wages, prices, stock values, production recipes, and job limits are intentionally omitted.
+* Detailed worksite tours remain in the dedicated Starter Jobs Tour questline.
+* Player-facing text does not use backend structural terminology.

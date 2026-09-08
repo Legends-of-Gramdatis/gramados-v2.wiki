@@ -1,9 +1,8 @@
-# Quests - Hiring Agencies Tour
+# Quests - Hiring Agency Introductions
 
-> Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
-> Source paths and IDs are retained so this page can be maintained against the game files.
+> Maintained target state for the two independent Hiring Agency travel quests. Source paths and IDs are retained so the corresponding game data can be updated safely.
 
-## Step 1: Gramados Hiring Agency
+## Gramados Hiring Agency
 
 <!-- Source: world/customnpcs/quests/TUTO - Hiring Agencies Tour/115.json -->
 **Quest ID:** `115`
@@ -36,11 +35,15 @@ I’ve reached the Gramados Island Hiring Agency. I should talk to the Hiring Ma
 
 * Not repeatable
 
-> Completion triggers **Step 2: Greenfield Hiring Agency** (`116`).
+**Quest Chain**
+
+* `NextQuestId`: `-1`
+* `NextQuestTitle`: empty
+* This quest does not start the Greenfield destination automatically.
 
 ---
 
-## Step 2: Greenfield Hiring Agency
+## Greenfield Hiring Agency
 
 <!-- Source: world/customnpcs/quests/TUTO - Hiring Agencies Tour/116.json -->
 **Quest ID:** `116`
@@ -48,7 +51,7 @@ I’ve reached the Gramados Island Hiring Agency. I should talk to the Hiring Ma
 
 **Quest Log**
 
-Next up is the Greenfield Island Hiring Agency. I’ll use the Dynmap markers to help me navigate to the agency and explore the job options they have for new players.
+I’m on my way to the Greenfield Island Hiring Agency. I’ll use the Dynmap markers to help me locate it and explore the Starter Jobs available on the island.
 
 **Objective**
 
