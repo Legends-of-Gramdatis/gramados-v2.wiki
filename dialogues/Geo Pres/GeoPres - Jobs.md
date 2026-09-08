@@ -17,7 +17,7 @@
 | Dealership Owner | `GIJ.P3` | Introduces the larger automobile-business investment |
 | Shared application hook | **Gramados Hiring Agency Hook** | Starts the travel quest and unlocks the Hiring Agency for Starter Jobs |
 
-`GIJ.0` can be reached from every Gramados Island Town Hall entry, from the island opportunities section, and from the general Jobs and Professions tutorial. Once the player selects a category, each job or profession presentation ends naturally rather than returning to a shared first page.
+`GIJ.0` can be reached from the reusable Gramados Island guide, from the island topics page, and from the general Jobs and Professions tutorial. Job and profession pages may return to the reusable island guide, but never to a settlement-specific Town Hall welcome.
 
 ---
 
@@ -41,6 +41,8 @@ Property-based professions require you to purchase a suitable workplace, but the
   → **GIJ.S0 - Starter Jobs on Gramados Island** (`732`)
 * Tell me about property-based professions.
   → **GIJ.P0 - Property-Based Professions** (**Unassigned dialogue ID**)
+* What else can you tell me about Gramados Island?
+  → **GI.H0 - Gramados Island Guide** (`115`)
 * That is all I needed, thank you.
   → **Closes the dialogue**
 
@@ -70,6 +72,8 @@ These jobs are handled by the Gramados Hiring Agency. Which one would you like t
   → **GIJ.S3 - Terracotta Factory Worker** (`132`)
 * How do I apply for one of these jobs?
   → **Gramados Hiring Agency Hook** (`623`)
+* What else can you tell me about Gramados Island?
+  → **GI.H0 - Gramados Island Guide** (`115`)
 * That is all I needed, thank you.
   → **Closes the dialogue**
 
@@ -91,6 +95,8 @@ Different species carry different values, and varied deliveries are generally wo
 
 * How do I apply for this job?
   → **Gramados Hiring Agency Hook** (`623`)
+* What else can you tell me about Gramados Island?
+  → **GI.H0 - Gramados Island Guide** (`115`)
 * Thank you. I know what to expect now.
   → **Closes the dialogue**
 
@@ -112,6 +118,8 @@ The factory provides the costly industrial equipment, though workers must still 
 
 * How do I apply for this job?
   → **Gramados Hiring Agency Hook** (`623`)
+* What else can you tell me about Gramados Island?
+  → **GI.H0 - Gramados Island Guide** (`115`)
 * Thank you. I know what to expect now.
   → **Closes the dialogue**
 
@@ -133,6 +141,8 @@ The work offers several possible products rather than one fixed output, allowing
 
 * How do I apply for this job?
   → **Gramados Hiring Agency Hook** (`623`)
+* What else can you tell me about Gramados Island?
+  → **GI.H0 - Gramados Island Guide** (`115`)
 * Thank you. I know what to expect now.
   → **Closes the dialogue**
 
@@ -159,6 +169,8 @@ These professions require a greater investment than Starter Jobs, but offer more
   → **GIJ.P2 - Gramados Mechanic** (**Unassigned dialogue ID**)
 * What does a Dealership Owner do?
   → **GIJ.P3 - Dealership Owner** (**Unassigned dialogue ID**)
+* What else can you tell me about Gramados Island?
+  → **GI.H0 - Gramados Island Guide** (`115`)
 * That is enough for now, thank you.
   → **Closes the dialogue**
 
@@ -178,6 +190,8 @@ Use `!region lookFor Farm` to see Farms currently available for purchase and the
 
 **Player Input Options**
 
+* What else can you tell me about Gramados Island?
+  → **GI.H0 - Gramados Island Guide** (`115`)
 * Thank you. I will look for a suitable Farm.
   → **Closes the dialogue**
 
@@ -196,6 +210,8 @@ A Mechanic can also purchase an order board for the Garage, receive requests for
 
 **Player Input Options**
 
+* What else can you tell me about Gramados Island?
+  → **GI.H0 - Gramados Island Guide** (`115`)
 * Thank you. I will look for a Garage.
   → **Closes the dialogue**
 
@@ -214,6 +230,8 @@ It turns vehicle work into a full automobile business rather than a repair works
 
 **Player Input Options**
 
+* What else can you tell me about Gramados Island?
+  → **GI.H0 - Gramados Island Guide** (`115`)
 * Thank you. I will look for a Dealership.
   → **Closes the dialogue**
 
@@ -227,13 +245,11 @@ These notes are not player-facing dialogue.
 
 | Origin | Target |
 |---|---|
-| Gramados City Town Hall entry — **The Jobs** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
-| Blackrode Town Hall entry — **The Jobs** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
-| Future Gramados Island Town Hall entries — **The Jobs** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
-| Gramados Island opportunities section | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
+| `GI.H0 - Gramados Island Guide` — **Jobs and opportunities** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
+| `GI.T0 - Exploring Gramados Island` — **Jobs and opportunities** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
 | General Jobs and Professions tutorial — local opportunities | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
 
-The current live entry routes point directly to dialogue `732`. Change them to dialogue `123` after rewriting `123` as `GIJ.0`. Dialogue `732` remains the Starter Jobs selector and becomes `GIJ.S0`.
+Town Hall welcome pages now lead to `GI.H0` instead of linking directly to the jobs dialogue. Dialogue `732` remains the Starter Jobs selector as `GIJ.S0`.
 
 ## Starter Job Wiring
 
@@ -288,6 +304,7 @@ When a new Gramados Garage, Farm, or Dealership is configured, its region must a
 
 * The Hiring Agency handles Starter Jobs only.
 * Property-based professions are obtained through qualifying workplace ownership rather than an agency application.
+* Every maintained jobs page offers a route to `GI.H0 - Gramados Island Guide`; the Hiring Agency hook is the sole exception because it starts a destination quest and closes.
 * Citrus Farmer is documented for the planned restoration of the profession. Do not expose it in the live selector until at least one eligible Gramados Farm is configured and the profession can be acquired correctly.
 * Dealership Owner is presented as an evolution of the Mechanic profession. Its qualifying Dealership must grant the Gramados Mechanic access used by shared mechanic systems.
 * Exact wages, property prices, stock values, production recipes, order delays, and job limits are intentionally omitted.

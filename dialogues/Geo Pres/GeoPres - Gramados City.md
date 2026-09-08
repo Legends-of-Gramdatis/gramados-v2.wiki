@@ -6,11 +6,12 @@
 
 | Component | Pages | Purpose |
 |---|---|---|
-| Gramados City Town Hall entry | `GCE.0 → GCE.1` | Welcomes the player after the newcomer arrival process and offers the three standard island-presentation subjects |
+| Gramados City Town Hall entry | `GCE.0` | Welcomes the player after the newcomer arrival process |
+| Reusable subject choice | `GI.H0` | Shared island, settlements, and jobs selection maintained in `GeoPres - Gramados Island.md` |
 | Gramados City presentation | `GC.0 → GC.1 → GC.2 → GC.3 → GC.4` | Gives a concise city-wide introduction without replacing the district presentations |
-| District selection | `GC.D0` | Lets the player choose one of the city's five established district presentations or close the dialogue |
+| District selection | `GC.D0` | Lets the player choose one of the city's five established district presentations or return to the island's settlements |
 
-The Town Hall entry acknowledges that newcomers first pass through the Immigration Office and State Hotels. Its second page offers **The Island**, **The Town**, and **The Jobs**. The city presentation may be entered from that choice or from the Gramados Island settlements selection. It is always read linearly and leads to the district selection only after the city-wide presentation is complete.
+The Town Hall entry acknowledges that newcomers first pass through the Immigration Office and State Hotels, then hands off to the reusable island guide. Gramados City's presentation is selected separately from the Gramados Island settlements page. It is always read linearly and leads to the district selection only after the city-wide presentation is complete.
 
 ---
 
@@ -29,27 +30,8 @@ From here, I can help you understand the capital and the island around it.
 
 **Player Input Options**
 
-* What can you tell me about this place?
-  → **GCE.1 - What Can I Present?** (`731`)
-
----
-
-## GCE.1 - What Can I Present?
-
-**Dialogue ID:** `731`
-
-**NPC Text**
-
-Gramados City is only one part of Gramados Island, though it is by far its largest settlement. I can present the wider island, explain how the capital developed, or show you what kinds of work are available locally.
-
-**Player Input Options**
-
-* Tell me about Gramados Island.
-  → **GI-ISLAND-INTRODUCTION - Reserved island-presentation target**
-* Tell me about Gramados City.
-  → **GC.0 - The Capital** (`724`)
-* What work is available here?
-  → **GIJ.0 - Jobs and Opportunities on Gramados Island** (`123`)
+* What can you help me discover?
+  → **GI.H0 - Gramados Island Guide** (`115`)
 
 ---
 
@@ -165,8 +147,8 @@ Which district would you like to hear about?
   → **GC-DISTRICT-MINCHALY - Reserved district presentation**
 * Tell me about Billionaire's Mount.
   → **GC-DISTRICT-BILLIONAIRES - Reserved district presentation**
-* That is enough for now, thank you.
-  → **Closes the dialogue**
+* Tell me about another settlement instead.
+  → **GI.S0 - Settlements of Gramados Island** (`122`)
 
 ---
 
@@ -180,11 +162,12 @@ These notes are not player-facing dialogue.
 |---|---|
 | Gramados City Town Hall NPC | `GCE.0 - Welcome to Gramados City Town Hall` (`730`) |
 | Mr Conrad tutorial hand-off | `GCE.0 - Welcome to Gramados City Town Hall` (`730`) |
-| `GCE.1` option **The Island** | `GI-ISLAND-INTRODUCTION` |
-| `GCE.1` option **The Town** | `GC.0 - The Capital` (`724`) |
-| `GCE.1` option **The Jobs** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
-| Gramados Island settlements selection — **Gramados City** | `GC.0 - The Capital` (`724`) |
+| `GCE.0` completion | `GI.H0 - Gramados Island Guide` (`115`) |
+| `GI.S0 - Settlements of Gramados Island` option **Gramados City** | `GC.0 - The Capital` (`724`) |
 | `GC.4 - A City of Contrasts` | `GC.D0 - Districts of Gramados City` (`729`) |
+| `GC.D0` option **another settlement** | `GI.S0 - Settlements of Gramados Island` (`122`) |
+
+Dialogue `731`, formerly `GCE.1 - What Can I Present?`, is replaced by the shared `GI.H0` selector. Rename it **ZEPRECATED - GCE.1 - What Can I Present?** and remove all inbound links.
 
 ## District Wiring
 
@@ -196,7 +179,7 @@ These notes are not player-facing dialogue.
 | Minchaly Block | `GC-DISTRICT-MINCHALY` |
 | Billionaire's Mount | `GC-DISTRICT-BILLIONAIRES` |
 
-The five targets remain reserved until their dedicated district presentations are rewritten. Each district presentation must end with a natural closing choice rather than returning to `GC.D0`, because a district may later have its own local entry.
+The five targets remain reserved until their dedicated district presentations are rewritten. Each district presentation must offer a route to `GI.S0 - Settlements of Gramados Island` and, where the choice limit permits, to `GI.H0 - Gramados Island Guide` and a natural closing option. It must not return to the Gramados City Town Hall welcome.
 
 ## Content Boundaries
 
@@ -210,4 +193,4 @@ The five targets remain reserved until their dedicated district presentations ar
 * `Industrial West` appears as a work location in gameplay documentation but is not added to the district selection because it is not part of the five established district presentations.
 * The city presentation contains no exact dates, prices, or claims that would require routine updates.
 * `GC.0` through `GC.4` form one uninterrupted linear presentation. There are no shortcuts within it.
-* `GC.D0` has six choices: five district presentations and one closing phrase.
+* `GC.D0` has six choices: five district presentations and one route back to the island's settlements selection.

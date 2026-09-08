@@ -651,9 +651,9 @@ Here, I can do the same for Gramados Island.
 
 When you arrive on an unfamiliar island, one of its Town Halls is a good place to begin.
 
-The guides across that island draw from the same island-wide presentation. You do not have to visit every settlement simply to understand the whole island.
+The guide first welcomes you from the settlement where you are standing. After that local introduction, every Town Hall on the island leads to the same selection of island information, settlements, and opportunities.
 
-Where you ask still matters, however: the guide begins with the place where you are standing before offering subjects from farther afield.
+You do not have to visit every Town Hall simply to understand the whole island.
 
 **Player Input Options**
 
@@ -699,11 +699,11 @@ Detailed mechanics belong in the other tutorials, while personal, disputed, or h
 
 **NPC Text**
 
-A guide begins with the settlement where you meet them. In another Town Hall, the same island-wide presentation may begin with that community instead.
+A guide first welcomes you from the settlement where you meet them. In another Town Hall, that welcome will come from the other community instead.
 
-Those are different entrances to the same body of information, not separate town-only guides. From either entrance, you can continue toward the wider island and its other settlements.
+Those are different entrances to the same body of information, not separate town-only guides. After the welcome, each one leads to a shared selection where you can choose the wider island, its settlements, or its opportunities.
 
-That is also why there is no single opening conversation to which every local guide can send you back.
+That shared selection also gives you a common place to return after exploring a subject.
 
 **Player Input Options**
 
@@ -751,9 +751,9 @@ Remember that people can offer opinions, memories, or legends rather than unques
 
 Here in Gramados City Town Hall, I can set the general tutorial aside and introduce Gramados Island as a local guide.
 
-That presentation covers Gramados City, the island's other settlements, and the wider island itself. Since you are speaking with me in Gramados City, we will begin there rather than with a generic island opening.
+That presentation covers Gramados City, the island's other settlements, the wider island, and its opportunities. Since you are speaking with me in Gramados City, we will begin with the Town Hall's local welcome.
 
-Once we begin, the local presentation continues independently and closes when you are finished.
+After that welcome, you will reach the same island-wide selection used by every Town Hall on Gramados Island. You can return to it as you move between subjects.
 
 **Player Input Options**
 
@@ -775,11 +775,12 @@ Once we begin, the local presentation continues independently and closes when yo
 These notes are not player-facing dialogue.
 
 - `GRAMADOS-ISLAND-GP-CITY-ENTRY` belongs to the separate `dialogues/Geo Pres/GeoPres - Gramados Island.md` maintenance file.
-- It is the Gramados City Town Hall entry into the shared Gramados Island presentation, not a universal first page.
-- Future Town Halls elsewhere on Gramados Island must enter the same dialogue through their own settlement-specific pages.
+- It resolves to `GCE.0 - Welcome to Gramados City Town Hall` (`730`), which then opens `GI.H0 - Gramados Island Guide` (`115`).
+- Future Town Halls elsewhere on Gramados Island must use their own settlement-specific welcome before opening the same `GI.H0` page.
 - The only direct link from this tutorial to that local presentation is on **p6.5 - Gramados Island Introduction**.
 - Pages p3.2 and p3.3 lead to p6.5 instead of linking independently into local material.
 - Navigation is one-way: the Gramados Island presentation must not link back to p6.5, p6, p0, or any tutorial page.
-- The island-wide presentation must not offer a universal **Back to the first page** shortcut. Terminal pages should use **Thank you!** or another natural closing option.
+- The island-wide presentation uses `GI.H0` as its reusable subject selection. Branches may return there, but must never return to `GCE.0` or another special Town Hall welcome.
+- Completed settlement presentations should offer a route to `GI.S0 - Settlements of Gramados Island` (`122`).
 - The backend term `GeoPres` must not appear in any NPC text or player option.
 - Numeric dialogue IDs should be assigned when the pages are implemented in CustomNPCs.

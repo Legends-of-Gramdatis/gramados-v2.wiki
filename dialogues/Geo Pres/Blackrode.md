@@ -6,11 +6,11 @@
 
 | Component | Pages | Purpose |
 |---|---|---|
-| Blackrode Town Hall entry | `BE.0 → BE.1` | Custom welcome for players beginning the island presentation in Blackrode |
-| Standard subject choice | `BE.1` | Offers **The Island**, **Blackrode**, and **The Jobs** |
-| Blackrode town presentation | `BT.0 → BT.1 → BT.2 → BT.3 → BT.4 → BT.5 → close` | Linear presentation of Blackrode's identity and development |
+| Blackrode Town Hall entry | `BE.0` | Custom welcome for players beginning the island presentation in Blackrode |
+| Reusable subject choice | `GI.H0` | Shared island, settlements, and jobs selection maintained in `GeoPres - Gramados Island.md` |
+| Blackrode town presentation | `BT.0 → BT.1 → BT.2 → BT.3 → BT.4 → BT.5` | Linear presentation of Blackrode's identity and development |
 
-The town presentation can be entered from either `BE.1` or the future Gramados Island settlements node. Because it has more than one possible origin, it ends with a closing phrase and never provides a shortcut back to a first page.
+The Town Hall entry establishes the player's location, then hands off to the reusable island guide. Blackrode's town presentation is selected separately from the Gramados Island settlements page. Its final page can return to that settlement selection, return to the general island guide, or close.
 
 ---
 
@@ -29,29 +29,8 @@ An old village survives beneath layers of worker housing, roadside development, 
 
 **Player Input Options**
 
-* How did Blackrode become like this?
-  → **BE.1 - What Can I Present?** (`717`)
-
----
-
-## BE.1 - What Can I Present?
-
-**Dialogue ID:** `717`
-
-**NPC Text**
-
-Blackrode's story is inseparable from the factory that towers over it, but this town is only one part of Gramados Island.
-
-I can introduce you to the wider island, explain Blackrode itself, or show you what kinds of work are available locally.
-
-**Player Input Options**
-
-* Tell me about Gramados Island.
-  → **GI-ISLAND-INTRODUCTION - Reserved island-presentation target**
-* Tell me about Blackrode.
-  → **BT.0 - Blackrode Today** (`718`)
-* What work is available here?
-  → **GIJ.0 - Jobs and Opportunities on Gramados Island** (`123`)
+* What can you help me discover?
+  → **GI.H0 - Gramados Island Guide** (`115`)
 
 ---
 
@@ -132,7 +111,7 @@ Shops closed, houses emptied, and neglected buildings fell into ruin. The town t
 
 **NPC Text**
 
-In 680 GE (1980s), a large part of Blackrode was demolished to make room for a giant truck stop. The plan was to use freight traffic to bring business and activity back to the struggling town.
+During the 680s GE, a large part of Blackrode was demolished to make room for a giant truck stop. The plan was to use freight traffic to bring business and activity back to the struggling town.
 
 It helped create a new roadside economy, but much of Blackrode's historic centre was lost in the process. A project intended to revive the town also erased much of what remained of its original heart.
 
@@ -155,6 +134,10 @@ For people who can accept its industrial surroundings and irregular streets, Bla
 
 **Player Input Options**
 
+* Tell me about another settlement.
+  → **GI.S0 - Settlements of Gramados Island** (`122`)
+* What else can you tell me about Gramados Island?
+  → **GI.H0 - Gramados Island Guide** (`115`)
 * Thank you. I understand Blackrode much better now.
   → **Closes the dialogue**
 
@@ -169,12 +152,12 @@ These notes are not player-facing dialogue.
 | Origin | Target |
 |---|---|
 | Blackrode Town Hall NPC | `BE.0 - Welcome to Blackrode` (`716`) |
-| `BE.1` option **The Island** | `GI-ISLAND-INTRODUCTION` |
-| `BE.1` option **The Town** | `BT.0 - Blackrode Today` (`718`) |
-| `BE.1` option **The Jobs** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
-| Future Gramados Island settlements node | `BT.0 - Blackrode Today` (`718`) |
+| `BE.0` completion | `GI.H0 - Gramados Island Guide` (`115`) |
+| `GI.S0 - Settlements of Gramados Island` option **Blackrode** | `BT.0 - Blackrode Today` (`718`) |
+| `BT.5` option **another settlement** | `GI.S0 - Settlements of Gramados Island` (`122`) |
+| `BT.5` option **something else on the island** | `GI.H0 - Gramados Island Guide` (`115`) |
 
-`GI-ISLAND-INTRODUCTION` remains reserved until the main Gramados Island structure is rewritten. The Jobs route is now implemented as `GIJ.0` in `GeoPres - Jobs.md`.
+Dialogue `717`, formerly `BE.1 - What Can I Present?`, is replaced by the shared `GI.H0` selector. Rename it **ZEPRECATED - BE.1 - What Can I Present?** and remove all inbound links.
 
 ## Content Boundaries
 
@@ -183,4 +166,4 @@ These notes are not player-facing dialogue.
 * Exact property prices are not hardcoded. Blackrode is described only as offering comparatively affordable housing.
 * The truck stop is explained through its effect on Blackrode. Its detailed services and infrastructure can be added later if confirmed.
 * All pages in the town presentation form a linear stick with one player continuation per page.
-* `BT.5` closes the dialogue. It must not link back to `BE.1` or to the settlements node.
+* `BT.5` must not return to the Blackrode Town Hall welcome. It may return only to the island-wide settlements selection, the reusable island guide, or close.

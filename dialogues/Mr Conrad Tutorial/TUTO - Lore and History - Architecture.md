@@ -29,7 +29,7 @@ Detailed local presentations belong to guides in Town Halls. The existing `GeoPr
 
 The general tutorial must never reproduce an island directory, a district guide, or the detailed history of an individual region. Its role is to give the player the framework needed to understand those local presentations.
 
-Local presentations are organized **per island**, not per town. Every Town Hall on an island uses the same island-wide dialogue, but enters it through a page appropriate to that Town Hall. The player can then learn about the rest of the island and its settlements from that starting point.
+Local presentations are organized **per island**, not per town. Every Town Hall begins with a welcome appropriate to its settlement, then joins the same reusable island-wide subject selection. The player can return to that shared selection without replaying a special Town Hall welcome.
 
 ## Structural Rules
 
@@ -51,7 +51,8 @@ Local presentations are organized **per island**, not per town. Every Town Hall 
 - The tutorial has only one outbound hand-off to that presentation.
 - That hand-off uses the **Gramados City entry point**, because the tutorial is delivered by Mr Conrad in Gramados City Town Hall.
 - The hand-off is one-way. The island-wide presentation never links back to this tutorial.
-- An island-wide presentation has no universal **Back to the first page** option. Its terminal pages use natural closing choices such as **Thank you!** because different Town Halls enter through different pages.
+- An island-wide presentation may have a reusable subject selection that is independent from every Town Hall welcome. Local branches return to that shared page, never to a settlement-specific entry point.
+- Completed settlement presentations should offer a route to the island's settlement selection so the player can choose another place.
 
 ---
 
@@ -531,7 +532,8 @@ Mr Conrad is both the general tutorial guide and one of the local guides for Gra
 
 - Explain that the local presentation begins with the settlement where the player meets the guide.
 - Explain that this is only an entry point into a shared island-wide dialogue, not a separate town-only presentation.
-- Establish that the player can continue from that local starting point to information about the wider island and its other settlements.
+- Explain that every local welcome leads to the same reusable island-wide subject selection.
+- Establish that the player can return to that shared selection without replaying the local welcome.
 - Avoid exposing backend terminology or implementation details.
 
 ### Navigation
@@ -565,6 +567,7 @@ Mr Conrad is both the general tutorial guide and one of the local guides for Gra
 - Establish that Mr Conrad can also provide the local presentation for Gramados Island.
 - Explain that this presentation includes Gramados City and the island's other settlements.
 - Explain that it will begin at the Gramados City entry point because that is where the player is speaking to him.
+- Explain that the Gramados City welcome then leads to the reusable Gramados Island subject selection used by every Town Hall on the island.
 - Keep all actual island and town information outside the tutorial.
 
 ### Navigation
@@ -587,7 +590,7 @@ The target below is defined only so the general branch can be wired correctly. T
 
 Only p6.5 links directly to this target. Pages p3.2 and p3.3 lead to p6.5 so the boundary between general and local material is explicit.
 
-The future `GeoPres - Gramados Island` file will contain every entry point used across Gramados Island. The Gramados City entry will be one of them; other settlements will enter through their own pages. No local page links back to p6.5, p6, p0, or a universal GeoPres opening page. Terminal choices close the dialogue.
+The `GeoPres - Gramados Island` file defines the reusable `GI.H0 - Gramados Island Guide`. The Gramados City entry is one settlement-specific welcome leading to it; other Town Halls use their own welcomes and then open the same page. Local pages never link back to p6.5, p6, p0, or another tutorial page.
 
 ---
 
@@ -634,5 +637,5 @@ No unconfirmed detail should be invented merely to fill one of these pages.
 6. Implement the local-lore guidance pages and the single tutorial hand-off.
 7. Build the complete Gramados Island presentation, including Gramados City and every other settlement, in the separate `Geo Pres` folder.
 8. Give each Town Hall its own entry point into that shared island-wide dialogue.
-9. Verify that the tutorial hand-off reaches the Gramados City entry and that the local dialogue contains no shortcut to a universal first page.
+9. Verify that the tutorial hand-off reaches the Gramados City entry, that every Town Hall welcome reaches the reusable island guide, and that no branch loops back through a special entry point.
 10. Perform a final pass for page length, duplicate information, hardcoded years, local-history leakage, and missing or incorrect routes.
