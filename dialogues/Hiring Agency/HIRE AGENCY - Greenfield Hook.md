@@ -1,6 +1,6 @@
 # Shared Dialogue - Greenfield Hiring Agency Hook
 
-> This is the shared destination used by every Greenfield Island job presentation when the player asks how to enter that line of work.
+> This is the shared destination used by Greenfield Island Starter Job presentations when the player asks how to apply.
 
 ## Greenfield Hiring Agency Hook
 
@@ -9,7 +9,7 @@
 
 **Page Behavior**
 
-* Shared by all job presentations in the Greenfield Island presentation.
+* Shared by Starter Job presentations in the Greenfield Island presentation.
 * Starts **Greenfield Hiring Agency** (`116`) when opened.
 * Seeing this page unlocks the main dialogue at the Greenfield Island Hiring Agency.
 * This is a terminal shared page; it does not return to a job branch or to the island presentation.
@@ -48,6 +48,8 @@ The Greenfield Island Hiring Agency must use dialogue `710` as its unlock condit
 * Local unavailable/fallback dialogue: available **Before dialogue `710` has been seen**.
 
 The Greenfield agency must not use the Gramados Hiring Agency Hook as its unlock condition. Each island's local jobs presentation unlocks only its own Hiring Agency.
+
+Property-based Greenfield professions do not use this hook. They are acquired through ownership of an eligible Farm or Garage.
 
 ## Quest Independence
 

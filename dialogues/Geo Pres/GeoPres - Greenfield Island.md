@@ -1,174 +1,531 @@
-# Dialogue - GeoPres - Greenfield island
+# Greenfield Island GeoPres - Island-Wide Presentation
 
-> Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
-> Page IDs, links, quest triggers, locks, and commands are retained for maintenance.
+> Maintained island-wide presentation for Greenfield Island. Custom Town Hall welcomes are separate entry points, but each one leads to the same reusable subject selection. The backend term `GeoPres` must never appear in player-facing text.
 
-## Welcome
+# Structure
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Greenfield island/99.json -->
+| Component | Pages | Purpose |
+|---|---|---|
+| Reusable island guide | `GF.H0` | Common destination reached after every Greenfield Town Hall's local welcome |
+| Island introduction | `GF.I0 → GF.I1 → GF.I2 → GF.I3` | Presents the island's identity, geography, economy, and broad property market |
+| Island topics | `GF.T0` | Opens infrastructure, history, settlements, landmarks, or jobs |
+| Infrastructure | `GF.INF0 → GF.INF1 → GF.INF2` | Presents roads, the bridge to Gramados Island, the airport, and Springfield Port |
+| History and character | `GF.L0` with `GF.L1` to `GF.L4` | Presents Greenfield's established public history without inventing an unsupported chronology |
+| Settlements | `GF.S0` | Selects Springfield or Blockingham |
+| Landmarks | `GF.LM0` with `GF.LM1` to `GF.LM4` | Selects major island-wide landmarks and destinations |
+| Jobs and opportunities | `GFJ.0` | Opens the maintained Greenfield Island jobs dialogue |
+
+The local Town Hall welcome establishes where the player is standing, then opens `GF.H0`. No branch returns to a settlement-specific welcome. The reusable guide is therefore independent of every special entry point.
+
+---
+
+# Reusable Island Guide
+
+## GF.H0 - Greenfield Island Guide
+
+<!-- Rewrites: world/customnpcs/dialogs/GeoPres - Greenfield island/99.json -->
 **Dialogue ID:** `99`
 **Source group:** `GeoPres - Greenfield island`
 
 **NPC Text**
 
-Welcome to Greenfield Island, where the soil is fertile, and the opportunities are as abundant as the crops that sway in the breeze. Here's a glimpse of what our bountiful island has to offer:
+From here, I can introduce Greenfield Island itself, its settlements, or its local work and business opportunities.
 
-Greenfield Island is a patchwork of many small farms, each offering a piece of our agricultural paradise. The farms here are diverse in size and affordability, ranging from the most affordable at under 200k grons to the most extensive, which can exceed a million. You'll find that the average farm costs between 250k to 300k grons, providing a range of options for aspiring farmers.
-
-Every farm comes with a spacious garden where you can cultivate your very own crop culture. But that's not all; surrounding each farm, you'll discover numerous plots and fields available for purchase by the owner of the nearest farm. These additional fields are priced reasonably, with the cost typically ranging from 40k to 60k grons, depending on their size. With a ratio of about 16 fields for every 1 farm, you have plenty of room to expand your agricultural endeavors.
+These subjects are shared by the island's Town Hall guides, so you can continue exploring them regardless of which settlement brought you here. What would you like to discover?
 
 **Player Input Options**
 
-* [Continue] — opens **Greenfield - continue** (`100`)
-* [What are the villages on the island?] — disabled
-* [What transportation options are available?] — disabled
+* Tell me about Greenfield Island itself.
+  → **GF.I0 - The Rural Island** (`100`)
+* Introduce me to its settlements.
+  → **GF.S0 - Settlements of Greenfield Island** (`104`)
+* What jobs and opportunities are available?
+  → **GFJ.0 - Jobs and Opportunities on Greenfield Island** (`111`), maintained in `GeoPres - Greenfield Jobs.md`
+* That is all I needed, thank you.
+  → **Closes the dialogue**
 
 ---
 
-## Greenfield - continue
+# Island Introduction
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Greenfield island/100.json -->
+## GF.I0 - The Rural Island
+
+<!-- Rewrites: world/customnpcs/dialogs/GeoPres - Greenfield island/100.json -->
 **Dialogue ID:** `100`
 **Source group:** `GeoPres - Greenfield island`
 
 **NPC Text**
 
-For those who prefer controlled environments, a selection of greenhouses can be acquired and applied to these fields to enhance your farming experience.
+Greenfield Island is a rural part of the Gramados archipelago, best known for agriculture and forestry. Its farms, woodland, and two principal settlements offer a quieter alternative to the dense industry and urban life found elsewhere.
 
-Our island boasts two charming villages, Springfield and Blockingham, where you can find a variety of services and amenities to make your stay here comfortable. We also have a small airport for convenient travel and a bustling port in Springfield, connecting us to the wider world.
-
-So, whether you're an aspiring farmer or just looking for a tranquil slice of paradise, Greenfield Island offers a range of opportunities and resources to explore. Feel free to ask if you'd like more details about any specific aspect of our island or if you have any other questions!
+The island is productive rather than isolated: its fields, workshops, roads, port, and airport all connect that countryside to the wider country.
 
 **Player Input Options**
 
-* [What transportation options are available?] — opens **Greenfield - Transportation** (`102`)
-* [Tell me more about the farms and farmer job] — opens **Greenfield - job list** (`111`)
-* [What are the villages on the island?] — opens **Greenfield - Towns** (`104`)
-* [What are the local landmarks?] — opens **Greenfield - Landmarks** (`103`)
+* What is the island's landscape like?
+  → **GF.I1 - Fields, Forests, and Winding Roads** (`102`)
 
 ---
 
-## Greenfield - Transportation
+## GF.I1 - Fields, Forests, and Winding Roads
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Greenfield island/102.json -->
+<!-- Rewrites: world/customnpcs/dialogs/GeoPres - Greenfield island/102.json -->
 **Dialogue ID:** `102`
 **Source group:** `GeoPres - Greenfield island`
 
 **NPC Text**
 
-If you're curious about transportation options on Greenfield Island, you're in the right place. Here's what you need to know:
+Greenfield is shaped by open farmland, scattered farmsteads, stretches of woodland, and settlements separated by countryside. Fields and agricultural properties form a patchwork across much of the island.
 
-Greenfield Island is accessible by various means:
-
-- We have a small airport for those who prefer taking to the skies.
-
-- The bustling port at Springfield is perfect for those arriving by sea.
-
-- And there's a large bridge connecting us to Gramados Island, making it accessible by car or truck.
-
-However, a word of advice for island residents: our roads are narrow and winding, so smaller vehicles are recommended. Trucks and semi-trucks may find it challenging to navigate our tiny roads with sharp angles. Additionally, our airport is small, so if you own a plane, make sure it's a compact one. Safe travels!
+Its local roads are often narrow and winding, reflecting the rural landscape. Smaller vehicles are generally easier to handle here than large trucks or heavy road equipment.
 
 **Player Input Options**
 
-* *No player options are configured.*
+* How does Greenfield make its living?
+  → **GF.I2 - A Working Countryside** (**Unassigned dialogue ID**)
 
 ---
 
-## Greenfield - Landmarks
+## GF.I2 - A Working Countryside
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Greenfield island/103.json -->
-**Dialogue ID:** `103`
+**Dialogue ID:** **Unassigned**
 **Source group:** `GeoPres - Greenfield island`
 
 **NPC Text**
 
-Greenfield Island may be known for its agricultural wonders, but we have one special landmark to capture your imagination. It's the iconic Greenfield Castle:
+Agriculture and timber form the foundation of Greenfield's economy. Farms supply crops, fruit, and other produce, while Timber Creek supports the island's lumber trade.
 
-Greenfield Castle is a magnificent Victorian manor with a rich history, once owned by an old fine wine brewery owner. Now, this grand estate is available for players to purchase. If you're interested in owning a piece of Greenfield's history, feel free to ask for more details. It's a unique opportunity to become a part of our island's story.
+Small-scale brewing and processing add value to what the land provides. Springfield and Blockingham support that rural economy through shops, transport, public services, vehicle repair, and other local businesses.
 
 **Player Input Options**
 
-* *No player options are configured.*
+* What is it like to purchase property here?
+  → **GF.I3 - Property on Greenfield Island** (**Unassigned dialogue ID**)
 
 ---
 
-## Greenfield - Towns
+## GF.I3 - Property on Greenfield Island
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Greenfield island/104.json -->
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Greenfield island`
+
+**NPC Text**
+
+Greenfield offers homes, farms, fields, garages, and rural properties across a wide area. Ordinary housing is generally more accessible than property in the central parts of Gramados City, although large farms and well-equipped workplaces can still require a substantial investment.
+
+Facilities and usable land vary from one property to another, so compare what each region includes before buying.
+
+**Player Input Options**
+
+* What else can I discover about the island?
+  → **GF.T0 - Exploring Greenfield Island** (**Unassigned dialogue ID**)
+
+---
+
+# Island Topics
+
+## GF.T0 - Exploring Greenfield Island
+
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Greenfield island`
+
+**NPC Text**
+
+That is Greenfield Island in broad terms, but its transport links, rural history, settlements, working places, and landmarks each reveal something different about life here.
+
+What would you like to explore in greater detail?
+
+**Player Input Options**
+
+* What infrastructure connects the island?
+  → **GF.INF0 - Travelling Across Greenfield Island** (**Unassigned dialogue ID**)
+* Tell me about the island's history and character.
+  → **GF.L0 - History and Character of Greenfield Island** (**Unassigned dialogue ID**)
+* Introduce me to its settlements.
+  → **GF.S0 - Settlements of Greenfield Island** (`104`)
+* Which landmarks should I visit?
+  → **GF.LM0 - Landmarks of Greenfield Island** (`103`)
+* What jobs and opportunities are available?
+  → **GFJ.0 - Jobs and Opportunities on Greenfield Island** (`111`)
+* Return to the general island guide.
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+
+---
+
+# Infrastructure
+
+## GF.INF0 - Travelling Across Greenfield Island
+
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Greenfield island`
+
+**NPC Text**
+
+Greenfield's road network links Springfield, Blockingham, the surrounding farms, Timber Creek, and other rural properties. These routes make the island practical to explore by car, but many are narrower and more sharply curved than roads in major urban areas.
+
+Plan large deliveries carefully, particularly when taking trucks through the countryside or into compact service areas.
+
+**Player Input Options**
+
+* Is Greenfield connected to another island by road?
+  → **GF.INF1 - The Bridge to Gramados Island** (**Unassigned dialogue ID**)
+
+---
+
+## GF.INF1 - The Bridge to Gramados Island
+
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Greenfield island`
+
+**NPC Text**
+
+A road bridge connects Greenfield Island directly with Gramados Island. It gives residents, visitors, and commercial traffic an overland route to the country's main island and its capital.
+
+For Greenfield's farms and businesses, that crossing is especially important: produce, timber, supplies, and vehicles can move between the rural island and the archipelago's largest urban market.
+
+**Player Input Options**
+
+* What about travel by air and sea?
+  → **GF.INF2 - Airport and Maritime Access** (**Unassigned dialogue ID**)
+
+---
+
+## GF.INF2 - Airport and Maritime Access
+
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Greenfield island`
+
+**NPC Text**
+
+Greenfield Airport provides the island with a modest air connection. Its smaller scale suits light aircraft better than the largest planes serving Gramados International Airport.
+
+Springfield Port provides maritime access for travellers, trade, and local boating. Together with the bridge, these facilities give Greenfield road, sea, and air links to the rest of the archipelago.
+
+**Player Input Options**
+
+* What else can you tell me about Greenfield Island?
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* Thank you. That explains the island's connections.
+  → **Closes the dialogue**
+
+---
+
+# Island History and Character
+
+## GF.L0 - History and Character of Greenfield Island
+
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Greenfield island`
+
+**NPC Text**
+
+The history currently preserved about Greenfield is found primarily in the land itself: generations of farming, managed woodland, local processing, and settlements built to serve a working countryside.
+
+Which part of that story would you like me to explain?
+
+**Player Input Options**
+
+* How did farming shape the island?
+  → **GF.L1 - Fields and Farmsteads** (**Unassigned dialogue ID**)
+* What role has timber played?
+  → **GF.L2 - Timber and Timber Creek** (**Unassigned dialogue ID**)
+* Tell me about estates and brewing.
+  → **GF.L3 - Estates and Small-Scale Brewing** (**Unassigned dialogue ID**)
+* How does that history shape Greenfield today?
+  → **GF.L4 - A Rural Identity** (**Unassigned dialogue ID**)
+* Return to the general island guide.
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* That is all I needed, thank you.
+  → **Closes the dialogue**
+
+---
+
+## GF.L1 - Fields and Farmsteads
+
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Greenfield island`
+
+**NPC Text**
+
+Farms have long defined Greenfield's inhabited landscape. Homes, gardens, fields, orchards, and working buildings developed as connected parts of the same rural economy rather than as extensions of a large city.
+
+That pattern remains visible today. Many properties still combine a residence with productive land, and nearby fields allow established farms to expand beyond their original boundaries.
+
+**Player Input Options**
+
+* Tell me about another part of Greenfield's history.
+  → **GF.L0 - History and Character of Greenfield Island**
+* Return to the general island guide.
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* Thank you. That is all for now.
+  → **Closes the dialogue**
+
+---
+
+## GF.L2 - Timber and Timber Creek
+
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Greenfield island`
+
+**NPC Text**
+
+Forestry developed alongside agriculture as one of Greenfield's defining trades. Timber Creek became the island's organised centre for lumber work, bringing together its worksite, office, equipment, lumberyard, and warehouse.
+
+The trade depends on maintaining the woodland as well as harvesting it. Different tree species also give the island's lumber market a varied and distinctly local character.
+
+**Player Input Options**
+
+* Tell me about another part of Greenfield's history.
+  → **GF.L0 - History and Character of Greenfield Island**
+* Return to the general island guide.
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* Thank you. That is all for now.
+  → **Closes the dialogue**
+
+---
+
+## GF.L3 - Estates and Small-Scale Brewing
+
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Greenfield island`
+
+**NPC Text**
+
+Greenfield's harvests have also supported small-scale processing and brewing. Some farms and estates include specialised facilities such as greenhouses, tanks, or cellars, allowing their owners to turn local produce into more valuable goods.
+
+Greenfield Castle, a Victorian manor associated with a former fine-wine brewery owner, is the island's clearest surviving symbol of that prosperous estate tradition.
+
+**Player Input Options**
+
+* Tell me about another part of Greenfield's history.
+  → **GF.L0 - History and Character of Greenfield Island**
+* Return to the general island guide.
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* Thank you. That is all for now.
+  → **Closes the dialogue**
+
+---
+
+## GF.L4 - A Rural Identity
+
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Greenfield island`
+
+**NPC Text**
+
+Modern Greenfield still reflects the relationship between land, work, and settlement. Farms and woodland remain central, while Springfield and Blockingham provide the services, transport, and repair work that keep the countryside connected.
+
+New equipment and businesses have changed how people work, but the island has retained a quieter, more practical identity than the industrial and metropolitan centres elsewhere in Gramados.
+
+**Player Input Options**
+
+* Tell me about another part of Greenfield's history.
+  → **GF.L0 - History and Character of Greenfield Island**
+* Return to the general island guide.
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* Thank you. That is all for now.
+  → **Closes the dialogue**
+
+---
+
+# Settlements
+
+## GF.S0 - Settlements of Greenfield Island
+
+<!-- Rewrites: world/customnpcs/dialogs/GeoPres - Greenfield island/104.json -->
 **Dialogue ID:** `104`
 **Source group:** `GeoPres - Greenfield island`
 
 **NPC Text**
 
-Greenfield Island is home to two charming towns: Springfield and Blockingham. Each town has its unique charm and offerings.
+Greenfield Island has two principal settlements. Springfield is the island's main service town, with its port, shops, civic services, and several important workplaces. Blockingham is a smaller inland town serving the surrounding countryside.
+
+Each has its own presentation. Which one would you like to discover?
 
 **Player Input Options**
 
-* [Learn more about Springfield] — opens **Springfield - Presentation - p1** (`105`)
-* [Discover Blockingham] — dialogue
+* Tell me about Springfield.
+  → **SF.0 - Springfield** (`105`), maintained in `GeoPres - Springfield.md`
+* Tell me about Blockingham.
+  → **BH.0 - Blockingham** (**Unassigned dialogue ID**), maintained in `GeoPres - Blockingham.md`
+* What is the difference between a town, village, and city?
+  → **s0 - Understanding Settlements** (`711`), maintained in `GeoPres - Settlement Types.md`
+* Return to the general island guide.
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* That is all I needed, thank you.
+  → **Closes the dialogue**
 
 ---
 
-## Greenfield - job list
+# Landmarks
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Greenfield island/111.json -->
-**Dialogue ID:** `111`
+## GF.LM0 - Landmarks of Greenfield Island
+
+<!-- Rewrites: world/customnpcs/dialogs/GeoPres - Greenfield island/103.json -->
+**Dialogue ID:** `103`
 **Source group:** `GeoPres - Greenfield island`
 
 **NPC Text**
 
-On Greenfield Island, the primary job opportunity available at the moment is the Greenfield Farmer position. If you're interested in this role, you can follow the steps to become a part of our farming community.
+Greenfield's best-known destinations reflect the island's rural economy and its links with the rest of the archipelago. They include a historic estate, the centre of its lumber trade, and the transport facilities that connect its countryside to other islands.
 
-Please note that while Greenfield Island currently offers the Farmer job, more job opportunities may be available in the towns on the island. You can explore Springfield and Blockingham for additional employment options and services. If you have any other questions or need assistance with anything else, feel free to ask.
+Which place would you like to hear about?
 
 **Player Input Options**
 
-* [Continue] — opens **Greenfield - farmer - p1** (`112`)
+* Tell me about Greenfield Castle.
+  → **GF.LM1 - Greenfield Castle** (**Unassigned dialogue ID**)
+* Tell me about Timber Creek Sawmill.
+  → **GF.LM2 - Timber Creek Sawmill** (**Unassigned dialogue ID**)
+* Tell me about Greenfield Airport.
+  → **GF.LM3 - Greenfield Airport** (**Unassigned dialogue ID**)
+* Tell me about Springfield Port.
+  → **GF.LM4 - Springfield Port** (**Unassigned dialogue ID**)
+* Return to the general island guide.
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* That is all I needed, thank you.
+  → **Closes the dialogue**
 
 ---
 
-## Greenfield - farmer - p1
+## GF.LM1 - Greenfield Castle
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Greenfield island/112.json -->
-**Dialogue ID:** `112`
+**Dialogue ID:** **Unassigned**
 **Source group:** `GeoPres - Greenfield island`
 
 **NPC Text**
 
-Interested in becoming a Farmer on Greenfield Island? Here's how you can embark on this agricultural journey:
+Greenfield Castle is not a fortress in the usual sense, but a grand Victorian manor set within the island's rural landscape. Its history is associated with a former owner of a fine-wine brewery.
 
-1. **Farm Purchase:**
-
-- To kickstart your farming career, you'll need to have enough grons in your pocket or consider taking a loan to purchase a new farm. The farms vary in price, and some come with fancy equipment like tanks, greenhouses, and even wine cellars, which may increase the overall cost.
-
-2. **Special Equipment:**
-
-- Keep an eye out for farms with special equipment such as tanks, greenhouses, and wine cellars that enable you to produce wine using the Growthcraft mod. If you're wealthy and lucky, you might stumble upon a brewing factory for sale, which can take your production to a more industrial level. However, do note that the factories on Greenfield tend to be relatively small, so for mass production, you might want to explore other islands.
+The estate represents the wealth that agriculture and specialised production could create on Greenfield, and it remains one of the island's most distinctive properties.
 
 **Player Input Options**
 
-* [Continue] — opens **Greenfield - farmer - p2** (`113`)
+* Tell me about another landmark.
+  → **GF.LM0 - Landmarks of Greenfield Island** (`103`)
+* Return to the general island guide.
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* Thank you. That is all for now.
+  → **Closes the dialogue**
 
 ---
 
-## Greenfield - farmer - p2
+## GF.LM2 - Timber Creek Sawmill
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Greenfield island/113.json -->
-**Dialogue ID:** `113`
+**Dialogue ID:** **Unassigned**
 **Source group:** `GeoPres - Greenfield island`
 
 **NPC Text**
 
-3. **Greenfield Farmer Job:**
+Timber Creek Sawmill stands near the eastern entrance of Springfield and serves as Greenfield's centre for organised lumber work. Its office supplies tools and saplings, while the worksite and lumberyard support harvesting and replanting.
 
-- Once you've acquired a farm, you'll become eligible for the Greenfield Farmer job, unlocking access to related Wholesalers. As a Greenfield Farmer, you're free to cultivate Greenfield-approved plants, fruit trees, apiaries, grapes, and more. The job itself is straightforward: grow crops, harvest, and sell your produce to earn a profit.
-
-4. **Agricultural Machinery:**
-
-- If you accumulate enough funds, you can invest in agricultural machinery like tractors and harvesters. However, please be aware that these machines are challenging to operate on Greenfield Island, given the narrow and winding roads.
-
-It's an exciting journey, and your dedication can lead to a thriving farming business on Greenfield Island. If you have any questions or need further assistance, feel free to ask.
+Across the road, the warehouse receives logs packed into crates, linking the island's forests directly to the Greenfield lumber market.
 
 **Player Input Options**
 
-* [How to get the job?] — opens **HTGAJ - Farmer** (`114`)
+* Tell me about another landmark.
+  → **GF.LM0 - Landmarks of Greenfield Island** (`103`)
+* Return to the general island guide.
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* Thank you. That is all for now.
+  → **Closes the dialogue**
+
+---
+
+## GF.LM3 - Greenfield Airport
+
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Greenfield island`
+
+**NPC Text**
+
+Greenfield Airport is the island's local airfield. It is smaller than the international airport on Gramados Island and is better suited to compact aircraft.
+
+Its presence gives farms, residents, and visitors another way to reach the island without depending entirely on the bridge or the port, while preserving the modest scale expected of Greenfield's infrastructure.
+
+**Player Input Options**
+
+* Tell me about another landmark.
+  → **GF.LM0 - Landmarks of Greenfield Island** (`103`)
+* Return to the general island guide.
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* Thank you. That is all for now.
+  → **Closes the dialogue**
+
+---
+
+## GF.LM4 - Springfield Port
+
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Greenfield island`
+
+**NPC Text**
+
+Springfield Port is Greenfield Island's principal maritime access point. It connects the town and the surrounding countryside with travel and trade by sea.
+
+The port sits close to Springfield's beach, parking, and boat services, making the waterfront useful to residents as well as visitors. It complements the island's road bridge and airport rather than replacing them.
+
+**Player Input Options**
+
+* Tell me about another landmark.
+  → **GF.LM0 - Landmarks of Greenfield Island** (`103`)
+* Return to the general island guide.
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* Thank you. That is all for now.
+  → **Closes the dialogue**
+
+---
+
+# Backend Integration Notes
+
+These notes are not player-facing dialogue.
+
+## Existing Page Reuse
+
+| Dialogue ID | New page |
+|---|---|
+| `99` | `GF.H0 - Greenfield Island Guide` |
+| `100` | `GF.I0 - The Rural Island` |
+| `102` | `GF.I1 - Fields, Forests, and Winding Roads` |
+| `103` | `GF.LM0 - Landmarks of Greenfield Island` |
+| `104` | `GF.S0 - Settlements of Greenfield Island` |
+
+`GF.I2`, `GF.I3`, `GF.T0`, and all infrastructure, history, and individual landmark pages are new and require dialogue IDs. Create them in the `GeoPres - Greenfield island` source group, then replace the unassigned targets in this document.
+
+Dialogues `111`, `112`, and `113` remain in the same source group but are repurposed by `GeoPres - Greenfield Jobs.md`.
+
+## Shared Entry Contract
+
+Every Greenfield Island Town Hall uses the following pattern:
+
+`Settlement-specific welcome → GF.H0 - Greenfield Island Guide`
+
+| Entry origin | Local welcome | Shared target |
+|---|---|---|
+| Springfield Town Hall | `SFE.0 - Welcome to Springfield Town Hall` (`98`) | `GF.H0` (`99`) |
+| Blockingham Town Hall | `BHE.0 - Welcome to Blockingham Town Hall` (**Unassigned dialogue ID**) | `GF.H0` (`99`) |
+| Future Greenfield Town Halls | Their own local welcome or welcome stick | `GF.H0` (`99`) |
+
+## Return Contract
+
+* Infrastructure, history, landmark, settlement, and job branches provide a route to `GF.H0`.
+* Individual settlement presentations provide a route to `GF.S0` so the player can choose another settlement.
+* No maintained page returns to a Town Hall's special welcome.
+* The Greenfield Hiring Agency Hook is terminal because it starts the travel quest and closes.
+
+## Settlement Targets
+
+| Selection | Target |
+|---|---|
+| Springfield | `SF.0 - Springfield` (`105`) in `GeoPres - Springfield.md` |
+| Blockingham | `BH.0 - Blockingham` (**Unassigned dialogue ID**) in `GeoPres - Blockingham.md` |
+| Settlement types | `s0 - Understanding Settlements` (`711`) in `GeoPres - Settlement Types.md` |
+
+## Content Boundaries
+
+* Exact farm ratios, prices, wages, property averages, and market values are intentionally omitted.
+* Greenfield's established lore is currently limited. The history pages preserve confirmed themes and places without inventing dates, rulers, wars, or named historical figures.
+* Detailed settlement services belong to the Springfield and Blockingham presentations.
+* Detailed job mechanics belong to `GeoPres - Greenfield Jobs.md`.
+* The Greenfield Castle page retains the existing association with a former fine-wine brewery owner, but makes no unsupported claims about dates or ownership succession.
+* Player-facing text does not use backend structural terminology.

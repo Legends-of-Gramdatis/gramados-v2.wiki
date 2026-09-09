@@ -1,118 +1,154 @@
-# Dialogue - GeoPres - Springfield
+# Greenfield Island GeoPres - Springfield
 
-> Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
-> Page IDs, links, quest triggers, locks, and commands are retained for maintenance.
+> Maintained Town Hall entry and settlement presentation for Springfield. The Town Hall welcome leads to the reusable Greenfield Island guide; the town presentation is selected separately from the island's settlements page.
 
-## Welcome
+# Structure
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Springfield/98.json -->
+| Component | Pages | Purpose |
+|---|---|---|
+| Springfield Town Hall entry | `SFE.0` | Welcomes players beginning the island presentation in Springfield |
+| Reusable subject choice | `GF.H0` | Shared island, settlements, and jobs selection maintained in `GeoPres - Greenfield Island.md` |
+| Springfield presentation | `SF.0 → SF.1 → SF.2 → SF.3` | Introduces the town's role, services, workplaces, waterfront, and newcomer facilities |
+
+The Town Hall entry establishes the player's location, then hands off to the reusable island guide. Springfield's presentation is selected separately from the Greenfield Island settlements page. Its final page can return to that settlement selection, return to the general island guide, or close.
+
+---
+
+# Springfield Town Hall Entry
+
+## SFE.0 - Welcome to Springfield Town Hall
+
+<!-- Rewrites: world/customnpcs/dialogs/GeoPres - Springfield/98.json -->
 **Dialogue ID:** `98`
 **Source group:** `GeoPres - Springfield`
 
 **NPC Text**
 
-Greetings, traveler! Welcome to Springfield, a vibrant town on the lush Greenfield Island. I'm here to help you get acquainted with our beautiful island and this bustling town. Is there anything specific you'd like to know more about?
+Welcome to Springfield Town Hall. You are in Greenfield Island's principal service town, where the surrounding countryside meets shops, public services, local industry, and the waterfront.
+
+From here, I can help you understand Springfield, Greenfield Island, and the opportunities available across it.
 
 **Player Input Options**
 
-* [Learn about Greenfield Island] — opens **Welcome** (`99`)
-* [Discover Springfield Town] — opens **Springfield - Presentation - p1** (`105`)
+* What can you help me discover?
+  → **GF.H0 - Greenfield Island Guide** (`99`)
 
 ---
 
-## Springfield - Presentation - p1
+# Springfield Presentation
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Springfield/105.json -->
+## SF.0 - Springfield
+
+<!-- Rewrites: world/customnpcs/dialogs/GeoPres - Springfield/105.json -->
 **Dialogue ID:** `105`
 **Source group:** `GeoPres - Springfield`
 
 **NPC Text**
 
-Welcome to Springfield, one of the delightful towns on Greenfield Island. Springfield is a bustling village that offers a variety of services and amenities for residents and visitors. Here's what you need to know about this charming town:
+Springfield is Greenfield Island's main service town. Farms and woodland surround it, but within the town you will find civic buildings, shops, workplaces, and transport facilities serving residents from across the island.
 
-1. **Fuel Station:**
-
-- We have a well-equipped fuel station to keep your vehicles running. It's a convenient stop for all your refueling needs.
-
-2. **Sawmill:**
-
-- Our sawmill provides high-quality lumber for all your construction and crafting projects. If you're in need of wood, you're in the right place.
-
-3. **Starter Hotel:**
-
-- For newcomers to the island, we offer a comfortable starter hotel. It's the perfect place to set up your base while you explore the island.
-
-4. **Bank:**
-
-- Our bank is here to help you with all your financial needs. Manage your grons, make transactions, and plan for your future investments right here.
-
-5. **Shops:**
-
-- You'll find various shops in Springfield, offering a range of goods and supplies. Whether you're looking for farming tools or everyday essentials, we've got you covered.
+It is compact compared with Gramados City, yet it concentrates much of what people need for daily life and business on Greenfield.
 
 **Player Input Options**
 
-* [Continue] — opens **Springfield - Presentation - p2** (`106`)
+* What services can I find here?
+  → **SF.1 - Services and Daily Life** (`106`)
 
 ---
 
-## Springfield - Presentation - p2
+## SF.1 - Services and Daily Life
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Springfield/106.json -->
+<!-- Rewrites: world/customnpcs/dialogs/GeoPres - Springfield/106.json -->
 **Dialogue ID:** `106`
 **Source group:** `GeoPres - Springfield`
 
 **NPC Text**
 
-6. **Junkyard:**
+Springfield brings many everyday services together. Its bank, post office, market, shops, fuel station, parking, and multi-service facility make it a practical base for residents of the town and nearby farms.
 
-- Our junkyard is a treasure trove of resources waiting to be discovered. You never know what valuable items you might find among the discarded materials.
-
-7. **Repair Shop:**
-
-- Need to fix up your vehicles or equipment? The repair shop in Springfield is the place to go for all your maintenance and repair needs.
-
-8. **Post Office:**
-
-- Stay connected with the outside world through our efficient post office services. Send and receive mail, parcels, and important messages.
-
-9. **Port:**
-
-- The bustling port in Springfield is a gateway to the sea, allowing for trade and transportation to and from our island.
-
-10. **Multiservice Office:**
-
-- Our multiservice office offers a range of administrative and clerical services. If you have paperwork to handle, this is the place to get it done.
-
-Springfield is a vibrant hub of activity on Greenfield Island, providing everything you need for a comfortable and productive stay. If you have any specific questions or if you'd like to explore any of these services further, feel free to ask.
+These services give Greenfield a local centre of its own, reducing the need to travel to Gramados City for every purchase, errand, or administrative task.
 
 **Player Input Options**
 
-* [What jobs can I find in this town?] — opens **Springfield - Jobs** (`108`)
+* What kind of work takes place around Springfield?
+  → **SF.2 - Work and Industry** (`108`)
 
 ---
 
-## Springfield - Jobs
+## SF.2 - Work and Industry
 
-<!-- Source: world/customnpcs/dialogs/GeoPres - Springfield/108.json -->
+<!-- Rewrites: world/customnpcs/dialogs/GeoPres - Springfield/108.json -->
 **Dialogue ID:** `108`
 **Source group:** `GeoPres - Springfield`
 
 **NPC Text**
 
-In Springfield, we have a selection of job opportunities to suit different interests and skills. Here are the jobs you can find in this town:
+Springfield supports several parts of Greenfield's economy. Timber Creek Sawmill organises the island's lumber trade near the town's eastern entrance, while local shops supply farms and households.
 
-1. **Lumberjack:**
-
-- The Lumberjack job offers access to Tree Farms, Lumberjack Workshops, and Lumberjack Sawmills. Your role is to cut and replant trees, and you can exchange resources for cash at the sawmill.
-
-2. **Car Mechanic:**
-
-- As a Car Mechanic, you'll work with vehicles, providing repair and maintenance services. Keep the vehicles of Springfield in top shape, and ensure smooth travels for all.
-
-Each job has its unique set of tasks and perks. If you have any specific questions about a particular job or if you'd like to explore any further, feel free to ask.
+The Springfield Garage and nearby junkyard also support vehicle work, giving qualified Mechanics access to repairs, parts, and salvage without leaving the island.
 
 **Player Input Options**
 
-* [Learn more on Lumberjack] — opens **Lumberjack presentation - p1** (`107`)
-* [Learn more on Car Mechanic] — dialogue
+* What should a newcomer know about the waterfront?
+  → **SF.3 - Port, Beach, and Newcomers** (**Unassigned dialogue ID**)
+
+---
+
+## SF.3 - Port, Beach, and Newcomers
+
+**Dialogue ID:** **Unassigned**
+**Source group:** `GeoPres - Springfield`
+
+**NPC Text**
+
+Springfield Port gives the town access to maritime travel and trade, with boat services, parking, and the beach close by. The waterfront is both useful infrastructure and one of the town's more relaxed public areas.
+
+Newcomers can also stay at The Green Stay while they begin exploring Greenfield and decide where to settle or work.
+
+**Player Input Options**
+
+* Tell me about another settlement.
+  → **GF.S0 - Settlements of Greenfield Island** (`104`)
+* What else can you tell me about Greenfield Island?
+  → **GF.H0 - Greenfield Island Guide** (`99`)
+* Thank you. I understand Springfield much better now.
+  → **Closes the dialogue**
+
+---
+
+# Backend Integration Notes
+
+These notes are not player-facing dialogue.
+
+## Entry Wiring
+
+| Origin | Target |
+|---|---|
+| Springfield Town Hall NPC | `SFE.0 - Welcome to Springfield Town Hall` (`98`) |
+| `SFE.0` completion | `GF.H0 - Greenfield Island Guide` (`99`) |
+| `GF.S0 - Settlements of Greenfield Island` option **Springfield** | `SF.0 - Springfield` (`105`) |
+| `SF.3` option **another settlement** | `GF.S0 - Settlements of Greenfield Island` (`104`) |
+| `SF.3` option **something else on the island** | `GF.H0 - Greenfield Island Guide` (`99`) |
+
+The old two-choice welcome is replaced by the direct hand-off from `SFE.0` to `GF.H0`. No separate local subject selector is required.
+
+## Existing Page Reuse
+
+| Dialogue ID | New page |
+|---|---|
+| `98` | `SFE.0 - Welcome to Springfield Town Hall` |
+| `105` | `SF.0 - Springfield` |
+| `106` | `SF.1 - Services and Daily Life` |
+| `108` | `SF.2 - Work and Industry` |
+
+`SF.3 - Port, Beach, and Newcomers` is new and requires a dialogue ID in the `GeoPres - Springfield` source group.
+
+## Content Boundaries
+
+* Springfield is presented as Greenfield's principal service town without comparing exact population or property values.
+* The town presentation mentions services by category rather than attempting to document every business.
+* Detailed island transport belongs to the Greenfield Island infrastructure pages.
+* Detailed Timber Creek and port presentations belong to the island's landmarks pages.
+* Job mechanics and application routes belong to `GeoPres - Greenfield Jobs.md`.
+* `SF.0` through `SF.3` form one uninterrupted linear presentation. There are no shortcuts within it.
+* `SF.3` must not return to the Springfield Town Hall welcome.
