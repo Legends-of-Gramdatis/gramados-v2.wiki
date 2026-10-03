@@ -85,7 +85,7 @@ To set up a new region, here are the steps:
 Each region has a name, usually based on its adress, but it could also be a lieu-dit.
 The region name is unique, and can't be changed once set.
 Usually, this is how a region name is set:
-Region_Town/Independent_Street_HouseNumber(_Extra)
+Island_[Town or Subregion]_Street_HouseNumber(_Extra)(_type)
 For example, an appartment in the town of Gramados, on the street of GrolaSTreet, in the appartment 3 of the floor 2 of the building number 12, would be named:
 Gramados_GramadosCity_GrolaStreet_12_F2A3
 
@@ -99,12 +99,13 @@ Then, in the apartment, you will have to manually set the region, using the comm
 !region select <regionName>
 ```
 The region is selected in multiple cuboids, you have to run the command in both opposite corners of the cuboids. The script will automatically consider the second command as the second corner of the cuboid. You can then select another cuboid for teh same area. Repeat the process until the whole region is selected, including exteriors.
-When selecting cuboids, here are rules to follos:
-- Inner walls of the region are selected
-- Outer walls of the region are not selected
-- Floors are selected
-  - If between 2 stories of a building is a 1 block thickness (ceiling of the story beneath, and floor of the story above are the same block), you shouldn't select the floor.
-  - If between 2 stories of a building is a 2 block thickness (ceiling of the story beneath, and floor of the story above are different blocks), you should select the floor.
+When selecting cuboids, here are rules to follow:
+- walls of the region are not selected
+- Floors are not selected
+- ceilings are not selected
+- stairs or ladders can be selected if it gets annoying to select block by block
+- doors and garage doors must be selected and part of region
+- include exterior buttons and levers in regions too.
 
 ### Step 3: setting the region types
 In one region, sometimes you might have multiple cuboids with different types, for example, have a cuboid that is part of garden, one that is a field, and one that is the standard interior.
