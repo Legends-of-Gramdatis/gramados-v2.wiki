@@ -102,8 +102,8 @@ Foréval, a northern island renowned for its mineral resources, is a land shaped
 
 5. **House Krelmor – Yellow Territory**
    - **Lord**: Calder Krelmor
-   - **Settlement**: Highward
-   - **Places**: Highward Bay; Crystal Cove; Mont Krelmor
+   - **Settlement**: Port-aux-Huîtres
+   - **Places**: Baie-aux-Huîtres; Crystal Cove; Mont Krelmor
 
 ---
 
@@ -125,7 +125,7 @@ Foréval, a northern island renowned for its mineral resources, is a land shaped
 2. **Crystal Keepers’ Market**: Summer market showcasing Foréval’s crystals and glass, celebrating House Valdorne’s mineral wealth.
 3. **Three Bells of Peace**: Annual ceremony marking the peace accord with bells ringing at Trinmot Castle, Carral Keep, and the Peace Meadows Bell Tower.
 4. **Trilnat’s Founding Day**: Celebrates the founding of Trin Motors with parades and festivities in Trilnat.
-5. **Highward Pilgrimage**: Spring pilgrimage to Mont Krelmor and Crystal Cove, highlighting House Krelmor’s spiritual heritage.
+5. **Port-aux-Huîtres Pilgrimage**: Spring pilgrimage to Mont Krelmor and Crystal Cove, highlighting House Krelmor’s spiritual heritage.
 
 ---
 

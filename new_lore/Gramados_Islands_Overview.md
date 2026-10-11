@@ -63,7 +63,7 @@ This document provides a structured overview of all currently defined islands wi
 **Inspiration**: France (Forez)  
 **Significance**: Birthplace of Trin Motors  
 **Noble Houses**: Valdorne, Corsinet, Carral, Trilnor and Krelmor
-**Settlements**: Montaigarde, Trilnat Village and Highward
+**Settlements**: Montaigarde, Trilnat Village and Port-aux-Huîtres
 **Notable landmarks and places**:
 - Les Monts de Vermeil
 - Château de la Couronne Vermeille
@@ -75,7 +75,7 @@ This document provides a structured overview of all currently defined islands wi
 - Atelier de la Verrière
 - Trinmot Castle
 - Ambert Paper Mill
-- Highward Bay
+- Baie-aux-Huîtres
 - Crystal Cove
 - Mont Krelmor
 

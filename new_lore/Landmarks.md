@@ -57,7 +57,7 @@ Housed in the old Allen Point train station, this market transformed from an ore
 - **Trinmot Castle** — Seat of House Trilnor near Trilnat Village.
 - **Ambert Paper Mill** — Paper mill in the Trilnor territory.
 - **Solace Beach** — Coastal site in the Trilnor territory.
-- **Highward Bay** — Fishing harbor associated with House Krelmor.
+- **Baie-aux-Huîtres** — Fishing harbor associated with House Krelmor.
 - **Crystal Cove** — Clear-water lagoon known for its fine glassmaking sand.
 - **Mont Krelmor** — Sacred mountain associated with House Krelmor.
 

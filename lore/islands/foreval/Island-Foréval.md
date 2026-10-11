@@ -16,7 +16,7 @@ Foréval is divided between five historic territories associated with the noble 
 | Green | **House Corsinet** | — | Peace Meadows Bell Tower; Verdance Hall *(not yet built)* | The Thalora Plains; Les Courneilles |
 | Orange | **House Carral** | — | Carral Keep; Lucucon Feldspar Quarry and Porcelain Factory; Atelier de la Verrière | Widow's Cliff |
 | Blue | **House Trilnor** | Trilnat Village | Trinmot Castle; Ambert Paper Mill | Solace Beach |
-| Yellow | **House Krelmor** | Highward | — | Highward Bay; Crystal Cove; Mont Krelmor |
+| Yellow | **House Krelmor** | Port-aux-Huîtres | — | Baie-aux-Huîtres; Crystal Cove; Mont Krelmor |
 
 ### House Valdorne – Red Territory
 
@@ -62,11 +62,11 @@ Its principal named place is **Solace Beach**.
 
 ### House Krelmor – Yellow Territory
 
-The Krelmor territory occupies the southwest of Foréval. Its settlement is **Highward**, positioned near the island's fishing coast and sacred landscapes.
+The Krelmor territory occupies the southwest of Foréval. Its settlement is **Port-aux-Huîtres**, positioned near the island's fishing coast and sacred landscapes.
 
 Its principal places are:
 
-* **Highward Bay**
+* **Baie-aux-Huîtres**
 * **Crystal Cove**
 * **Mont Krelmor**
 
@@ -78,7 +78,7 @@ Foréval's economy is shaped by several complementary industries:
 * Artisan glassmaking at Atelier de la Verrière
 * Agriculture across The Thalora Plains
 * Paper production at Ambert Paper Mill
-* Fishing around Highward Bay
+* Fishing around Baie-aux-Huîtres
 * Vehicle manufacturing rooted in Trilnat and the history of Trin Motors
 
 ## History and Culture

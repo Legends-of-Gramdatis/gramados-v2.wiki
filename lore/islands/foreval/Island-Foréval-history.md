@@ -29,8 +29,8 @@ Foréval is a vast island located north of Monsalac and northeast of Rivetshore.
 
 5. **House Krelmor – Yellow Territory**
    - **Lord**: **Calder Krelmor**
-   - **Settlement**: Highward
-   - **Places**: Highward Bay; Crystal Cove; Mont Krelmor
+   - **Settlement**: Port-aux-Huîtres
+   - **Places**: Baie-aux-Huîtres; Crystal Cove; Mont Krelmor
 
 ---
 
@@ -93,8 +93,8 @@ In the 1940s, **Seagull Trin**, a humble farmer from **Trilnat Village**, founde
 
 5. **House Krelmor**
    - **Lord Calder Krelmor**
-   - **Notable Locations**: Highward, Highward Bay, Crystal Cove, Mont Krelmor
-   - **Legacy**: House Krelmor is known for its deep spiritual ties to the land, especially around **Mont Krelmor** and **Crystal Cove**. They oversee pilgrimages to these sites, adding to their influence over Krelmor territory. House Krelmor also controls the coastal harbor of **Highward Bay**, crucial for maritime trade and fishing, which contributes to their wealth and local importance.
+   - **Notable Locations**: Port-aux-Huîtres, Baie-aux-Huîtres, Crystal Cove, Mont Krelmor
+   - **Legacy**: House Krelmor is known for its deep spiritual ties to the land, especially around **Mont Krelmor** and **Crystal Cove**. They oversee pilgrimages to these sites, adding to their influence over Krelmor territory. House Krelmor also controls the coastal harbor of **Baie-aux-Huîtres**, crucial for maritime trade and fishing, which contributes to their wealth and local importance.
 
 ---
 
@@ -112,8 +112,8 @@ In the 1940s, **Seagull Trin**, a humble farmer from **Trilnat Village**, founde
 4. **Trilnat’s Founding Day**
    Every year in **Trilnat Village**, residents honor **Seagull Trin** and the founding of **Trin Motors** with **Founding Day** celebrations. This event includes a parade of classic Trin cars, a fair with agricultural showcases, and a race around **Trinmot Castle**. Known for its lively atmosphere, this day has become a testament to how industry and innovation can transform communities.
 
-5. **Highward Pilgrimage**
-   A spiritual tradition maintained by **House Krelmor**, the **Highward Pilgrimage** brings people from all over Foréval to **Mont Krelmor** and **Crystal Cove**. Occurring each spring, it is a ritual of renewal and reflection. The pilgrimage ends at **Crystal Cove**, where pilgrims symbolically cleanse themselves in the clear waters, believed to have restorative properties.
+5. **Port-aux-Huîtres Pilgrimage**
+   A spiritual tradition maintained by **House Krelmor**, the **Port-aux-Huîtres Pilgrimage** brings people from all over Foréval to **Mont Krelmor** and **Crystal Cove**. Occurring each spring, it is a ritual of renewal and reflection. The pilgrimage ends at **Crystal Cove**, where pilgrims symbolically cleanse themselves in the clear waters, believed to have restorative properties.
 
 ---
 
