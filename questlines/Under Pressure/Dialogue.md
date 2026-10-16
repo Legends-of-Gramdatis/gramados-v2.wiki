@@ -18,7 +18,7 @@
 
 Soot? Steam leaks? Dammit. I was hoping it was just a fuse.
 
-Well, you’ve got good eyes. That thing’s been clunking along since my grandfather’s time. Believe it or not — Seagull Trin himself came through here. Refit the boiler using leftover kiln piping... and a strange regulator no one's made since.
+Well, you’ve got good eyes. That thing’s been clunking along since my grandfather’s time. Believe it or not - Seagull Trin himself came through here. Refit the boiler using leftover kiln piping... and a strange regulator no one's made since.
 
 If that part’s busted, we’ve got a problem. But if anyone still has records… it’ll be the Trin dealership by the old Atelier de la Roche Brune. They handle all the historic requests.
 
@@ -36,11 +36,11 @@ If that part’s busted, we’ve got a problem. But if anyone still has records�
 
 **NPC Text**
 
-Welcome to Trin of Trilnat! What can I help you with today?
+Welcome to Trin of Trignat-en-Traume! What can I help you with today?
 
 **Player Input Options**
 
-* I’m here about an old boiler. Bakery in town — Moulin-Fournelet. — opens **Boiler Enquiry** (`492`)
+* I’m here about an old boiler. Bakery in town - Moulin-Fournelet. - opens **Boiler Enquiry** (`492`)
 
 ---
 
@@ -57,13 +57,13 @@ Welcome to Trin of Trilnat! What can I help you with today?
 
 **NPC Text**
 
-That bakery boiler? You’re serious? I’ve heard the story, yeah — something about Seagull Trin patching it up during a supply shortage. Honestly didn’t think it was still running.
+That bakery boiler? You’re serious? I’ve heard the story, yeah - something about Seagull Trin patching it up during a supply shortage. Honestly didn’t think it was still running.
 
-We don’t keep those kinds of parts in the front office. But if you’re looking for help, the folks in the repair bay know the older designs better than I do. Head through the big opening in the north wall — it leads straight into the garage.
+We don’t keep those kinds of parts in the front office. But if you’re looking for help, the folks in the repair bay know the older designs better than I do. Head through the big opening in the north wall - it leads straight into the garage.
 
 **Player Input Options**
 
-* On my way. — dialogue
+* On my way. - dialogue
 
 ---
 
@@ -84,7 +84,7 @@ You’re the one Julien sent? Alright, come on in. I was told you’ve got an ol
 
 **Player Input Options**
 
-* It’s a mess. Soot everywhere, steam leaks. Weird old fittings too. — opens **TMR Description Received** (`494`)
+* It’s a mess. Soot everywhere, steam leaks. Weird old fittings too. - opens **TMR Description Received** (`494`)
 
 ---
 
@@ -96,13 +96,13 @@ You’re the one Julien sent? Alright, come on in. I was told you’ve got an ol
 
 **NPC Text**
 
-Hmm. You’re describing something that sounds a lot like a custom rig. Let me guess — ceramic housing? Over-threaded pipe ends? You’re probably dealing with one of the Seagull-era retrofits.
+Hmm. You’re describing something that sounds a lot like a custom rig. Let me guess - ceramic housing? Over-threaded pipe ends? You’re probably dealing with one of the Seagull-era retrofits.
 
 Julien called ahead, said you handled that rat infestation too. That got you some points in our book. Not everyone respects grain stock and gear equally.
 
 **Player Input Options**
 
-* Any chance you’ve got a replacement part for it? — opens **TMR Warehouse Access** (`495`)
+* Any chance you’ve got a replacement part for it? - opens **TMR Warehouse Access** (`495`)
 
 ---
 
@@ -114,13 +114,13 @@ Julien called ahead, said you handled that rat infestation too. That got you som
 
 **NPC Text**
 
-Wish I could say we had one in stock — but no. That part’s a relic. We haven’t used those since before most of our team was even born.
+Wish I could say we had one in stock - but no. That part’s a relic. We haven’t used those since before most of our team was even born.
 
-You’ve got one last hope: the old Trin assembly depot, Atelier de la Grange. It’s from the 1940, built back when the family still assembled vehicles right here in Trilnat. After the production line shut down in the 90, it became a sort of catch-all — spare parts, damaged units, prototype leftovers. Nobody’s sorted it in years.
+You’ve got one last hope: the old Trin assembly depot, Atelier de la Grange. It’s from the 640s GE (1940s), built back when the family still assembled vehicles right here in Trignat-en-Traume. After the production line shut down in the 690s GE (1990s), it became a sort of catch-all - spare parts, damaged units, prototype leftovers. Nobody’s sorted it in years.
 
 **Player Input Options**
 
-* Where is this Atelier de la Grange? — opens **TMR Atelier de la Grange** (`542`)
+* Where is this Atelier de la Grange? - opens **TMR Atelier de la Grange** (`542`)
 
 ---
 
@@ -143,7 +143,7 @@ They didn’t just toss these around. Whoever drew this was either working on so
 
 **Player Input Options**
 
-* So... what does it mean for the boiler? — opens **TMR2.2 Technical Insight** (`497`)
+* So... what does it mean for the boiler? - opens **TMR2.2 Technical Insight** (`497`)
 
 ---
 
@@ -155,15 +155,15 @@ They didn’t just toss these around. Whoever drew this was either working on so
 
 **NPC Text**
 
-It confirms it, alright. The part you’re missing is a pressure-tolerant thermal regulator, ceramic casing, wide thread. But not just any unit — this one had custom heat channels, probably hand-milled. Prototype-grade.
+It confirms it, alright. The part you’re missing is a pressure-tolerant thermal regulator, ceramic casing, wide thread. But not just any unit - this one had custom heat channels, probably hand-milled. Prototype-grade.
 
-And those weren’t mass-produced. Hell, this design was used in exactly one application we know of — experimental steam-assist systems in low-output builds. Trin tried them in the late 40, early 50s… scrapped the project not long after.
+And those weren’t mass-produced. Hell, this design was used in exactly one application we know of - experimental steam-assist systems in low-output builds. Trin tried them in the late 640s and early 650s GE (late 1940s and early 1950s)… scrapped the project not long after.
 
 We don’t build or stock these anymore. Haven’t for decades.
 
 **Player Input Options**
 
-* So... we're stuck? — opens **TMR2.3 The Lead** (`498`)
+* So... we're stuck? - opens **TMR2.3 The Lead** (`498`)
 
 ---
 
@@ -177,13 +177,13 @@ We don’t build or stock these anymore. Haven’t for decades.
 
 Maybe. But there’s one guy who might know more than all of us put together.
 
-Name’s Almard Feros. Used to work Trin’s original line here in Trilnat before they moved the major ops to Rivetshore. He helped assemble the first batch of Trumons, Footpathers, the works. Eventually transferred to the Rivetshore plant when it opened in '66.
+Name’s Almard Feros. Used to work Trin’s original line here in Trignat-en-Traume before they moved the major ops to Rivetshore. He helped assemble the first batch of Trumons, Footpathers, the works. Eventually transferred to the Rivetshore plant when it opened in 666 GE (1966).
 
-He’d know if that part ever made it into production — or if it was just one of Seagull’s mad experiments.
+He’d know if that part ever made it into production - or if it was just one of Seagull’s mad experiments.
 
 **Player Input Options**
 
-* Where can I find him? — opens **TMR2.4 Where to Look** (`499`)
+* Where can I find him? - opens **TMR2.4 Where to Look** (`499`)
 
 ---
 
@@ -195,7 +195,7 @@ He’d know if that part ever made it into production — or if it was just one 
 
 **NPC Text**
 
-Buglaton, east side. Brick rowhouse in a sea of painted ones. Looks like a sore thumb, but that’s Almard — no time for flashy coats or new trims.
+Buglaton, east side. Brick rowhouse in a sea of painted ones. Looks like a sore thumb, but that’s Almard - no time for flashy coats or new trims.
 
 He’s long retired, but folks say his garage is still cleaner than most clinics. If anyone remembers this part or even has a lead on a working one… it’s him.
 
@@ -220,7 +220,7 @@ Just... don’t try to impress him with buzzwords. He’s old-school. Bring the 
 
 **NPC Text**
 
-—BANG BANG— …You knock like the police. What now?
+-BANG BANG- …You knock like the police. What now?
 
 ...If it’s about that damn chimney inspection again, I told them: I burn clean coal!
 
@@ -230,7 +230,7 @@ Oh, you're not one of those clipboard vultures. You're too confused looking.
 
 **Player Input Options**
 
-* I’m actually looking for someone who worked on Trin engines. Specifically... thermal regulators? — opens **AF1.2 Confused Old Man** (`501`)
+* I’m actually looking for someone who worked on Trin engines. Specifically... thermal regulators? - opens **AF1.2 Confused Old Man** (`501`)
 
 ---
 
@@ -250,7 +250,7 @@ You don’t look like you know a carburetor from a croissant. What’s this abou
 
 **Player Input Options**
 
-* It's for a bakery, actually. In Trilnat. The boiler's broken. It's an old one — Seagull Trin himself apparently helped install it. — opens **AF1.3 Wait, What?** (`502`)
+* It's for a bakery, actually. In Trignat-en-Traume. The boiler's broken. It's an old one - Seagull Trine himself apparently helped install it. - opens **AF1.3 Wait, What?** (`502`)
 
 ---
 
@@ -262,7 +262,7 @@ You don’t look like you know a carburetor from a croissant. What’s this abou
 
 **NPC Text**
 
-...A bakery boiler? …In Trilnat? Seagull Trin?
+...A bakery boiler? …In Trignat-en-Traume? Seagull Trine?
 
 *He snorts.*
 
@@ -276,7 +276,7 @@ Seagull Trin didn’t do plumbing, kid. He helped design engines, suspension sys
 
 **Player Input Options**
 
-* Look, I found this blueprint in the Trin warehouse. Matches what broke. — opens **AF1.4 Realization** (`503`)
+* Look, I found this blueprint in the Trin warehouse. Matches what broke. - opens **AF1.4 Realization** (`503`)
 
 ---
 
@@ -290,7 +290,7 @@ Seagull Trin didn’t do plumbing, kid. He helped design engines, suspension sys
 
 *He takes the blueprint with trembling fingers.*
 
-...Well I’ll be greased and grounded. This... this is a TR-42 Thermo-Reg. Look here — ceramic shell, triple-thread coupling, hexagonal core channel. That’s the real deal.
+...Well I’ll be greased and grounded. This... this is a TR-42 Thermo-Reg. Look here - ceramic shell, triple-thread coupling, hexagonal core channel. That’s the real deal.
 
 *He points to a small faded stamp.*
 
@@ -300,7 +300,7 @@ There were only about 30 of these ever built. Prototypes, too tricky for mass pr
 
 **Player Input Options**
 
-* So this is the part the boiler needs? — opens **AF1.5 Ramble & Warning** (`504`)
+* So this is the part the boiler needs? - opens **AF1.5 Ramble & Warning** (`504`)
 
 ---
 
@@ -312,7 +312,7 @@ There were only about 30 of these ever built. Prototypes, too tricky for mass pr
 
 **NPC Text**
 
-Not just any part, @p — this is a rare bird. A headache and a masterpiece. Built to handle inconsistent pressure flow with minimal lag. Overkill for a bakery? Sure. But Seagull had a soft spot for ridiculous fixes.
+Not just any part, @p - this is a rare bird. A headache and a masterpiece. Built to handle inconsistent pressure flow with minimal lag. Overkill for a bakery? Sure. But Seagull had a soft spot for ridiculous fixes.
 
 *He sets the blueprint down gently.*
 
@@ -322,13 +322,13 @@ Unless…
 
 *He leans in a bit.*
 
-There’s an old Trin fuel station and depot, called Depot Kirelli, just north of the steel mill. Northeast of the Rivetshore Cité-Trin — you probably passed it coming in from the rowhouses.
+There’s an old Trin fuel station and depot, called Depot Kirelli, just north of the steel mill. Northeast of the Rivetshore Cité-Trin - you probably passed it coming in from the rowhouses.
 
 Back in the day, they stocked all kinds of parts for roadside repairs. Later, it doubled as a dump for surplus and rejected gear. Including experimental stuff like this.
 
 **Player Input Options**
 
-* So it might still be there? — opens **AF1.6 The Catch** (`505`)
+* So it might still be there? - opens **AF1.6 The Catch** (`505`)
 
 ---
 
@@ -340,7 +340,7 @@ Back in the day, they stocked all kinds of parts for roadside repairs. Later, it
 
 **NPC Text**
 
-Could be, yeah. But don’t expect a welcome mat. Last I heard, some scavvers moved in. Got in through the service alley. Not sure what they’re after — vintage pumps maybe, or the black-market scrap trade.
+Could be, yeah. But don’t expect a welcome mat. Last I heard, some scavvers moved in. Got in through the service alley. Not sure what they’re after - vintage pumps maybe, or the black-market scrap trade.
 
 They’ve been holed up there a while. Folks keep their distance.
 
@@ -375,7 +375,7 @@ Well well… you actually pulled it off. Don’t tell me you went to Depot Kirel
 
 **Player Input Options**
 
-* I did. Got the part right here. — opens **AF2.2 Grudging Admiration** (`530`)
+* I did. Got the part right here. - opens **AF2.2 Grudging Admiration** (`530`)
 
 ---
 
@@ -391,7 +391,7 @@ Ten years ago, I’d have told you to leave that place sealed shut. But I’ll b
 
 **Player Input Options**
 
-* Will it work? — opens **AF2.3 Final Advice** (`531`)
+* Will it work? - opens **AF2.3 Final Advice** (`531`)
 
 ---
 
@@ -403,7 +403,7 @@ Ten years ago, I’d have told you to leave that place sealed shut. But I’ll b
 
 **NPC Text**
 
-If you calibrate the threading right — not too tight, not too eager — that part will hum like a dream.
+If you calibrate the threading right - not too tight, not too eager - that part will hum like a dream.
 
 It was meant for fire. Not brute force. Don’t treat it like a socket wrench.
 
@@ -421,7 +421,7 @@ It was meant for fire. Not brute force. Don’t treat it like a socket wrench.
 
 **Availability**
 
-* Quest **Back to Trilnat** (`148`) must be finished (After).
+* Quest **Back to Trignat-en-Traume** (`148`) must be finished (After).
 * Quest **Under Pressure** (`154`) must be not finished (Before).
 
 **NPC Text**
@@ -430,7 +430,7 @@ Hey! That’s… the actual regulator? You’re serious?
 
 **Player Input Options**
 
-* Found it at Depot Kirelli. Alongside a few hostiles. — opens **TMR3.2 Quick Scan** (`533`)
+* Found it at Depot Kirelli. Alongside a few hostiles. - opens **TMR3.2 Quick Scan** (`533`)
 
 ---
 
@@ -448,7 +448,7 @@ Honestly? Might be the best-preserved TR-42 I’ve seen. Ever.
 
 **Player Input Options**
 
-* So it's good to install? — opens **TMR3.3 Clearance Given** (`534`)
+* So it's good to install? - opens **TMR3.3 Clearance Given** (`534`)
 
 ---
 
@@ -487,7 +487,7 @@ Please tell me that’s the part. You look like you’ve been through five layer
 
 **Player Input Options**
 
-* It is. Had to wrestle it out of a depot full of mafia thugs. — opens **Processing** (`536`)
+* It is. Had to wrestle it out of a depot full of mafia thugs. - opens **Processing** (`536`)
 
 ---
 
@@ -505,7 +505,7 @@ You’re telling me my oven was one component away from sparking a criminal turf
 
 **Player Input Options**
 
-* Apparently it’s rare tech. — opens **Hope Returns** (`537`)
+* Apparently it’s rare tech. - opens **Hope Returns** (`537`)
 
 ---
 
@@ -548,7 +548,7 @@ By the holy seagull, it's actually warm!
 
 **Player Input Options**
 
-* All thanks to a prototype regulator and a bit of crime-fighting. — opens **A Smile and a Slap** (`539`)
+* All thanks to a prototype regulator and a bit of crime-fighting. - opens **A Smile and a Slap** (`539`)
 
 ---
 
@@ -570,7 +570,7 @@ If Seagull Trin were still around, I think he'd owe you a loaf. Or a factory.
 
 **Player Input Options**
 
-* Just happy the oven's back. — opens **New Batch Rising** (`540`)
+* Just happy the oven's back. - opens **New Batch Rising** (`540`)
 
 ---
 
@@ -592,7 +592,7 @@ This place... it lives again. Thanks to you.
 
 **Player Input Options**
 
-* Happy to help, Julien. — opens **Curtain Call** (`541`)
+* Happy to help, Julien. - opens **Curtain Call** (`541`)
 
 ---
 
@@ -630,7 +630,7 @@ Bring it here. Quietly.
 
 **NPC Text**
 
-You’ll find it just southwest of here, between the pond and the Trin family house. Stone building, matching the rest of the town. Looks quiet on the outside, but inside it’s a scrapyard of history. If that regulator — or even a schematic — survived, it’ll be somewhere in there.
+You’ll find it just southwest of here, between the pond and the Trin family house. Stone building, matching the rest of the town. Looks quiet on the outside, but inside it’s a scrapyard of history. If that regulator - or even a schematic - survived, it’ll be somewhere in there.
 
 Keep your eyes open, and… maybe wear a helmet. Some of those old crates aren’t what I’d call stable.
 
@@ -657,12 +657,12 @@ On which island was the Trin brand founded?
 
 **Player Input Options**
 
-* Gramados Island — opens **Retry Message** (`507`)
-* Foréval Island — opens **Question 2 - Name Meaning** (`509`)
-* Solterra Island — opens **Retry Message** (`507`)
-* Rivetshore Island — opens **Retry Message** (`507`)
-* Monsalac Island — opens **Retry Message** (`507`)
-* Greyvale Island — opens **Retry Message** (`507`)
+* Gramados Island - opens **Retry Message** (`507`)
+* Foréval Island - opens **Question 2 - Name Meaning** (`509`)
+* Solterra Island - opens **Retry Message** (`507`)
+* Rivetshore Island - opens **Retry Message** (`507`)
+* Monsalac Island - opens **Retry Message** (`507`)
+* Greyvale Island - opens **Retry Message** (`507`)
 
 ---
 
@@ -678,13 +678,13 @@ On which island was the Trin brand founded?
 
 **NPC Text**
 
-That’s not it. Think back — or maybe pay more attention next time.
+That’s not it. Think back - or maybe pay more attention next time.
 
 You’ll need to start the quiz over from question one.
 
 **Player Input Options**
 
-* Alright, let’s try again. — opens **Question 1 - Island of Origin** (`506`)
+* Alright, let’s try again. - opens **Question 1 - Island of Origin** (`506`)
 
 ---
 
@@ -712,7 +712,7 @@ Let’s test your knowledge first. You pass, we install. You fail, we reset. Fai
 
 **Player Input Options**
 
-* I’m ready. Let’s do this. — opens **Question 1 - Island of Origin** (`506`)
+* I’m ready. Let’s do this. - opens **Question 1 - Island of Origin** (`506`)
 
 ---
 
@@ -733,10 +733,10 @@ What does 'Trin' originally refer to?
 
 **Player Input Options**
 
-* A local bird species — opens **Retry Message** (`507`)
-* A founder's surname — opens **Question 3 - Founding Years** (`510`)
-* A mechanical part — opens **Retry Message** (`507`)
-* A steam engine prototype — opens **Retry Message** (`507`)
+* A local bird species - opens **Retry Message** (`507`)
+* A founder's surname - opens **Question 3 - Founding Years** (`510`)
+* A mechanical part - opens **Retry Message** (`507`)
+* A steam engine prototype - opens **Retry Message** (`507`)
 
 ---
 
@@ -757,10 +757,10 @@ What decade was Trin founded?
 
 **Player Input Options**
 
-* 1930s — opens **Question 4 - Seagull’s Signature** (`511`)
-* 1970s — opens **Retry Message** (`507`)
-* 1950s — opens **Retry Message** (`507`)
-* 1910s — opens **Retry Message** (`507`)
+* 630s GE (1930s) - opens **Question 4 - Seagull’s Signature** (`511`)
+* 670s GE (1970s) - opens **Retry Message** (`507`)
+* 650s GE (1950s) - opens **Retry Message** (`507`)
+* 610s GE (1910s) - opens **Retry Message** (`507`)
 
 ---
 
@@ -781,10 +781,10 @@ Seagull Trin was known for...?
 
 **Player Input Options**
 
-* Inventing diesel — opens **Retry Message** (`507`)
-* Rigging improvised solutions during material shortages — opens **Question 5 - Boiler Functionality** (`512`)
-* Refusing all modern technologies — opens **Retry Message** (`507`)
-* Designing only luxury vehicles — opens **Retry Message** (`507`)
+* Inventing diesel - opens **Retry Message** (`507`)
+* Rigging improvised solutions during material shortages - opens **Question 5 - Boiler Functionality** (`512`)
+* Refusing all modern technologies - opens **Retry Message** (`507`)
+* Designing only luxury vehicles - opens **Retry Message** (`507`)
 
 ---
 
@@ -805,10 +805,10 @@ What’s the main role of a thermal regulator in a boiler?
 
 **Player Input Options**
 
-* Controlling temperature and pressure safely — opens **Question 6 - First Trin Vehicle** (`513`)
-* Measuring external humidity — opens **Retry Message** (`507`)
-* Distributing water evenly — opens **Retry Message** (`507`)
-* Adding steam pressure — opens **Retry Message** (`507`)
+* Controlling temperature and pressure safely - opens **Question 6 - First Trin Vehicle** (`513`)
+* Measuring external humidity - opens **Retry Message** (`507`)
+* Distributing water evenly - opens **Retry Message** (`507`)
+* Adding steam pressure - opens **Retry Message** (`507`)
 
 ---
 
@@ -829,11 +829,11 @@ What was the first vehicle built by Trin Motors?
 
 **Player Input Options**
 
-* Trin Rodeo — opens **Retry Message** (`507`)
-* Trin Trumon — opens **Question 7 - Assembly Origins** (`514`)
-* Trin Keipan — opens **Retry Message** (`507`)
-* Trin Footpather — opens **Retry Message** (`507`)
-* Trin Old Limo — opens **Old Limo? I See You.** (`528`)
+* Trin Rodeo - opens **Retry Message** (`507`)
+* Trin Trumon - opens **Question 7 - Assembly Origins** (`514`)
+* Trin Keipan - opens **Retry Message** (`507`)
+* Trin Footpather - opens **Retry Message** (`507`)
+* Trin Old Limo - opens **Old Limo? I See You.** (`528`)
 
 ---
 
@@ -854,10 +854,10 @@ What was the name of the first Trin assembly facility?
 
 **Player Input Options**
 
-* Facility 07 - The Twingo Plant — opens **Retry Message** (`507`)
-* Atelier de la Grange — opens **Retry Message** (`507`)
-* Rivetshore Cité-Trin — opens **Retry Message** (`507`)
-* Ateliers de la Roche Brune — opens **Question 8 - Ceramics to Chassis** (`515`)
+* Facility 07 - The Twingo Plant - opens **Retry Message** (`507`)
+* Atelier de la Grange - opens **Retry Message** (`507`)
+* Rivetshore Cité-Trin - opens **Retry Message** (`507`)
+* Ateliers de la Roche Brune - opens **Question 8 - Ceramics to Chassis** (`515`)
 
 ---
 
@@ -878,10 +878,10 @@ What was the Ateliers de la Roche Brune near the Trin family house originally us
 
 **Player Input Options**
 
-* A ceramics workshop — opens **Question 9 - Refueling Legacy** (`516`)
-* A feldspar mine — opens **Retry Message** (`507`)
-* A vehicle assembly plant — opens **Retry Message** (`507`)
-* A textile mill — opens **Retry Message** (`507`)
+* A ceramics workshop - opens **Question 9 - Refueling Legacy** (`516`)
+* A feldspar mine - opens **Retry Message** (`507`)
+* A vehicle assembly plant - opens **Retry Message** (`507`)
+* A textile mill - opens **Retry Message** (`507`)
 
 ---
 
@@ -902,10 +902,10 @@ What is the name of the old Trin fuel depot and station northeast of Rivetshore 
 
 **Player Input Options**
 
-* Depot Kirelli — opens **Question 10 - Buglaton Boom** (`517`)
-* Pump 4-A — opens **Retry Message** (`507`)
-* Central Fillpoint — opens **Retry Message** (`507`)
-* TrinRefuel East — opens **Retry Message** (`507`)
+* Depot Kirelli - opens **Question 10 - Buglaton Boom** (`517`)
+* Pump 4-A - opens **Retry Message** (`507`)
+* Central Fillpoint - opens **Retry Message** (`507`)
+* TrinRefuel East - opens **Retry Message** (`507`)
 
 ---
 
@@ -926,10 +926,10 @@ When did Trin Motors open its factory in Rivetshore (Rivetshore Cité-Trin)?
 
 **Player Input Options**
 
-* 1942 — opens **Retry Message** (`507`)
-* 1971 — opens **Retry Message** (`507`)
-* 1956 — opens **Retry Message** (`507`)
-* 1966 — opens **Question 11 - Boiler Core** (`518`)
+* 642 GE (1942) - opens **Retry Message** (`507`)
+* 671 GE (1971) - opens **Retry Message** (`507`)
+* 656 GE (1956) - opens **Retry Message** (`507`)
+* 666 GE (1966) - opens **Question 11 - Boiler Core** (`518`)
 
 ---
 
@@ -950,10 +950,10 @@ What material is the prototype thermal regulator encased in?
 
 **Player Input Options**
 
-* Ceramic — opens **Question 12 - Inner Workings** (`519`)
-* Aluminum — opens **Retry Message** (`507`)
-* Cast iron — opens **Retry Message** (`507`)
-* Stainless steel — opens **Retry Message** (`507`)
+* Ceramic - opens **Question 12 - Inner Workings** (`519`)
+* Aluminum - opens **Retry Message** (`507`)
+* Cast iron - opens **Retry Message** (`507`)
+* Stainless steel - opens **Retry Message** (`507`)
 
 ---
 
@@ -974,10 +974,10 @@ What unusual engineering detail appears on the regulator blueprint?
 
 **Player Input Options**
 
-* Spiral coolant coils — opens **Retry Message** (`507`)
-* A hexagonal core channel — opens **Question 13 - Cancelled Potential** (`520`)
-* Fold-out heat wings — opens **Retry Message** (`507`)
-* Triple ignition wires — opens **Retry Message** (`507`)
+* Spiral coolant coils - opens **Retry Message** (`507`)
+* A hexagonal core channel - opens **Question 13 - Cancelled Potential** (`520`)
+* Fold-out heat wings - opens **Retry Message** (`507`)
+* Triple ignition wires - opens **Retry Message** (`507`)
 
 ---
 
@@ -998,10 +998,10 @@ Why wasn’t the TR-42 regulator mass-produced?
 
 **Player Input Options**
 
-* Too tricky for mass production — opens **Question 14 - Last Remaining** (`521`)
-* Patent conflict — opens **Retry Message** (`507`)
-* Contained radioactive materials — opens **Quiz Start** (`508`)
-* Failed safety tests — opens **Retry Message** (`507`)
+* Too tricky for mass production - opens **Question 14 - Last Remaining** (`521`)
+* Patent conflict - opens **Retry Message** (`507`)
+* Contained radioactive materials - opens **Quiz Start** (`508`)
+* Failed safety tests - opens **Retry Message** (`507`)
 
 ---
 
@@ -1022,10 +1022,10 @@ Where was the working unit of the TR-42 thermal regulator discovered?
 
 **Player Input Options**
 
-* Atelier de la Grange — opens **Retry Message** (`507`)
-* Trilnat Trin Dealership — opens **Retry Message** (`507`)
-* Depot Kirelli — opens **Question 15 - The Kirelli Holdouts** (`522`)
-* Buglaton Junkyard — opens **Retry Message** (`507`)
+* Atelier de la Grange - opens **Retry Message** (`507`)
+* Trignat-en-Traume Trin Dealership - opens **Retry Message** (`507`)
+* Depot Kirelli - opens **Question 15 - The Kirelli Holdouts** (`522`)
+* Buglaton Junkyard - opens **Retry Message** (`507`)
 
 ---
 
@@ -1046,10 +1046,10 @@ What kind of group had occupied Depot Kirelli?
 
 **Player Input Options**
 
-* Mafia scavengers — opens **Question 16 - Prototype Numbers** (`523`)
-* Government inspectors — opens **Retry Message** (`507`)
-* Corrupt engineers — opens **Retry Message** (`507`)
-* Local teenagers — opens **Retry Message** (`507`)
+* Mafia scavengers - opens **Question 16 - Prototype Numbers** (`523`)
+* Government inspectors - opens **Retry Message** (`507`)
+* Corrupt engineers - opens **Retry Message** (`507`)
+* Local teenagers - opens **Retry Message** (`507`)
 
 ---
 
@@ -1070,10 +1070,10 @@ How many TR-42 regulators were originally produced?
 
 **Player Input Options**
 
-* Around 30 — opens **Question 17 - Special Request** (`524`)
-* About 10 — opens **Retry Message** (`507`)
-* Over 200 — opens **Retry Message** (`507`)
-* Just 3 — opens **Retry Message** (`507`)
+* Around 30 - opens **Question 17 - Special Request** (`524`)
+* About 10 - opens **Retry Message** (`507`)
+* Over 200 - opens **Retry Message** (`507`)
+* Just 3 - opens **Retry Message** (`507`)
 
 ---
 
@@ -1094,10 +1094,10 @@ Who’s the only known person to request multiple spare regulators during produc
 
 **Player Input Options**
 
-* Julien Fournelet’s grandfather — opens **Retry Message** (`507`)
-* The Ministry of Transport — opens **Retry Message** (`507`)
-* Almard Feros — opens **Retry Message** (`507`)
-* Seagull Trin — opens **Question 18 - Signed by History** (`525`)
+* Julien Fournelet’s grandfather - opens **Retry Message** (`507`)
+* The Ministry of Transport - opens **Retry Message** (`507`)
+* Almard Feros - opens **Retry Message** (`507`)
+* Seagull Trin - opens **Question 18 - Signed by History** (`525`)
 
 ---
 
@@ -1118,10 +1118,10 @@ Who stamped the blueprint you recovered?
 
 **Player Input Options**
 
-* Almard Feros — opens **Question 19 - Final Step** (`526`)
-* Seagull Trin — opens **Retry Message** (`507`)
-* Peter Trin — opens **Retry Message** (`507`)
-* Bruno Dace — opens **Retry Message** (`507`)
+* Almard Feros - opens **Question 19 - Final Step** (`526`)
+* Seagull Trin - opens **Retry Message** (`507`)
+* Peter Trin - opens **Retry Message** (`507`)
+* Bruno Dace - opens **Retry Message** (`507`)
 
 ---
 
@@ -1142,10 +1142,10 @@ What must be done before installing the part?
 
 **Player Input Options**
 
-* Calibrate the threading and orientation — opens **Diagnostic Complete** (`527`)
-* Oil the boiler’s flywheel — opens **Retry Message** (`507`)
-* Scrub the soot build-up — opens **Retry Message** (`507`)
-* Reset the bakery fuseboard — opens **Retry Message** (`507`)
+* Calibrate the threading and orientation - opens **Diagnostic Complete** (`527`)
+* Oil the boiler’s flywheel - opens **Retry Message** (`507`)
+* Scrub the soot build-up - opens **Retry Message** (`507`)
+* Reset the bakery fuseboard - opens **Retry Message** (`507`)
 
 ---
 
@@ -1190,7 +1190,7 @@ Let’s bring the old beast back to life.
 
 You picked the Trin Old Limo?
 
-Heh... That one never rolled off the line — not officially.
+Heh... That one never rolled off the line - not officially.
 
 *A quiet rumble echoes behind the walls. It's almost like the boiler just chuckled.*
 
@@ -1200,7 +1200,7 @@ But in this quiz, history still calls for the Trumon.
 
 **Player Input Options**
 
-* Right, let's try again. — opens **Question 6 - First Trin Vehicle** (`513`)
+* Right, let's try again. - opens **Question 6 - First Trin Vehicle** (`513`)
 
 ---
 
