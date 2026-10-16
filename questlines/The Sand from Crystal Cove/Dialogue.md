@@ -1,4 +1,4 @@
-# Dialogue - The Sand from Crystal Cove
+# Dialogue - The Sand from Anse des Eaux-Claires
 
 > Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
 > Page IDs, links, quest triggers, locks, and commands are retained for maintenance.
@@ -23,8 +23,8 @@ Both are free, but one costs more time.
 
 **Player Input Options**
 
-* I'd like to buy glassware. — role
-* I'm curious about this place. — opens **Glass Roots** (`587`)
+* I'd like to buy glassware. - role
+* I'm curious about this place. - opens **Glass Roots** (`587`)
 
 ---
 
@@ -44,12 +44,12 @@ Every pane, every shelf - handmade. And hot as a furnace in summer.
 
 **Player Input Options**
 
-* Why here, of all places? — opens **Rivermarch's Edge** (`588`)
-* Interesting. I'll look around. — disabled
+* Why here, of all places? - opens **Rivaldarin's Edge** (`588`)
+* Interesting. I'll look around. - disabled
 
 ---
 
-## Rivermarch's Edge
+## Rivaldarin's Edge
 
 <!-- Source: world/customnpcs/dialogs/The Sand from Crystal Cove/588.json -->
 **Dialogue ID:** `588`
@@ -57,7 +57,7 @@ Every pane, every shelf - handmade. And hot as a furnace in summer.
 
 **NPC Text**
 
-This ridge is the very border of Rivermarch and Les Monts de Vermeil. Carral lands end where the tree line fades.
+This ridge is the very border of Rivaldarin and Les Monts de Vermeil. The lands historically associated with Maison de Calminier end where the tree line fades.
 
 *She taps the window.*
 
@@ -65,8 +65,8 @@ Everything here must be hauled in. That's why I make my own.
 
 **Player Input Options**
 
-* And the glass itself? — opens **A Secret Sand** (`589`)
-* That's a long way. Maybe later. — disabled
+* And the glass itself? - opens **A Secret Sand** (`589`)
+* That's a long way. Maybe later. - disabled
 
 ---
 
@@ -82,11 +82,11 @@ Not all sand is equal. I use what I can find nearby, but the purest comes from a
 
 *She hesitates, then lowers her voice.*
 
-Crystal Cove.
+Anse des Eaux-Claires.
 
 **Player Input Options**
 
-* That name sounds magical. — opens **One Long Day** (`590`)
+* That name sounds magical. - opens **One Long Day** (`590`)
 
 ---
 
@@ -98,7 +98,7 @@ Crystal Cove.
 
 **NPC Text**
 
-Sometimes I make the trip - but it's far. You'd have to cross half the island, past Krelmor's ridge, all the way to the southwestern coast.
+Sometimes I make the trip - but it's far. You'd have to cross half the island, past Mont Florne, all the way to the southwestern coast.
 
 *She exhales.*
 
@@ -106,7 +106,7 @@ It takes the car and most of the day. That's time I can't spend shaping glass or
 
 **Player Input Options**
 
-* Would it help if I fetched some for you? — opens **No Sand Wasted** (`591`)
+* Would it help if I fetched some for you? - opens **No Sand Wasted** (`591`)
 * Thanks for the story.
 
 ---
@@ -155,6 +155,6 @@ Ah, the dune-runner returns! Here to browse, chat, or take another scenic drive 
 
 **Player Input Options**
 
-* I'd like to buy more glassware. — role
-* Remind me of the story of this place. — opens **Glass Roots** (`587`)
-* Need another batch of sand? — opens **No Sand Wasted** (`591`)
+* I'd like to buy more glassware. - role
+* Remind me of the story of this place. - opens **Glass Roots** (`587`)
+* Need another batch of sand? - opens **No Sand Wasted** (`591`)
