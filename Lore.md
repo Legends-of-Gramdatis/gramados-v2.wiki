@@ -70,69 +70,9 @@ Known for its luxury and elegance, **Allenis Island** is a premier destination i
 ---
 
 ### **Foréval Island**
+Foréval is a culturally distinct island shaped by five historic regions and noble houses. Its identity grew from regional craftsmanship and trade, the **Cristal de Valdorne**, agriculture, fishing, mineral extraction, and the industrial heritage of **Trin**, locally called **Trine**. Centuries of rivalry between the houses eventually gave way to shared traditions and their modern ceremonial role within Gramados.
 
-#### **Overview**
-Foréval is a northern island shaped by mineral wealth, craft, agriculture and the rivalries of five historic noble houses. Its five cultural regions are **Valdorne**, **Fortvelles**, **Rivaldarin**, **Traume** and **Bellecôte**. The houses retain their titles, estates and ceremonial roles, but no longer govern the regions as separate territories.
-
----
-
-#### **Regions and Houses of Foréval**
-
-1. **Valdorne — Maison de Valdorne (ducal)**
-   - **Settlement**: Montaigarde
-   - **Places**: Les Monts de Vermeil; Château de la Couronne Vermeille; Vallon de la Trahison
-
-2. **Fortvelles — Maison de Corsinet (comital)**
-   - **Settlement**: Courval-en-Fortvelles
-   - **Places**: Château de Courval *(not yet built)*; Les Talors; Prairie d'Arpheuil; Beffroi de la Concorde; Les Courneilles
-
-3. **Rivaldarin — Maison de Calminier (ducal)**
-   - **Settlement**: A principal town is planned
-   - **Places**: Château de Calminier; Carrière et Manufacture de Lucuçon; Atelier de la Verrière; Falaise des Veuves
-
-4. **Traume — Maison des Dolomon (comital)**
-   - **Settlement**: Trignat-en-Traume
-   - **Places**: Château des Dolomon; Moulin à papier d'Ambert; Plage de Trévisol
-
-5. **Bellecôte — Maison Kérone (ducal)**
-   - **Settlement**: Port-aux-Huîtres-sur-Bellecôte
-   - **Places**: Baie-aux-Huîtres; Mont Florne; Anse des Eaux-Claires
-
----
-
-#### **Historical Highlights**
-
-- **Cristal de Valdorne**: Maître Harland discovered the crystal formula under the patronage of Duc Edgar de Valdorne. Edgar's son Adamar later used its wealth to finance conquest.
-- **La Guerre d'Adamar**: Adamar poisoned Edgar, seized Valdorne, conquered Fortvelles and Rivaldarin, and forced Traume to submit before Comtesse Lerandra de Corsinet killed him at the Promontoire de la Trahison.
-- **La Régence de Lerandra**: Lerandra restored Rivaldarin to Maison de Calminier and later divided Valdorne and Fortvelles between her son and herself, creating a lasting alliance.
-- **La Paix des Cinq Volées**: Haute Prêtresse Lénaïs Forteno mediated peace after the later **Années corsaires**. The five castle bells rang together, and the Beffroi de la Concorde was built in commemoration.
-- **Trin and Trine**: The enterprise began in **630 GE (1930)** and adopted the Trin name officially in **640 GE (1940)**. The local-language form used in Foréval is **Trine**.
-
----
-
-#### **Cultural Traditions**
-
-1. **Fête de la Chute d'Adamar**: Held on August 3 to commemorate Adamar's death in the Vallon de la Trahison.
-2. **Marché des Maîtres Artisans de Montaigarde**: Celebrates the full range of Foréval craftsmanship and concludes with fireworks.
-3. **La Cérémonie des Cinq Maisons**: Includes the ceremonial council of the houses and culminates in the ringing of the five castle bells and the neutral Cloche de la Concorde.
-4. **Fête des Ateliers Trine**: Celebrates Trignat-en-Traume's industrial heritage with classic vehicles, a parade, an agricultural fair and an island-wide rally.
-5. **Route des Cinq Maisons**: A historical and touristic route connecting house seats and landmarks, including the Anse des Eaux-Claires.
-
----
-
-#### **Notable Figures**
-
-1. **Maître Harland**: Discoverer of the Cristal de Valdorne formula.
-2. **Duc Edgar de Valdorne**: Harland's patron and a supporter of trade between the regions.
-3. **Duc Adamar de Valdorne**: Edgar's son and murderer, whose campaign became La Guerre d'Adamar.
-4. **Comtesse Lerandra de Corsinet**: Adamar's killer and the first woman granted authority to administer a Foréval territory in her own right.
-5. **Haute Prêtresse Lénaïs Forteno**: Mediator of La Paix des Cinq Volées.
-6. **Seagull Trin**: Historical founder of Trin.
-
----
-
-#### **Legacy of the Five Noble Houses**
-The five houses retain hereditary titles, estates and ceremonial identities, but no longer possess their former regional government. Their present heads remain unnamed. See the dedicated [Foréval overview](lore/islands/foreval/Island-Foréval.md) and [history](lore/islands/foreval/Island-Foréval-history.md) for the maintained canon.
+See the [Foréval island overview](lore/islands/foreval/Island-Foréval.md) for its regions, settlements, landmarks, economy, and noble houses, or read the [history of Foréval](lore/islands/foreval/Island-Foréval-history.md) for its historical figures, conflicts, peace, and traditions.
 
 ---
 
