@@ -15,16 +15,16 @@
 
 **NPC Text**
 
-Oh—bonjour! You must be new in town. I'm Julien Fournelet, baker and mill-keeper of this... remarkable building. It’s seen better days, but she still bakes a good loaf!
+Oh-bonjour! You must be new in town. I'm Julien Fournelet, baker and mill-keeper of this... remarkable building. It’s seen better days, but she still bakes a good loaf!
 
-Listen, I wouldn’t usually ask a newcomer, but... we’ve got a bit of a rodent—or rather, Granivole—problem in the storage.
+Listen, I wouldn’t usually ask a newcomer, but... we’ve got a bit of a rodent-or rather, Granivole-problem in the storage.
 
 Nasty little things. They’ve chewed straight through sacks of grain. I spotted five of them just this morning. If you can help, I’ll toss you some of the good stuff from today’s batch.
 
 **Player Input Options**
 
-* I'll do it. But do you have anything I could use against them? — opens **Pitchfork Offer** (`477`)
-* This place looks ancient. What’s its story? — opens **Story of the Mill p1** (`478`)
+* I'll do it. But do you have anything I could use against them? - opens **Pitchfork Offer** (`477`)
+* This place looks ancient. What’s its story? - opens **Story of the Mill p1** (`478`)
 
 ---
 
@@ -58,11 +58,11 @@ There should be an old pitchfork left in the mill room, behind the counter. Go g
 
 **NPC Text**
 
-Ah, this place… the Moulin-Fournelet. It started life as a fortified farm centuries ago. The square tower you see now? That used to be the lookout post. The farmers built high — back then, raids and beasts were a real concern.
+Ah, this place… the Moulin-Fournelet. It started life as a fortified farm centuries ago. The square tower you see now? That used to be the lookout post. The farmers built high - back then, raids and beasts were a real concern.
 
 **Player Input Options**
 
-* Fortified farm? Interesting. — opens **Story of the Mill p2** (`480`)
+* Fortified farm? Interesting. - opens **Story of the Mill p2** (`480`)
 
 ---
 
@@ -79,11 +79,11 @@ Ah, this place… the Moulin-Fournelet. It started life as a fortified farm cent
 
 **NPC Text**
 
-Hey again! Thanks to you, the old Trin boiler’s hissing like new. But the Granivoles? Hah—those pests don’t give up. I saw some scurry upstairs again.
+Hey again! Thanks to you, the old Trin boiler’s hissing like new. But the Granivoles? Hah-those pests don’t give up. I saw some scurry upstairs again.
 
 **Player Input Options**
 
-* I meant to ask: what’s the story of this place? — dialogue
+* I meant to ask: what’s the story of this place? - dialogue
 
 ---
 
@@ -95,11 +95,11 @@ Hey again! Thanks to you, the old Trin boiler’s hissing like new. But the Gran
 
 **NPC Text**
 
-Over the years, it was turned into a proper working farm. They built up the west side, raised a two-floor barn — inspired by those Forez-region styles. Upstairs was grain storage, and downstairs, the cows. They even dug a dirt ramp for carts to unload at the upper gate.
+Over the years, it was turned into a proper working farm. They built up the west side, raised a two-floor barn in a traditional Foréval rural style. Upstairs was grain storage, and downstairs, the cows. They even dug a dirt ramp for carts to unload at the upper gate.
 
 **Player Input Options**
 
-* That sounds like a well-oiled system. — opens **Story of the Mill p3** (`481`)
+* That sounds like a well-oiled system. - opens **Story of the Mill p3** (`481`)
 
 ---
 
@@ -113,11 +113,11 @@ Over the years, it was turned into a proper working farm. They built up the west
 
 For a long time, a little stream powered everything. The water wheel you saw outside used to turn the grindstone down below. Wheat came in upstairs, dropped down the chute, and came out as flour in the backroom.
 
-But by the time industry hit Trilnat — textile works, redirection canals, the whole shebang — the stream dried up. And that’s when things got… complicated.
+But by the time industry hit Trignat-en-Traume - textile works, redirection canals, the whole shebang - the stream dried up. And that’s when things got… complicated.
 
 **Player Input Options**
 
-* So what happened next? — opens **Story of the Mill p4** (`482`)
+* So what happened next? - opens **Story of the Mill p4** (`482`)
 
 ---
 
@@ -135,7 +135,7 @@ Coal deliveries come in from the side, and the whole west wall's full of lifts a
 
 **Player Input Options**
 
-* And that’s when Trin stepped in? — opens **Story of the Mill p5** (`483`)
+* And that’s when Trin stepped in? - opens **Story of the Mill p5** (`483`)
 
 ---
 
@@ -147,7 +147,7 @@ Coal deliveries come in from the side, and the whole west wall's full of lifts a
 
 **NPC Text**
 
-Exactly. Seagull Trin — the Seagull himself — came by while testing early truck engines. Said he admired the stubbornness of the mill. Helped rig the boiler’s inner valves and replaced half the steam piping with parts from an old ceramic kiln.
+Exactly. Seagull Trin - the Seagull himself - came by while testing early truck engines. Said he admired the stubbornness of the mill. Helped rig the boiler’s inner valves and replaced half the steam piping with parts from an old ceramic kiln.
 
 He said this place didn’t deserve to die. That’s why I keep it running. With luck, and a little less granivole trouble, we’ll keep baking a while longer.
 
@@ -169,14 +169,14 @@ He said this place didn’t deserve to die. That’s why I keep it running. With
 
 **NPC Text**
 
-You’re back in one piece! And no flour cloud trailing you — that’s promising. Those granivoles won’t know what hit them.
+You’re back in one piece! And no flour cloud trailing you - that’s promising. Those granivoles won’t know what hit them.
 
 Tell you what, you’ve earned a proper break. Anything you're curious about?
 
 **Player Input Options**
 
-* This place has so much character... mind telling me its history? — opens **Story of the Mill p1** (`478`)
-* I’ve heard about that old boiler. Is it still giving trouble? — opens **Boiler Trouble Start** (`485`)
+* This place has so much character... mind telling me its history? - opens **Story of the Mill p1** (`478`)
+* I’ve heard about that old boiler. Is it still giving trouble? - opens **Boiler Trouble Start** (`485`)
 
 ---
 
@@ -193,9 +193,9 @@ Tell you what, you’ve earned a proper break. Anything you're curious about?
 
 **NPC Text**
 
-You're not wrong. She's working, sure, but the noises she makes lately... not the good kind. Whistles, sputters — and I swear I saw a puff of black soot indoors.
+You're not wrong. She's working, sure, but the noises she makes lately... not the good kind. Whistles, sputters - and I swear I saw a puff of black soot indoors.
 
-I’ve been meaning to look into it, but there’s only so much I can do while baking bread. Maybe you could give it a look — if you’re up for a bit more than just pest control.
+I’ve been meaning to look into it, but there’s only so much I can do while baking bread. Maybe you could give it a look - if you’re up for a bit more than just pest control.
 
 > Starts quest: **Whispers in the Pipes** (`132`).
 
@@ -219,8 +219,8 @@ You handled them well last time. Think you could give it another go? I’ll keep
 
 **Player Input Options**
 
-* Sure, I’ll handle it. — opens **Accept Repeat Job** (`487`)
-* Actually, I still want to hear about this mill’s history. — opens **Story of the Mill p1** (`478`)
+* Sure, I’ll handle it. - opens **Accept Repeat Job** (`487`)
+* Actually, I still want to hear about this mill’s history. - opens **Story of the Mill p1** (`478`)
 
 ---
 
@@ -285,5 +285,5 @@ There’s scratching upstairs again. Think it’s time for another sweep?
 
 **Player Input Options**
 
-* Always happy to help. — opens **Accept Friendly Repeat** (`488`)
-* Still curious about this old place. Got time to talk? — opens **Story of the Mill p1** (`478`)
+* Always happy to help. - opens **Accept Friendly Repeat** (`488`)
+* Still curious about this old place. Got time to talk? - opens **Story of the Mill p1** (`478`)
