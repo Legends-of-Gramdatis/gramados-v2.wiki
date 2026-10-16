@@ -72,75 +72,67 @@ Known for its luxury and elegance, **Allenis Island** is a premier destination i
 ### **Foréval Island**
 
 #### **Overview**
-Foréval, a northern island renowned for its mineral resources, is a land shaped by both prosperity and rivalry among five powerful noble houses. Its landscape is a blend of fertile plains, rich forests, and mineral-laden mountains that support thriving ceramic and glass industries. This abundance has fueled Foréval’s economy while inspiring both peace and conflict among its inhabitants. Each territory, associated with a noble house, possesses unique qualities and histories, contributing to the island’s enduring mystique and its place within Gramados’ lore.
+Foréval is a northern island shaped by mineral wealth, craft, agriculture and the rivalries of five historic noble houses. Its five cultural regions are **Valdorne**, **Fortvelles**, **Rivaldarin**, **Traume** and **Bellecôte**. The houses retain their titles, estates and ceremonial roles, but no longer govern the regions as separate territories.
 
 ---
 
-#### **Noble Houses and Territories of Foréval**
+#### **Regions and Houses of Foréval**
 
-1. **House Valdorne – Red Territory**
-   - **Lady**: Ilyana Valdorne, "The Crystal Keeper"
+1. **Valdorne — Maison de Valdorne (ducal)**
    - **Settlement**: Montaigarde
-   - **Landmarks**: Valley of Betrayal; Château de la Couronne Vermeille; Les Jardins en Terrasses de Montaigarde
-   - **Place**: Les Monts de Vermeil
+   - **Places**: Les Monts de Vermeil; Château de la Couronne Vermeille; Vallon de la Trahison
 
-2. **House Corsinet – Green Territory**
-   - **Lady**: Alayna Corsinet, "The Harvest Warden"
-   - **Landmarks**: Peace Meadows Bell Tower; Verdance Hall *(not yet built)*
-   - **Places**: The Thalora Plains; Les Courneilles
+2. **Fortvelles — Maison de Corsinet (comital)**
+   - **Settlement**: Courval-en-Fortvelles
+   - **Places**: Château de Courval *(not yet built)*; Les Talors; Prairie d'Arpheuil; Beffroi de la Concorde; Les Courneilles
 
-3. **House Carral – Orange Territory**
-   - **Lord**: Soren Carral, "The Cliffwarden"
-   - **Landmarks**: Carral Keep; Lucucon Feldspar Quarry and Porcelain Factory; Atelier de la Verrière
-   - **Place**: Widow's Cliff
+3. **Rivaldarin — Maison de Calminier (ducal)**
+   - **Settlement**: A principal town is planned
+   - **Places**: Château de Calminier; Carrière et Manufacture de Lucuçon; Atelier de la Verrière; Falaise des Veuves
 
-4. **House Trilnor – Blue Territory**
-   - **Lord**: Eryndor Trilnor
-   - **Settlement**: Trilnat Village
-   - **Landmarks**: Trinmot Castle; Ambert Paper Mill
-   - **Place**: Solace Beach
+4. **Traume — Maison des Dolomon (comital)**
+   - **Settlement**: Trignat-en-Traume
+   - **Places**: Château des Dolomon; Moulin à papier d'Ambert; Plage de Trévisol
 
-5. **House Krelmor – Yellow Territory**
-   - **Lord**: Calder Krelmor
-   - **Settlement**: Port-aux-Huîtres
-   - **Places**: Baie-aux-Huîtres; Crystal Cove; Mont Krelmor
+5. **Bellecôte — Maison Kérone (ducal)**
+   - **Settlement**: Port-aux-Huîtres-sur-Bellecôte
+   - **Places**: Baie-aux-Huîtres; Mont Florne; Anse des Eaux-Claires
 
 ---
 
 #### **Historical Highlights**
 
-- **The Rise of Foréval Crystal (1627)**: Discovered by Lord Edrin Valdorne, feldspar and silica revolutionized the island’s economy, making House Valdorne famous as the "Crystal Keepers."
-  
-- **The Tyranny and Downfall of Adamar Valdorne (1723-1724)**: Known as “The Feared,” Lord Adamar’s ruthless rule ended when the united houses led by Lady Alayna Corsinet defeated his forces at the Battle of the Betrayed. His death at Widow’s Cliff remains a significant cultural symbol.
-
-- **The Peace of the Three Bells (1821)**: Mediated by High Priestess Lira Eldwen, this pact between houses marked the end of longstanding conflicts, creating an era of cooperation commemorated at the Peace Meadows Bell Tower.
-
-- **Modern Era and Industrialization (1940s)**: Trin Motors, founded by Seagull Trin in Trilnat, brought industry to the island, transforming Trilnat Village into an industrial center while honoring Foréval’s traditional craftsmanship.
+- **Cristal de Valdorne**: Maître Harland discovered the crystal formula under the patronage of Duc Edgar de Valdorne. Edgar's son Adamar later used its wealth to finance conquest.
+- **La Guerre d'Adamar**: Adamar poisoned Edgar, seized Valdorne, conquered Fortvelles and Rivaldarin, and forced Traume to submit before Comtesse Lerandra de Corsinet killed him at the Promontoire de la Trahison.
+- **La Régence de Lerandra**: Lerandra restored Rivaldarin to Maison de Calminier and later divided Valdorne and Fortvelles between her son and herself, creating a lasting alliance.
+- **La Paix des Cinq Volées**: Haute Prêtresse Lénaïs Forteno mediated peace after the later **Années corsaires**. The five castle bells rang together, and the Beffroi de la Concorde was built in commemoration.
+- **Trin and Trine**: The enterprise began in **630 GE (1930)** and adopted the Trin name officially in **640 GE (1940)**. The local-language form used in Foréval is **Trine**.
 
 ---
 
 #### **Cultural Traditions**
 
-1. **Festival of the Fallen**: Held at Widow’s Cliff every August 3rd to commemorate the end of Adamar Valdorne’s rule.
-2. **Crystal Keepers’ Market**: Summer market showcasing Foréval’s crystals and glass, celebrating House Valdorne’s mineral wealth.
-3. **Three Bells of Peace**: Annual ceremony marking the peace accord with bells ringing at Trinmot Castle, Carral Keep, and the Peace Meadows Bell Tower.
-4. **Trilnat’s Founding Day**: Celebrates the founding of Trin Motors with parades and festivities in Trilnat.
-5. **Port-aux-Huîtres Pilgrimage**: Spring pilgrimage to Mont Krelmor and Crystal Cove, highlighting House Krelmor’s spiritual heritage.
+1. **Fête de la Chute d'Adamar**: Held on August 3 to commemorate Adamar's death in the Vallon de la Trahison.
+2. **Marché des Maîtres Artisans de Montaigarde**: Celebrates the full range of Foréval craftsmanship and concludes with fireworks.
+3. **La Cérémonie des Cinq Maisons**: Includes the ceremonial council of the houses and culminates in the ringing of the five castle bells and the neutral Cloche de la Concorde.
+4. **Fête des Ateliers Trine**: Celebrates Trignat-en-Traume's industrial heritage with classic vehicles, a parade, an agricultural fair and an island-wide rally.
+5. **Route des Cinq Maisons**: A historical and touristic route connecting house seats and landmarks, including the Anse des Eaux-Claires.
 
 ---
 
 #### **Notable Figures**
 
-1. **Lord Edrin Valdorne**: The visionary behind Foréval’s crystal industry.
-2. **Lord Adamar Valdorne, The Feared**: The tyrant who sought control of Foréval and met his end at Widow’s Cliff.
-3. **Lady Alayna Corsinet**: The diplomat and military leader who defeated Adamar and fostered peace.
-4. **Seagull Trin**: Innovator and founder of Trin Motors, changing the face of Foréval’s economy.
-5. **High Priestess Lira Eldwen**: Key figure in the Peace of the Three Bells, remembered for her role in uniting the island.
+1. **Maître Harland**: Discoverer of the Cristal de Valdorne formula.
+2. **Duc Edgar de Valdorne**: Harland's patron and a supporter of trade between the regions.
+3. **Duc Adamar de Valdorne**: Edgar's son and murderer, whose campaign became La Guerre d'Adamar.
+4. **Comtesse Lerandra de Corsinet**: Adamar's killer and the first woman granted authority to administer a Foréval territory in her own right.
+5. **Haute Prêtresse Lénaïs Forteno**: Mediator of La Paix des Cinq Volées.
+6. **Seagull Trin**: Historical founder of Trin.
 
 ---
 
 #### **Legacy of the Five Noble Houses**
-Each house has distinct legacies and symbols rooted in the island’s shared history, forged through resilience and unity. Today, they maintain relative peace, honoring annual events and cultural traditions that reinforce both their identities and their unity. The people of Foréval, bound by heritage and wary of the costs of division, celebrate their shared resilience through enduring symbols, battles, and alliances, commemorating the island’s unique journey toward unity.
+The five houses retain hereditary titles, estates and ceremonial identities, but no longer possess their former regional government. Their present heads remain unnamed. See the dedicated [Foréval overview](lore/islands/foreval/Island-Foréval.md) and [history](lore/islands/foreval/Island-Foréval-history.md) for the maintained canon.
 
 ---
 
