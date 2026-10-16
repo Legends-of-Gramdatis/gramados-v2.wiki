@@ -89,7 +89,7 @@ I need to go to the Trin dealership, just behind the Atelier de la Roche Brune.
 
 **Objective**
 
-* Travel to **Trilnat Trin Dealership**.
+* Travel to **Trignat-en-Traume Trin Dealership**.
 
 **Completion**
 
@@ -161,7 +161,7 @@ The clerk said someone in the maintenance shop might recognize the part. I shoul
 
 **Objective**
 
-* Travel to **Trin Workshop (Trilnat)**.
+* Travel to **Trin Workshop (Trignat-en-Traume)**.
 
 **Completion**
 
@@ -285,7 +285,7 @@ No regulator, but this old blueprint matches the part’s description. Also foun
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:blueprint` — **錯 Prototype Regulator Blueprint** — Marked in faded ink: "TR-42 Series Pressure Modulator" Assembly Notes: - Non-standard fitting - Heat-resistant ceramic core - Designed by S. Trin, 1947 [Trin Motors 錭 Archive Department] Not for circulation.
+  * 1 × `variedcommodities:blueprint` — **錯 Prototype Regulator Blueprint** — Marked in faded ink: "TR-42 Series Pressure Modulator" Assembly Notes: - Non-standard fitting - Heat-resistant ceramic core - Designed by S. Trin, 647 GE (1947) [Trin Motors 錭 Archive Department] Not for circulation.
   * 1 × `mts:iv_tpp.trin_ornament`
 * XP: 0
 
@@ -341,7 +341,7 @@ They recognized the part immediately. Seems the blueprint's still useful after a
 
 **Quest Log**
 
-Almard Feros. Retired Trin worker, original line crew. The maintenance rep back in Trilnat says he’s my best shot at getting answers. He lives in Buglaton’s east side — brick rowhouse, surrounded by painted ones. I should look for that odd one out.
+Almard Feros. Retired Trin worker, original line crew. The maintenance rep back in Trignat-en-Traume says he’s my best shot at getting answers. He lives in Buglaton’s east side — brick rowhouse, surrounded by painted ones. I should look for that odd one out.
 
 **Objective**
 
@@ -507,7 +507,7 @@ They went down fighting. No doubt about it — these weren’t just looters. I s
 * Items:
   * 1 × `growthcraft_cellar:barrel_tap` — **[鏺 Experimental Component ]** — A rare Trin regulator once commissioned by Seagull Trin himself. Uncatalogued, unreplicated — only a few were ever made. — Rumored to survive only in deep storage, or in places where rust and silence rule. — Recovered from Depot Kirelli. No manual. No warranty. Just legacy. [錭 Trin Motors Heritage Division ] ✩ Classified Prototype
   * 1 × `variedcommodities:wrench` — **Industrial-grade, shaft-heavy adjustable wrench** — Stamped: "Depot Kirelli / Heavy Bench Use Only" - Dried oil, faint dents. Too sharp to be just a tool. Feels... personal.
-  * 1 × `minecraft:paper` — **Extract from Rivetshore Municipal Records** — Date: 12/03/1992 Suspect: S. Kirelli Charge: Smuggling proprietary parts via Trin transport lanes - "Claimed depot access was 'a family tradition'." "Confiscated: thermal regulator casing, marked 'T-Beta'." Ink smudged. The rest is illegible...
+  * 1 × `minecraft:paper` — **Extract from Rivetshore Municipal Records** — Date: 12/03/692 GE (1992) Suspect: S. Kirelli Charge: Smuggling proprietary parts via Trin transport lanes - "Claimed depot access was 'a family tradition'." "Confiscated: thermal regulator casing, marked 'T-Beta'." Ink smudged. The rest is illegible...
 * XP: 0
 
 **Repeatability**
@@ -526,7 +526,7 @@ They went down fighting. No doubt about it — these weren’t just looters. I s
 
 **Quest Log**
 
-I’ve got the part. Almard might want to see it before I head back to Trilnat.
+I’ve got the part. Almard might want to see it before I head back to Trignat-en-Traume.
 
 **Objective**
 
@@ -587,11 +587,11 @@ Almard grinned like a kid at a candy fair. Says if it fits, it should work — a
 
 * Not repeatable
 
-> Completion triggers **Back to Trilnat** (`148`).
+> Completion triggers **Back to Trignat-en-Traume** (`148`).
 
 ---
 
-## Back to Trilnat
+## Back to Trignat-en-Traume
 
 <!-- Source: world/customnpcs/quests/Under Pressure/148.json -->
 **Quest ID:** `148`
@@ -599,11 +599,11 @@ Almard grinned like a kid at a candy fair. Says if it fits, it should work — a
 
 **Quest Log**
 
-With the part secured and Almard’s blessing, it’s time to return to the workshop in Trilnat.
+With the part secured and Almard’s blessing, it’s time to return to the workshop in Trignat-en-Traume.
 
 **Objective**
 
-* Travel to **Trin Workshop (Trilnat)**.
+* Travel to **Trin Workshop (Trignat-en-Traume)**.
 
 **Completion**
 
