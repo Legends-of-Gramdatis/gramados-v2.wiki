@@ -40,7 +40,7 @@ The JSON files in `world/customnpcs/quests` and `world/customnpcs/dialogs` remai
 | [Silorose Insecticide](Silorose%20Insecticide/Quests.md) | 1 | [4](Silorose%20Insecticide/Dialogue.md) | `Silorose Insecticide` |
 | [Solidaritet](Solidaritet/Quests.md) | 1 | [0](Solidaritet/Dialogue.md) | `Solidaritet Quests` |
 | [Hiring Agencies Tour](Hiring%20Agencies%20Tour/Quests.md) | 2 | [13](Hiring%20Agencies%20Tour/Dialogue.md) | `TUTO - Hiring Agencies Tour` |
-| [The Sand from Crystal Cove](The%20Sand%20from%20Crystal%20Cove/Quests.md) | 3 | [7](The%20Sand%20from%20Crystal%20Cove/Dialogue.md) | `The Sand from Crystal Cove` |
+| [The Sand from Anse des Eaux-Claires](The%20Sand%20from%20Crystal%20Cove/Quests.md) | 3 | [7](The%20Sand%20from%20Crystal%20Cove/Dialogue.md) | `The Sand from Crystal Cove` |
 | [Under Pressure](Under%20Pressure/Quests.md) | 23 | [53](Under%20Pressure/Dialogue.md) | `Under Pressure` |
 | [Gun Tokens](Gun%20Tokens/Quests.md) | 3 | [10](Gun%20Tokens/Dialogue.md) | `gun tokens` |
 
