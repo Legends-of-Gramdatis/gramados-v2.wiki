@@ -1,4 +1,4 @@
-# Quests - The Sand from Crystal Cove
+# Quests - The Sand from Anse des Eaux-Claires
 
 > Generated from the live CustomNPCs data at main-repository revision `8b58c03`.
 > Source paths and IDs are retained so this page can be maintained against the game files.
@@ -11,11 +11,11 @@
 
 **Quest Log**
 
-Maëline told me about a unique dune at the center of Crystal Cove — the finest glass sand comes from there. I need to travel all the way across Foréval to the southwest and stand on the dune to collect it.
+Maëline told me about a unique dune at the centre of Anse des Eaux-Claires - the finest glass sand comes from there. I need to travel all the way across Foréval to the southwest and stand on the dune to collect it.
 
 **Objective**
 
-* Travel to **Crystal Cove**.
+* Travel to **Anse des Eaux-Claires**.
 
 **Completion**
 
@@ -29,7 +29,7 @@ The wind is still. The sand here glows faintly in the sunlight — fine as powde
 **Reward**
 
 * Items:
-  * 1 × `furenikusroads:cement_dust` — **Pure Sand from Crystal Cove** — Collected from the exact dune where the waters of Crystal Cove deposit their clearest grains. It shimmers with faint warmth.  ✧ Maëline Courbe can craft master glass with this.
+  * 1 × `furenikusroads:cement_dust` — **Pure Sand from Anse des Eaux-Claires** — Collected from the exact dune where the waters of Anse des Eaux-Claires deposit their clearest grains. It shimmers with faint warmth.  ✧ Maëline Courbe can craft master glass with this.
 * XP: 0
 
 **Repeatability**
@@ -48,7 +48,7 @@ The wind is still. The sand here glows faintly in the sunlight — fine as powde
 
 **Quest Log**
 
-I’ve collected the sand Maëline needs. Now I must return to the Atelier de la Verrière in Rivermarch and hand it over.
+I’ve collected the sand Maëline needs. Now I must return to the Atelier de la Verrière in Rivaldarin and hand it over.
 
 **Objective**
 
@@ -89,7 +89,7 @@ Now that I'm back at the Atelier, I just need to speak to Maëline and give her 
 
 **Objective**
 
-* Collect 1 × `furenikusroads:cement_dust` — **Pure Sand from Crystal Cove** — Collected from the exact dune where the waters of Crystal Cove deposit their clearest grains. It shimmers with faint warmth.  ✧ Maëline Courbe can craft master glass with this.
+* Collect 1 × `furenikusroads:cement_dust` — **Pure Sand from Anse des Eaux-Claires** — Collected from the exact dune where the waters of Anse des Eaux-Claires deposit their clearest grains. It shimmers with faint warmth.  ✧ Maëline Courbe can craft master glass with this.
 * Required items are consumed when the quest completes.
 
 **Completion**
