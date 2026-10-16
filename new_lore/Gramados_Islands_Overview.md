@@ -62,22 +62,29 @@ This document provides a structured overview of all currently defined islands wi
 
 **Inspiration**: France (Forez)  
 **Significance**: Birthplace of Trin Motors  
-**Noble Houses**: Valdorne, Corsinet, Carral, Trilnor and Krelmor
-**Settlements**: Montaigarde, Trilnat Village and Port-aux-Huîtres
+**Historic regions**: Valdorne, Fortvelles, Rivaldarin, Traume and Bellecôte
+**Noble Houses**: Maison de Valdorne, Maison de Corsinet, Maison de Calminier, Maison des Dolomon and Maison Kérone
+**Settlements**: Montaigarde, Courval-en-Fortvelles, Trignat-en-Traume, Port-aux-Huîtres-sur-Bellecôte and Les Courneilles
 **Notable landmarks and places**:
 - Les Monts de Vermeil
 - Château de la Couronne Vermeille
 - Les Jardins en Terrasses de Montaigarde
-- Peace Meadows Bell Tower
+- Vallon de la Trahison
+- Château de Courval *(planned)*
+- Les Talors
+- Prairie d'Arpheuil
+- Beffroi de la Concorde
 - Les Courneilles
-- Carral Keep
-- Lucucon Feldspar Quarry and Porcelain Factory
+- Château de Calminier
+- Carrière et Manufacture de Lucuçon
 - Atelier de la Verrière
-- Trinmot Castle
-- Ambert Paper Mill
+- Falaise des Veuves
+- Château des Dolomon
+- Moulin à papier d'Ambert
+- Plage de Trévisol
 - Baie-aux-Huîtres
-- Crystal Cove
-- Mont Krelmor
+- Anse des Eaux-Claires
+- Mont Florne
 
 **Themes**: Noble rivalry, rural industry, artisan production and innovation
 

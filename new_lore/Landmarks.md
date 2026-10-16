@@ -45,21 +45,29 @@ Housed in the old Allen Point train station, this market transformed from an ore
 
 ## Foréval Island
 
-- **Montaigarde** — Settlement of House Valdorne beneath Les Monts de Vermeil.
-- **Valley of Betrayal** — Site of the Battle of the Betrayed.
-- **Château de la Couronne Vermeille** — Principal château of the Valdorne territory.
+- **Montaigarde** — Principal settlement of Valdorne beneath Les Monts de Vermeil.
+- **Vallon de la Trahison** — Valley in which Adamar proclaimed his victory before his death.
+- **Promontoire de la Trahison** — Exact overlook from which Comtesse Lerandra de Corsinet pushed Adamar.
+- **Château de la Couronne Vermeille** — Principal château of Maison de Valdorne.
 - **Les Jardins en Terrasses de Montaigarde** — Terraced gardens overlooking Montaigarde.
-- **Peace Meadows Bell Tower** — Landmark commemorating the Peace of the Three Bells.
-- **Les Courneilles** — Junkyard and fuel-station site in Corsinet territory.
-- **Carral Keep** — Historic stronghold of House Carral.
-- **Lucucon Feldspar Quarry and Porcelain Factory** — Carral territory's linked extraction and porcelain complex.
+- **Courval-en-Fortvelles** — Walled principal settlement of Fortvelles.
+- **Château de Courval** — Planned historic seat of Maison de Corsinet within Courval's oldest enclosure.
+- **Les Talors** — Soft rolling terrain surrounded by taller coastal hills.
+- **Prairie d'Arpheuil** — Meadow containing the Beffroi de la Concorde.
+- **Beffroi de la Concorde** — Memorial tower of La Paix des Cinq Volées and home of the neutral Cloche de la Concorde.
+- **Les Courneilles** — Hamlet containing a large junkyard and associated roadside services.
+- **Château de Calminier** — Historic stronghold of Maison de Calminier in Rivaldarin.
+- **Carrière et Manufacture de Lucuçon** — Rivaldarin's linked feldspar quarry and porcelain complex.
+- **Falaise des Veuves** — Cliff where Adamar executed Rivaldarin's lord after La Déroute des Falaises.
 - **Atelier de la Verrière** — Artisan glass workshop associated with Foréval's exceptionally clear glass.
-- **Trinmot Castle** — Seat of House Trilnor near Trilnat Village.
-- **Ambert Paper Mill** — Paper mill in the Trilnor territory.
-- **Solace Beach** — Coastal site in the Trilnor territory.
-- **Baie-aux-Huîtres** — Fishing harbor associated with House Krelmor.
-- **Crystal Cove** — Clear-water lagoon known for its fine glassmaking sand.
-- **Mont Krelmor** — Sacred mountain associated with House Krelmor.
+- **Trignat-en-Traume** — Principal settlement of Traume and birthplace of Trin.
+- **Château des Dolomon** — Seat of Maison des Dolomon in Trignat-en-Traume.
+- **Moulin à papier d'Ambert** — Paper mill in Traume.
+- **Plage de Trévisol** — Broad beach near Trignat-en-Traume.
+- **Port-aux-Huîtres-sur-Bellecôte** — Fishing village beside the Baie-aux-Huîtres.
+- **Baie-aux-Huîtres** — Fishing harbour in Bellecôte.
+- **Anse des Eaux-Claires** — Clear-water cove known for fine glassmaking sand and a traditional belief in restorative waters.
+- **Mont Florne** — Solitary Bellecôte mountain intended for a future seat of Maison Kérone.
 
 ## Monsalac Island
 ## Farmiston Island
