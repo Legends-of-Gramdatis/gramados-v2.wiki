@@ -2,11 +2,11 @@
 
 ## 📌 Overview
 
-Solterra is a sun-drenched island in the southern Gramados Archipelago, known for its **flat terrain**, **wide beaches**, and **old Iberian charm**. Despite its calm appearance, Solterra has long served as a crossroads of faith, tradition, and quiet miracles.
+Solterra is a sun-drenched island in the southern Gramados Archipelago, known for its **flat terrain**, **wide beaches**, and **old solterran charm**. Despite its calm appearance, Solterra has long served as a crossroads of faith, tradition, and quiet miracles.
 
 The island’s identity is deeply tied to the myth of the **Holy Seagull**, a spiritual figure revered across Solterra and beyond. Pilgrims still walk the dusty paths between ancient chapels, following what is known as **El Sendero Blanco** - the White Trail.
 
-Its architecture draws from **rural Spain**, with whitewashed chapels, terracotta roofs, and a palette of warm stone. Farming, fishing, and increasingly, tourism, form the basis of the local economy.
+Its architecture is often dry stone built small houses and chapels, with terracotta roofs, and a palette of warm colors. Farming, fishing, and increasingly, tourism, form the basis of the local economy.
 
 ---
 
@@ -14,13 +14,11 @@ Its architecture draws from **rural Spain**, with whitewashed chapels, terracott
 
 ### 🌾 Antiquity to Early Modern Era
 
-* Solterra developed around a series of natural springs and salt paths.
 * It became home to **early coastal settlers**, then to fishing and farming communities.
 * The myth of the **Holy Seagull** began here, centered around the **Ermita del Silencio**.
 
 ### 🕊️ The Six Winds Era (Late 1600s-1800s)
 
-* A period of spiritual transformation.
 * Shrines and chapels were built across the island, often at sites of supposed miracles.
 * The **Palacio de la Guardia** became the administrative and symbolic center.
 * The **Bell of the Sixth Wind** was installed in the northern tower - said to ring without wind.
