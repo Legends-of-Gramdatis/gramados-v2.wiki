@@ -4,6 +4,9 @@ Foréval's history is shaped by five noble houses, the discovery of crystal, war
 
 The earliest dates formerly attached to these events are no longer considered reliable and are being revised. Until the chronology is settled, this page presents the events in sequence without assigning speculative years. When historical dates are restored, they should use the format `521 GE (1821)`.
 
+## Explore Present-Day Foréval**
+To learn about Foréval as it stands today, including its regions, settlements, landmarks, and local attractions, visit the [Foréval Island](Island-Foréval) page.
+
 ## The five historic houses
 
 | Region | House | Historic rank | Principal seat |

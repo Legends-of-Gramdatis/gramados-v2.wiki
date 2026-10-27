@@ -4,6 +4,9 @@ Foréval is a large island north of Monsalac and northeast of Rivetshore. Its la
 
 Foréval is divided into five historic and cultural regions. Each is associated with a noble house, but these boundaries no longer represent five separately governed territories. The houses retain their titles, estates and ceremonial roles while public government operates through the institutions of Gramados.
 
+## Explore Foréval's History
+To discover Foréval's past, explore its historical events, and follow the island's evolution throughout the timeline, visit the [History of Foréval](Island-Foréval-history) page.
+
 ## Regional map
 
 ![Foréval regional map](foreval_regions.png)
