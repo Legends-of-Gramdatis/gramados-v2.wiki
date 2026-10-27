@@ -15,7 +15,7 @@ Good day! Welcome to Springfield's cozy hotel. Looking for a place to stay?
 
 **Player Input Options**
 
-* What are the prices? — opens **Springfield Hotel prices** (`220`)
+* What are the prices? - opens **Springfield Hotel prices** (`220`)
 * No thank you.
 
 ---

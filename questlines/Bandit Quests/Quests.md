@@ -29,7 +29,7 @@ Great. Thank you for the help, those bastards deserved that. Good news: You are 
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:money` — **Money** — 200G
+  * 1 × `variedcommodities:money` - **Money** - 200G
 * XP: 0
 * Faction `6`: +10 points
 * Faction `2`: +100 points

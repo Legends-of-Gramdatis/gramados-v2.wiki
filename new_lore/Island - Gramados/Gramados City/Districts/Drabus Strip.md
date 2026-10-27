@@ -1,34 +1,34 @@
-# 🧱 Drabus Strip – District of Gramados City
+# 🧱 Drabus Strip - District of Gramados City
 
 ## 📌 Overview
 
 **Drabus Strip** is a transitional and partially decaying district on the **east side of Gramados City**, once known as the **Drabus District**. It was historically a modest but vibrant residential and industrial area made up of small townhouses and artisan workshops. In the late 1990s, over half of the district was demolished to make way for the **Gramados International Airport**, and the remaining section was renamed "Drabus Strip."
 
-Today, the Strip stands at a crossroads — slowly shrinking due to rezoning, yet still clinging to a unique architectural charm and quiet, nostalgic atmosphere. Though its infrastructure is crumbling, the area maintains a deep sense of local identity and fading beauty.
+Today, the Strip stands at a crossroads - slowly shrinking due to rezoning, yet still clinging to a unique architectural charm and quiet, nostalgic atmosphere. Though its infrastructure is crumbling, the area maintains a deep sense of local identity and fading beauty.
 
 ---
 
 ## 🧾 Historical Timeline
 
-### 🏘️ 1800s–1900s – Working-Class Roots
+### 🏘️ 1800s-1900s - Working-Class Roots
 
 * Established as a **residential area** for local factory workers and tradesmen.
 * Known for its small, sturdy **brick-and-wood townhouses**.
 * Informal street markets and corner shops dominated the local economy.
 
-### 🏭 Mid-1900s – Industrial Peak
+### 🏭 Mid-1900s - Industrial Peak
 
 * Expansion of factories and supply lines strengthened the local economy.
 * Houses were often built directly adjacent to workshops or warehouses.
 * The district was considered modest, but not poor.
 
-### 🛫 Late 1990s – Airport Construction
+### 🛫 Late 1990s - Airport Construction
 
 * Over 50% of Drabus was **demolished** to build the **Gramados International Airport**.
 * Infrastructure was cut, and many residents displaced.
 * The remaining section was unofficially renamed **Drabus Strip**.
 
-### 🧱 2000s–Present – Gradual Disintegration
+### 🧱 2000s-Present - Gradual Disintegration
 
 * The remaining townhouses continue to decay.
 * Rezoning pushes industry and commerce into the district.
@@ -45,7 +45,7 @@ Today, the Strip stands at a crossroads — slowly shrinking due to rezoning, ye
 
 **Lore:**
 
-> “Each building leans a little — like they’re whispering to each other about what they once were.”
+> “Each building leans a little - like they’re whispering to each other about what they once were.”
 
 ---
 
@@ -58,7 +58,7 @@ Today, the Strip stands at a crossroads — slowly shrinking due to rezoning, ye
 
 **Lore:**
 
-> A man with three fingers can fix your radiator in ten minutes — just don’t ask how.
+> A man with three fingers can fix your radiator in ten minutes - just don’t ask how.
 
 ---
 
@@ -70,14 +70,14 @@ Today, the Strip stands at a crossroads — slowly shrinking due to rezoning, ye
 
 **Lore:**
 
-> You don’t need a watch here — flights rattle your windows every thirty-seven minutes.
+> You don’t need a watch here - flights rattle your windows every thirty-seven minutes.
 
 ---
 
 ### 🪑 **The Last Corner Café**
 
 * A faded blue café with mismatched furniture and cracked tiles.
-* Once a morning hub for factory workers — now barely visited.
+* Once a morning hub for factory workers - now barely visited.
 
 **Lore:**
 

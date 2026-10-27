@@ -1,24 +1,24 @@
-# 🪨 Verdanite Island – Full Lore & Landmark Guide
+# 🪨 Verdanite Island - Full Lore & Landmark Guide
 
 ## 📌 Overview
 
-Verdanite Island is a monumental, inland-focused island located just north of Solterra. Its cultural and architectural identity is shaped entirely by the extraction, refinement, and reverence of a unique native orange-red stone — a dense, radiant material known locally as **Verdanite**.
+Verdanite Island is a monumental, inland-focused island located just north of Solterra. Its cultural and architectural identity is shaped entirely by the extraction, refinement, and reverence of a unique native orange-red stone - a dense, radiant material known locally as **Verdanite**.
 
-The island is home to a highly centralized, layered architectural style known as **Stratokarnism**, expressed through towering civic structures called **Karnate Citadels**. These buildings serve bureaucratic, institutional, or ideological functions and follow a strict logic of symmetry, stone layering, and monumental form — even when internal space is modest.
+The island is home to a highly centralized, layered architectural style known as **Stratokarnism**, expressed through towering civic structures called **Karnate Citadels**. These buildings serve bureaucratic, institutional, or ideological functions and follow a strict logic of symmetry, stone layering, and monumental form - even when internal space is modest.
 
-Verdanite is not a place of casual life. It is a place of encoded order, legacy carved into form. Its terrain is rugged but domesticated by design — all roads, plazas, and structures obey the language of weight and control.
+Verdanite is not a place of casual life. It is a place of encoded order, legacy carved into form. Its terrain is rugged but domesticated by design - all roads, plazas, and structures obey the language of weight and control.
 
 ---
 
 ## 🧾 Historical Timeline
 
-### ⛰️ Pre-Karnate Period (Approx. 250–180 years ago)
+### ⛰️ Pre-Karnate Period (Approx. 250-180 years ago)
 
 * Local settlements used the orange-red stone informally.
 * Architecture was practical, asymmetrical, rooted in labor.
 * Several ruins from this era still exist near Arganza.
 
-### 🏛️ The Stratokarnic Period (Approx. 180–100 years ago)
+### 🏛️ The Stratokarnic Period (Approx. 180-100 years ago)
 
 * Birth of **Stratokarnism**: form-based architecture tied to state function.
 * Creation of the first **Karnate Citadels**.
@@ -52,13 +52,13 @@ Verdanite is not a place of casual life. It is a place of encoded order, legacy 
 
 *Ministry of the Substrate*
 
-* Oversees geological resources across Gramados: stone, clay, feldspar, coal, gems — and Rivetshore oil under jurisdictional exception.
+* Oversees geological resources across Gramados: stone, clay, feldspar, coal, gems - and Rivetshore oil under jurisdictional exception.
 * Manages quarry permits, excavation rights, and structural material law.
 * Symbol of state geocracy.
 
 **Lore:**
 
-> “Where stone becomes policy.” Here, the crust is read like scripture — and signed in triplicate.
+> “Where stone becomes policy.” Here, the crust is read like scripture - and signed in triplicate.
 
 ---
 
@@ -72,7 +72,7 @@ Verdanite is not a place of casual life. It is a place of encoded order, legacy 
 
 **Lore:**
 
-> A monument to paperwork. This is where cities are born — not in stone, but in rectangles.
+> A monument to paperwork. This is where cities are born - not in stone, but in rectangles.
 
 ---
 
@@ -90,7 +90,7 @@ Verdanite is not a place of casual life. It is a place of encoded order, legacy 
 
 ### 🪨 **Zundral Hollow**
 
-* The island’s largest quarry — vast, tiered, and mythic in scale.
+* The island’s largest quarry - vast, tiered, and mythic in scale.
 * Source of nearly all Verdanite used in official architecture.
 * Still active under strict ministry oversight.
 

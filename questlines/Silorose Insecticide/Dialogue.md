@@ -15,7 +15,7 @@
 
 **NPC Text**
 
-Ah! Someone with strong legs and a good eye! Listen, the damn snails are back. Little shellbacks nibbling all over my cabbages like they pay rent! Look around, you’ll see 'em — nasty little globs slithering through the plots.
+Ah! Someone with strong legs and a good eye! Listen, the damn snails are back. Little shellbacks nibbling all over my cabbages like they pay rent! Look around, you’ll see 'em - nasty little globs slithering through the plots.
 
 Think you could stomp out a few? Five should do. They multiply if I let even one live too long…
 
@@ -64,7 +64,7 @@ Think you could help again? Just five, same as last time.
 
 **NPC Text**
 
-Oho! You’ve been stompin’ again, haven’t you? That’ll teach ‘em. Here, take some of the good cabbages — grown with rage and snail guts!
+Oho! You’ve been stompin’ again, haven’t you? That’ll teach ‘em. Here, take some of the good cabbages - grown with rage and snail guts!
 
 **Player Input Options**
 
@@ -80,7 +80,7 @@ Oho! You’ve been stompin’ again, haven’t you? That’ll teach ‘em. Here,
 
 **NPC Text**
 
-The garden’s quiet today. No slimes in sight... but I don’t trust it. I spotted some tiny ones under the mulch — little translucent specks, barely the size of a seed.
+The garden’s quiet today. No slimes in sight... but I don’t trust it. I spotted some tiny ones under the mulch - little translucent specks, barely the size of a seed.
 
 They’ll be back. They always come back. Probably waiting until I sow the next row of cabbage... rotten little freeloaders.
 

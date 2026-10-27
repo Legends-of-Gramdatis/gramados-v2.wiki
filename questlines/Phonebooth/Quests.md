@@ -69,8 +69,8 @@ stranger: Thanks. Now get lost before we get caught, or I'll cap your frickin' r
 **Reward**
 
 * Items:
-  * 3 × `variedcommodities:plans` — **Money** — 1K
-  * 1 × `variedcommodities:money` — **Money** — 500G
+  * 3 × `variedcommodities:plans` - **Money** - 1K
+  * 1 × `variedcommodities:money` - **Money** - 500G
 * XP: 2
 
 **Repeatability**

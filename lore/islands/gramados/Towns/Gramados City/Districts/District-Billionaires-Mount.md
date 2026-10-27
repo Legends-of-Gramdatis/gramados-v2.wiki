@@ -1,4 +1,4 @@
-# 🏔️ Billionaire's Mount – District of Gramados City
+# 🏔️ Billionaire's Mount - District of Gramados City
 
 ## 🌄 General Presentation
 Billionaire's Mount is a northern hill district overlooking the city and sea, filled with private mansions, pools, and luxury estates. It is the most exclusive and affluent area of Gramados City.

@@ -15,8 +15,8 @@ Hello! Sorry, but I can only trade with Concrete Factory workers.
 
 **Player Input Options**
 
-* Oh, sorry, good bye. — opens **concrete factory worker** (`50`)
-* Oh no, I don't have that job. — disabled
+* Oh, sorry, good bye. - opens **concrete factory worker** (`50`)
+* Oh no, I don't have that job. - disabled
 
 ---
 
@@ -36,5 +36,5 @@ Hello! I can only trade with Concrete Factory workers. It seems to be your case,
 
 **Player Input Options**
 
-* I would like to see your offers. — role
+* I would like to see your offers. - role
 * Nevermind, I have nothing to buy, good bye!

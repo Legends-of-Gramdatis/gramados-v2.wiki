@@ -316,7 +316,7 @@ You may begin working at Timber Creek whenever you are ready.
 * Thank you.
 
 
-Got it — we’ll mirror the **Join structure**, but adapted for quitting:
+Got it - we’ll mirror the **Join structure**, but adapted for quitting:
 
 * One **job selection node**
 * One **confirmation flow**

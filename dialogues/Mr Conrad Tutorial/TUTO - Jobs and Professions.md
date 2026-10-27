@@ -19,13 +19,13 @@ To help you navigate, let's break things down into three main categories of jobs
 * Tell me about jobs on Gramados Island.
   → **GIJ.0 - Jobs and Opportunities on Gramados Island** (`123`), maintained in `dialogues/Geo Pres/GeoPres - Jobs.md`
 * What are Established Professions?
-  → **361 — p2.0 - Established Professions**
+  → **361 - p2.0 - Established Professions**
 * How do I found my own industry?
-  → **362 — p3.0 - Founding Your Own Industry**
+  → **362 - p3.0 - Founding Your Own Industry**
 * Can you explain how the wholesale system works?
   → **Unlinked target (`Dialog: -1`)**
 * Back to Tutorial Overview
-  → **349 — p0.4**
+  → **349 - p0.4**
 
 ---
 
@@ -44,13 +44,13 @@ Here are the current Starter Jobs available. Choose one to learn more.
 **Player Input Options**
 
 * Lumberjack
-  → **358 — p1.1.0 - Lumberjack**
+  → **358 - p1.1.0 - Lumberjack**
 * Concrete Worker
-  → **359 — p1.2.0 - Concrete Worker**
+  → **359 - p1.2.0 - Concrete Worker**
 * Terracotta Worker
-  → **360 — p1.3.0 - Terracotta Worker**
+  → **360 - p1.3.0 - Terracotta Worker**
 * Back to Jobs Overview
-  → **356 — p0.0 - Jobs and Professions Branch**
+  → **356 - p0.0 - Jobs and Professions Branch**
 
 ---
 
@@ -69,7 +69,7 @@ For higher profits, it's recommended to deliver a variety of logs rather than ju
 **Player Input Options**
 
 * Back to Starter Jobs Overview
-  → **357 — p1.0 - Starter Jobs**
+  → **357 - p1.0 - Starter Jobs**
 * Thank you!
   → **Closes the dialogue**
 
@@ -90,7 +90,7 @@ To make concrete, you'll need to purchase sand, gravel and clay from quarries. T
 **Player Input Options**
 
 * Back to Starter Jobs Overview
-  → **357 — p1.0 - Starter Jobs**
+  → **357 - p1.0 - Starter Jobs**
 * Thank you!
   → **Closes the dialogue**
 
@@ -111,7 +111,7 @@ To start, you'll need to buy materials like clay, fuel, and mortar from the quar
 **Player Input Options**
 
 * Back to Starter Jobs Overview
-  → **357 — p1.0 - Starter Jobs**
+  → **357 - p1.0 - Starter Jobs**
 * Thank you!
   → **Closes the dialogue**
 
@@ -132,7 +132,7 @@ Farms, Garages, and Dealerships can unlock professions that are not available th
 * Show me the property-based professions on Gramados Island.
   → **GIJ.P0 - Property-Based Professions**, maintained in `dialogues/Geo Pres/GeoPres - Jobs.md`
 * Back to Jobs Overview
-  → **356 — p0.0 - Jobs and Professions Branch**
+  → **356 - p0.0 - Jobs and Professions Branch**
 
 ---
 
@@ -144,18 +144,18 @@ Farms, Garages, and Dealerships can unlock professions that are not available th
 
 If you're ambitious, you can go beyond traditional jobs and found your own industry in Gramados. This route lets you establish your own production lines and potentially introduce new goods into the economy. You'll work closely with Staff to set up your industry, so it's a collaborative effort to bring something unique to the world.
 
-Starting an industry is a big investment. You'll need to buy or construct a facility, gather the necessary materials, and design a production process. This isn't a typical job—you're building a business from the ground up.
+Starting an industry is a big investment. You'll need to buy or construct a facility, gather the necessary materials, and design a production process. This isn't a typical job-you're building a business from the ground up.
 
 **Player Input Options**
 
 * How do I start an industry?
-  → **363 — p3.1**
+  → **363 - p3.1**
 * What role does Staff play in industries?
-  → **364 — p3.2**
+  → **364 - p3.2**
 * What's the benefit of founding an industry?
-  → **365 — p3.3**
+  → **365 - p3.3**
 * Back to Jobs Overview
-  → **356 — p0.0 - Jobs and Professions Branch**
+  → **356 - p0.0 - Jobs and Professions Branch**
 
 ---
 
@@ -170,7 +170,7 @@ To begin, you'll need a factory or industrial space that you can convert into yo
 **Player Input Options**
 
 * Return to Founding Industry Overview
-  → **362 — p3.0 - Founding Your Own Industry**
+  → **362 - p3.0 - Founding Your Own Industry**
 
 ---
 
@@ -185,7 +185,7 @@ Staff play a key role in setting up industries, as they can configure custom who
 **Player Input Options**
 
 * Return to Founding Industry Overview
-  → **362 — p3.0 - Founding Your Own Industry**
+  → **362 - p3.0 - Founding Your Own Industry**
 
 ---
 
@@ -200,7 +200,7 @@ Founding your own industry lets you have a direct impact on Gramados' economy. Y
 **Player Input Options**
 
 * Return to Founding Industry Overview
-  → **362 — p3.0 - Founding Your Own Industry**
+  → **362 - p3.0 - Founding Your Own Industry**
 
 ---
 
@@ -214,14 +214,14 @@ Founding your own industry lets you have a direct impact on Gramados' economy. Y
 
 **NPC Text**
 
-Ah, so you're interested in finding where all the starter jobs are located! Great choice—it's a good way to get familiar with Gramados and find the work that suits you best.
+Ah, so you're interested in finding where all the starter jobs are located! Great choice-it's a good way to get familiar with Gramados and find the work that suits you best.
 
 **Player Input Options**
 
 * Yes, I'd like to see where each job is.
-  → **367 — p4.1**
+  → **367 - p4.1**
 * What will the trip cover?
-  → **368 — p4.2**
+  → **368 - p4.2**
 * Actually, I'll look around on my own.
   → **Closes the dialogue**
 
@@ -237,9 +237,9 @@ Ah, so you're interested in finding where all the starter jobs are located! Grea
 
 **NPC Text**
 
-Wonderful! I'll take you on a short tour through Gramados to each hiring agency. Each stop will introduce you to a job, give you an idea of what's required, and point out the resources nearby. You'll meet the Hiring Managers at each location—they're experts in their fields and can answer any questions.
+Wonderful! I'll take you on a short tour through Gramados to each hiring agency. Each stop will introduce you to a job, give you an idea of what's required, and point out the resources nearby. You'll meet the Hiring Managers at each location-they're experts in their fields and can answer any questions.
 
-Your first stop will be the Gramados City Hiring Agency, just a few blocks west. Once there, ask the Hiring Manager about the Lumberjack position—it's a popular choice for newcomers. When you're done there, follow the markers to the next locations!
+Your first stop will be the Gramados City Hiring Agency, just a few blocks west. Once there, ask the Hiring Manager about the Lumberjack position-it's a popular choice for newcomers. When you're done there, follow the markers to the next locations!
 
 **Player Input Options**
 

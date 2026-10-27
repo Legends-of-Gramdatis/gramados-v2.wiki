@@ -15,10 +15,10 @@ Hello @p, which dealership shall I drive you to?
 
 **Player Input Options**
 
-* Gramados City - Spilgham Avenue Trin Dealership — runs `/tp @p -1135 73 120`; command
-* Gramados City - Spilgham Avenue IVLabs Dealership — runs `/tp @p -1101 73 230`; command
-* Greenfield - Springfield Town Hall — runs `/tp @p 281 76 -940`; disabled
-* Monsalac - Chaseals Town Hall — runs `/tp @p -4557 74 -431`; disabled
+* Gramados City - Spilgham Avenue Trin Dealership - runs `/tp @p -1135 73 120`; command
+* Gramados City - Spilgham Avenue IVLabs Dealership - runs `/tp @p -1101 73 230`; command
+* Greenfield - Springfield Town Hall - runs `/tp @p 281 76 -940`; disabled
+* Monsalac - Chaseals Town Hall - runs `/tp @p -4557 74 -431`; disabled
 
 ---
 
@@ -34,7 +34,7 @@ Greetings! Welcome to Trin Motors, where quality meets performance. If you're in
 
 **Player Input Options**
 
-* Sure, teleport me to the showroom. — runs `/tp @p 9913 100 10065`; command
+* Sure, teleport me to the showroom. - runs `/tp @p 9913 100 10065`; command
 * Not right now, thanks.
 
 ---
@@ -55,5 +55,5 @@ Hello, and welcome to IVLabs where our vehicles are Built Atlas Tough! If you're
 
 **Player Input Options**
 
-* Sure, teleport me to the showroom. — runs `/tp @p 9913 100 10065`; command
-* Not right now, thanks. — dialogue
+* Sure, teleport me to the showroom. - runs `/tp @p 9913 100 10065`; command
+* Not right now, thanks. - dialogue

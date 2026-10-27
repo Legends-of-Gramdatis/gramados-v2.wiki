@@ -1,6 +1,6 @@
 # Sunstorm
 
-~Year 850 GC (future) — A solar catastrophe that scorches the surface and collapses atmospheric stability. Society diverts everything to bunker construction; surface life perishes.
+~Year 850 GC (future) - A solar catastrophe that scorches the surface and collapses atmospheric stability. Society diverts everything to bunker construction; surface life perishes.
 
 ## Effects
 - Underground survival for six generations

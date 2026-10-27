@@ -35,10 +35,10 @@ You done found it! Thank you kindly, I ain't never been so grateful. You don't k
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:plans` — **Money** — 2K
-  * 1 × `variedcommodities:money` — **Money** — 500G
+  * 1 × `variedcommodities:plans` - **Money** - 2K
+  * 1 × `variedcommodities:money` - **Money** - 500G
   * 1 × `mts:ivv.rootbeer`
-  * 1 × `variedcommodities:locket` — **Locket** — It has fancy engravings, made by some exceptional craftsmanship. The hands have stopped at 03:18, though...
+  * 1 × `variedcommodities:locket` - **Locket** - It has fancy engravings, made by some exceptional craftsmanship. The hands have stopped at 03:18, though...
 * XP: 6
 * Faction `2`: +1 points
 * Faction `6`: -1 points
@@ -85,15 +85,15 @@ In the meantime, here's a little payment for your troubles.
 **Reward**
 
 * Items (one selected at random):
-  * 1 × `variedcommodities:plans` — **Money** — 1K
-  * 1 × `variedcommodities:plans` — **Money** — 2K
-  * 1 × `variedcommodities:plans` — **Money** — 1K
-  * 1 × `variedcommodities:plans` — **Money** — 2K
-  * 3 × `variedcommodities:plans` — **Money** — 1K
-  * 1 × `variedcommodities:plans` — **Money** — 2K
-  * 1 × `variedcommodities:plans` — **Money** — 1K
-  * 1 × `variedcommodities:plans` — **Money** — 2K
-  * 1 × `variedcommodities:plans` — **Money** — 1K
+  * 1 × `variedcommodities:plans` - **Money** - 1K
+  * 1 × `variedcommodities:plans` - **Money** - 2K
+  * 1 × `variedcommodities:plans` - **Money** - 1K
+  * 1 × `variedcommodities:plans` - **Money** - 2K
+  * 3 × `variedcommodities:plans` - **Money** - 1K
+  * 1 × `variedcommodities:plans` - **Money** - 2K
+  * 1 × `variedcommodities:plans` - **Money** - 1K
+  * 1 × `variedcommodities:plans` - **Money** - 2K
+  * 1 × `variedcommodities:plans` - **Money** - 1K
 * XP: 7
 * Faction `7`: -100 points
 * Faction `2`: +10 points
@@ -136,7 +136,7 @@ Thank ya- *hic* you're a real.. helpful fella. Get'erself- *hic* something cool.
 **Reward**
 
 * Items:
-  * 4 × `variedcommodities:money` — **Money** — 200G
+  * 4 × `variedcommodities:money` - **Money** - 200G
   * 1 × `minecraft:glass_bottle`
 * XP: 2
 

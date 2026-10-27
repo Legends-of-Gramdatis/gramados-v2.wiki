@@ -47,7 +47,7 @@ The Gramados Island Hiring Agency must use this page as its unlock condition:
 * Main agency dialogue: available **After Dialogue `623` has been seen**.
 * Local unavailable/fallback dialogue: available **Before Dialogue `623` has been seen**.
 
-This replaces the former availability check against introductory dialogue `345`. Reading the Gramados Island Starter Jobs presentation and opening this shared hook—not merely beginning the general tutorial—is what unlocks the agency.
+This replaces the former availability check against introductory dialogue `345`. Reading the Gramados Island Starter Jobs presentation and opening this shared hook-not merely beginning the general tutorial-is what unlocks the agency.
 
 ## Quest Maintenance Applied in the Wiki Bundle
 

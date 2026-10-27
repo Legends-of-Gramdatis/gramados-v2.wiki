@@ -15,7 +15,7 @@ Geather 300g for the Guard
 
 **Objective**
 
-* Collect 30 × `variedcommodities:money` — **Money** — 10G
+* Collect 30 × `variedcommodities:money` - **Money** - 10G
 * Required items are consumed when the quest completes.
 
 **Completion**
@@ -50,7 +50,7 @@ You need a lockpick to open the crate at the border, if you can get one you may 
 
 **Objective**
 
-* Collect 1 × `forestry:soldering_iron` — **Lockpick**
+* Collect 1 × `forestry:soldering_iron` - **Lockpick**
 * Required items are consumed when the quest completes.
 
 **Completion**
@@ -65,15 +65,15 @@ You need a lockpick to open the crate at the border, if you can get one you may 
 **Reward**
 
 * Items (one selected at random):
-  * 1 × `variedcommodities:coin_iron` — **Money** — 1G
-  * 1 × `variedcommodities:coin_iron` — **Money** — 2G
-  * 1 × `variedcommodities:money` — **Money** — 10G
-  * 2 × `variedcommodities:coin_iron` — **Money** — 2G
-  * 1 × `variedcommodities:money` — **Money** — 5G
-  * 1 × `variedcommodities:money` — **Money** — 10G
-  * 1 × `variedcommodities:money` — **Money** — 5G
-  * 1 × `variedcommodities:money` — **Money** — 10G
-  * 2 × `variedcommodities:money` — **Money** — 10G
+  * 1 × `variedcommodities:coin_iron` - **Money** - 1G
+  * 1 × `variedcommodities:coin_iron` - **Money** - 2G
+  * 1 × `variedcommodities:money` - **Money** - 10G
+  * 2 × `variedcommodities:coin_iron` - **Money** - 2G
+  * 1 × `variedcommodities:money` - **Money** - 5G
+  * 1 × `variedcommodities:money` - **Money** - 10G
+  * 1 × `variedcommodities:money` - **Money** - 5G
+  * 1 × `variedcommodities:money` - **Money** - 10G
+  * 2 × `variedcommodities:money` - **Money** - 10G
 * XP: 10
 
 **Repeatability**
@@ -108,14 +108,14 @@ Yes. I can finally pry the crate open. Lets hope there's something good in here.
 **Reward**
 
 * Items (one selected at random):
-  * 1 × `variedcommodities:money` — **Money** — 5G
-  * 1 × `variedcommodities:money` — **Money** — 10G
-  * 2 × `variedcommodities:coin_iron` — **Money** — 2G
-  * 2 × `variedcommodities:money` — **Money** — 5G
-  * 2 × `variedcommodities:money` — **Money** — 10G
-  * 1 × `variedcommodities:money` — **Money** — 5G
-  * 2 × `variedcommodities:money` — **Money** — 10G
-  * 5 × `variedcommodities:money` — **Money** — 10G
+  * 1 × `variedcommodities:money` - **Money** - 5G
+  * 1 × `variedcommodities:money` - **Money** - 10G
+  * 2 × `variedcommodities:coin_iron` - **Money** - 2G
+  * 2 × `variedcommodities:money` - **Money** - 5G
+  * 2 × `variedcommodities:money` - **Money** - 10G
+  * 1 × `variedcommodities:money` - **Money** - 5G
+  * 2 × `variedcommodities:money` - **Money** - 10G
+  * 5 × `variedcommodities:money` - **Money** - 10G
 * XP: 15
 * Faction `2`: -10 points
 

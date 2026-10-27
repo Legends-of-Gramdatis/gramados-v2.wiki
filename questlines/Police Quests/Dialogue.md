@@ -15,8 +15,8 @@ Hello there citizen, what do you need?
 
 **Player Input Options**
 
-* Hello, could i pass trough please? — opens **No entry** (`21`)
-* I want to go through please, john sent me. — opens **Teleport question** (`22`)
+* Hello, could i pass trough please? - opens **No entry** (`21`)
+* I want to go through please, john sent me. - opens **Teleport question** (`22`)
 * Ok, bye [Exit]
 
 ---
@@ -33,9 +33,9 @@ No sorry, i can't let anyone through while the road is being built, nevertheless
 
 **Player Input Options**
 
-* John sent me... — opens **Teleport question** (`22`)
-* Oh ok then... [Exit] — dialogue
-* Talk — dialogue
+* John sent me... - opens **Teleport question** (`22`)
+* Oh ok then... [Exit] - dialogue
+* Talk - dialogue
 
 ---
 
@@ -55,9 +55,9 @@ Oh... heh well then, I'll let you trough then, &l&4but i can only do so at &l&4n
 
 **Player Input Options**
 
-* Yep, teleport me please! [Enter Forest] — opens **Teleported** (`23`)
-* Yep Teleport me please [Only Possible at Night] — opens **Teleportdenied** (`24`)
-* Oh well, not now. Thanks anyways. [Exit] — dialogue
+* Yep, teleport me please! [Enter Forest] - opens **Teleported** (`23`)
+* Yep Teleport me please [Only Possible at Night] - opens **Teleportdenied** (`24`)
+* Oh well, not now. Thanks anyways. [Exit] - dialogue
 
 ---
 
@@ -137,9 +137,9 @@ Theres a lock on the crate, it's simple and seems easy to pick, with a lockpick 
 
 **Player Input Options**
 
-* Pick the lock with a lockpick [Quest] — opens **Lockpick Quest** (`15`)
-* Pry open the crate with a crowbar [Quest] — opens **Crowbar Quest** (`18`)
-* Walk Away — dialogue
+* Pick the lock with a lockpick [Quest] - opens **Lockpick Quest** (`15`)
+* Pry open the crate with a crowbar [Quest] - opens **Crowbar Quest** (`18`)
+* Walk Away - dialogue
 
 ---
 
@@ -155,8 +155,8 @@ Theres a lock on the crate, it's simple and seems easy to pick, with a lockpick 
 
 **Player Input Options**
 
-* Inspect it — opens **Inspect** (`16`)
-* Inspect it [Can not do during day] — opens **Inspectdenied** (`25`)
+* Inspect it - opens **Inspect** (`16`)
+* Inspect it [Can not do during day] - opens **Inspectdenied** (`25`)
 * Back away
 
 ---
@@ -211,8 +211,8 @@ Hello there Citizen. Sorry, we can not allow anyone to drive by right now. The r
 
 **Player Input Options**
 
-* But i really need to get through. — opens **Dialouge1** (`11`)
-* Hey. I paid you the Money! [Info] — opens **Info** (`14`)
+* But i really need to get through. - opens **Dialouge1** (`11`)
+* Hey. I paid you the Money! [Info] - opens **Info** (`14`)
 
 ---
 
@@ -228,7 +228,7 @@ Well what a pity. I am not going to let you trough. It's my pay afterall.
 
 **Player Input Options**
 
-* Well, what if i were to pay you money? — opens **Bragquestion** (`12`)
+* Well, what if i were to pay you money? - opens **Bragquestion** (`12`)
 
 ---
 
@@ -244,7 +244,7 @@ Well now that you mention it. I AM a little bit short on money. If you were to p
 
 **Player Input Options**
 
-* Yes, sure i will provide you with 300 G [Quest] — opens **Bragdone** (`13`)
+* Yes, sure i will provide you with 300 G [Quest] - opens **Bragdone** (`13`)
 * No way, thats way too much!
 
 ---

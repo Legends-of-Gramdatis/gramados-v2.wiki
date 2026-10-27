@@ -15,8 +15,8 @@ Hello @p! Welcome! Have a seat. So, if I am correct you are here to get yourself
 
 **Player Input Options**
 
-* Yes — opens **1:1** (`32`)
-* I'm here to get more info — opens **1:2** (`36`)
+* Yes - opens **1:1** (`32`)
+* I'm here to get more info - opens **1:2** (`36`)
 * No, sorry.
 
 ---
@@ -40,9 +40,9 @@ What license do you need?
 
 **Player Input Options**
 
-* Pistol — opens **1:1:pistol** (`33`)
-* Light-Rifle — opens **1:1:light-rifle** (`34`)
-* Shotgun — opens **1:1:shotgun** (`35`)
+* Pistol - opens **1:1:pistol** (`33`)
+* Light-Rifle - opens **1:1:light-rifle** (`34`)
+* Shotgun - opens **1:1:shotgun** (`35`)
 
 ---
 
@@ -133,9 +133,9 @@ What token do you need?
 
 **Player Input Options**
 
-* Pistol Tokens — opens **Token Givaway - pistol** (`38`)
-* Light-Rifle Tokens — opens **Token Givaway - light-rifle** (`39`)
-* Shotgun Tokens — opens **Token Givaway - shotgun** (`40`)
+* Pistol Tokens - opens **Token Givaway - pistol** (`38`)
+* Light-Rifle Tokens - opens **Token Givaway - light-rifle** (`39`)
+* Shotgun Tokens - opens **Token Givaway - shotgun** (`40`)
 * None
 
 ---

@@ -19,7 +19,7 @@
 
 **Player Input Options**
 
-* What happened to her? — opens **Marcel Memory Lane** (`451`)
+* What happened to her? - opens **Marcel Memory Lane** (`451`)
 
 ---
 
@@ -37,7 +37,7 @@ Now it's just wind and sirens.
 
 **Player Input Options**
 
-* I could help you fix it. — opens **Marcel Request 1** (`452`)
+* I could help you fix it. - opens **Marcel Request 1** (`452`)
 
 ---
 
@@ -78,7 +78,7 @@ Well well, fresh shoes on Drabus clay. What brings ya to this corner of the city
 
 **Player Input Options**
 
-* Marcel said you might have a whitewall I could use. — opens **Remy Reaction** (`454`)
+* Marcel said you might have a whitewall I could use. - opens **Remy Reaction** (`454`)
 
 ---
 
@@ -96,7 +96,7 @@ Yeah, I’ve got the wheel. Salvaged it off a junker long ago. Still holds air, 
 
 **Player Input Options**
 
-* What do you want for it? — opens **Remy Request 1** (`455`)
+* What do you want for it? - opens **Remy Request 1** (`455`)
 
 ---
 
@@ -110,7 +110,7 @@ Yeah, I’ve got the wheel. Salvaged it off a junker long ago. Still holds air, 
 
 Used to work that garage right behind us, before the bank took it and the roof caved in.
 
-In my old locker — green one, near the back wall — I had a wrench. Custom, marked with my name. Still dream about the weight of it in my hand.
+In my old locker - green one, near the back wall - I had a wrench. Custom, marked with my name. Still dream about the weight of it in my hand.
 
 Bring that wrench back to me, and the wheel’s yours. Fair?
 
@@ -150,7 +150,7 @@ Take the wheel. One of the last I had in decent shape. Marcel’s right to trust
 
 **Player Input Options**
 
-* Thanks my man. — disabled
+* Thanks my man. - disabled
 
 ---
 
@@ -175,7 +175,7 @@ Remy let it go?
 
 **Player Input Options**
 
-* Yeah. Said you’d know what to do with it. And that some things still roll forward if you push 'em. — opens **Marcel Wheel Return 2** (`458`)
+* Yeah. Said you’d know what to do with it. And that some things still roll forward if you push 'em. - opens **Marcel Wheel Return 2** (`458`)
 
 ---
 
@@ -193,13 +193,13 @@ Back in the day, we’d fix up junkers like this with nothing but stubbornness a
 
 Now? Folks just let things rot.
 
-You know, there was always music in the garage. Not from some fancy radio — just a cassette, always looping.
+You know, there was always music in the garage. Not from some fancy radio - just a cassette, always looping.
 
 Kept the silence out. Made the rust feel like rhythm instead of decay.
 
 **Player Input Options**
 
-* Sounds like you’re missing more than just the car. Maybe I could find something that brings that feeling back? — opens **Marcel Wheel Return 3** (`459`)
+* Sounds like you’re missing more than just the car. Maybe I could find something that brings that feeling back? - opens **Marcel Wheel Return 3** (`459`)
 
 ---
 
@@ -211,17 +211,17 @@ Kept the silence out. Made the rust feel like rhythm instead of decay.
 
 **NPC Text**
 
-Heh... I’m not picky. Doesn’t have to be the cassette — just something that sounds like back then.
+Heh... I’m not picky. Doesn’t have to be the cassette - just something that sounds like back then.
 
 Warm chords, soft vocals, a touch of longing. Something that remembers, you know?
 
 ...You know that burnt-out house past the corner of Drabus and Old Hay? The one barely standing?
 
-Kid used to live there — maybe seventeen, tops. Always dragging that boombox around.
+Kid used to live there - maybe seventeen, tops. Always dragging that boombox around.
 
 **Player Input Options**
 
-* What happened to him? — opens **Marcel Wheel Return 4** (`460`)
+* What happened to him? - opens **Marcel Wheel Return 4** (`460`)
 
 ---
 
@@ -274,7 +274,7 @@ Here. I’ve got a few things that might help you out. Don’t go thinking this 
 
 **Player Input Options**
 
-* Thanks, Marcel. I think I understand. You've got your way of holding on to the past, even if it's not easy. — opens **Marcel Cassette Return 2** (`462`)
+* Thanks, Marcel. I think I understand. You've got your way of holding on to the past, even if it's not easy. - opens **Marcel Cassette Return 2** (`462`)
 
 ---
 

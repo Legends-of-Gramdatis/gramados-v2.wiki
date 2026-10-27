@@ -1,4 +1,4 @@
-# 🏔️ Monsalac Island – Full Lore & Landmark Guide
+# 🏔️ Monsalac Island - Full Lore & Landmark Guide
 
 ## 📌 Overview
 
@@ -10,7 +10,7 @@ The island divides into several distinct zones:
 
 * **Northwest**: Home to Chaseals village, once a retreat for the nobility.
 * **Center**: Treacherous highlands with sharp slopes and snowy ridgelines.
-* **South**: Historical center of noble power — the Avencliff Plateau.
+* **South**: Historical center of noble power - the Avencliff Plateau.
 * **East**: Flatter coastal lands where Ashwick Manor now stands.
 * **Offshore**: Chaseals Peak, a small separate island with symbolic presence.
 
@@ -18,22 +18,22 @@ The island divides into several distinct zones:
 
 ## 🧾 Historical Timeline
 
-### ⚔️ 1683 – The Grainfire Rebellion
+### ⚔️ 1683 - The Grainfire Rebellion
 
 * Rebellion spreads from Farmiston and Rivetshore.
 * On **September 16**, villagers led by **Pascal Hervieu** kill visiting nobles in Chaseals.
 * **Baron Henri Laressier** is slain as **Castle Avencliff is stormed and looted**.
 * The Laressier family flees, but returns weeks later with royal forces to retake the island.
 
-### 🧨 Mid-20th Century – The Workers' Revolt
+### 🧨 Mid-20th Century - The Workers' Revolt
 
 * Discontent among industrial laborers reaches a boiling point.
 * **Castle Avencliff is torched**, and most of the Laressier family is massacred.
 * Survivors flee Monsalac. The estate is left abandoned and blackened.
 
-### 🏛️ Late 20th Century – Restoration
+### 🏛️ Late 20th Century - Restoration
 
-* A wealthy Gramadosian entrepreneur — owner of **TFJ**, makers of “Twingo Juice” — buys the ruins.
+* A wealthy Gramadosian entrepreneur - owner of **TFJ**, makers of “Twingo Juice” - buys the ruins.
 * Castle Avencliff is fully **restored**, preserving its facade but modernizing the interior.
 * The castle now features decorative **arches**, a long **tree-lined alley**, and ornate landscaping.
 * Though the owner has moved on, the castle remains **intact and privately owned**.
@@ -45,7 +45,7 @@ The island divides into several distinct zones:
 ### 🏘️ **Chaseals (Village)**
 
 * Historic village in a northwestern basin.
-* Blends wooden rural homes with elegant 17th–18th century brick mansions.
+* Blends wooden rural homes with elegant 17th-18th century brick mansions.
 * Once home to rising bourgeoisie and visiting nobles.
 * Center of the 1683 uprising.
 
@@ -87,11 +87,11 @@ The island divides into several distinct zones:
 * Modest estate on the eastern coast of Monsalac.
 * Built by **Marquis Alain Laressier** after fleeing the destruction of Castle Avencliff.
 * Situated on a hill overlooking coastal farmland.
-* Symbol of retreat and resilience — a quiet echo of former nobility.
+* Symbol of retreat and resilience - a quiet echo of former nobility.
 
 **Lore:**
 
-> The manor no longer commands the land — but it remembers how to endure.
+> The manor no longer commands the land - but it remembers how to endure.
 
 ---
 

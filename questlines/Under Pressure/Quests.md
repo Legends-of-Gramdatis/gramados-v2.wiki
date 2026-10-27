@@ -121,7 +121,7 @@ I’ve arrived at the dealership. Let’s see if anyone here remembers the old b
 
 **Quest Log**
 
-I’ve arrived at the dealership. I should explain the boiler issue — they probably have a replacement part lying around.
+I’ve arrived at the dealership. I should explain the boiler issue - they probably have a replacement part lying around.
 
 **Objective**
 
@@ -193,7 +193,7 @@ Smells like grease and bureaucracy. Let’s find who’s in charge.
 
 **Quest Log**
 
-Now that I’m in the workshop, I should explain the boiler issue. They’ve probably got a replacement part lying around somewhere — can’t be that rare, right?
+Now that I’m in the workshop, I should explain the boiler issue. They’ve probably got a replacement part lying around somewhere - can’t be that rare, right?
 
 **Objective**
 
@@ -265,7 +265,7 @@ The doors creaked open. Smells like dust, grease, and memories. Let’s see what
 
 **Quest Log**
 
-There’s no order here — just heaps of rusted crates and bins. I’ll need to search everything. Maybe there’s something usable.
+There’s no order here - just heaps of rusted crates and bins. I’ll need to search everything. Maybe there’s something usable.
 
 **Objective**
 
@@ -285,7 +285,7 @@ No regulator, but this old blueprint matches the part’s description. Also foun
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:blueprint` — **錯 Prototype Regulator Blueprint** — Marked in faded ink: "TR-42 Series Pressure Modulator" Assembly Notes: - Non-standard fitting - Heat-resistant ceramic core - Designed by S. Trin, 647 GE (1947) [Trin Motors 錭 Archive Department] Not for circulation.
+  * 1 × `variedcommodities:blueprint` - **錯 Prototype Regulator Blueprint** - Marked in faded ink: "TR-42 Series Pressure Modulator" Assembly Notes: - Non-standard fitting - Heat-resistant ceramic core - Designed by S. Trin, 647 GE (1947) [Trin Motors 錭 Archive Department] Not for circulation.
   * 1 × `mts:iv_tpp.trin_ornament`
 * XP: 0
 
@@ -341,7 +341,7 @@ They recognized the part immediately. Seems the blueprint's still useful after a
 
 **Quest Log**
 
-Almard Feros. Retired Trin worker, original line crew. The maintenance rep back in Trignat-en-Traume says he’s my best shot at getting answers. He lives in Buglaton’s east side — brick rowhouse, surrounded by painted ones. I should look for that odd one out.
+Almard Feros. Retired Trin worker, original line crew. The maintenance rep back in Trignat-en-Traume says he’s my best shot at getting answers. He lives in Buglaton’s east side - brick rowhouse, surrounded by painted ones. I should look for that odd one out.
 
 **Objective**
 
@@ -390,7 +390,7 @@ I tracked down Almard Feros, a retired Trin mechanic, in Buglaton. If anyone can
 
 **On Completion**
 
-Almard recognized the blueprint immediately — it’s a rare thermal regulator prototype. He thinks the only working unit left might be hidden in an old Trin fuel depot nearby…
+Almard recognized the blueprint immediately - it’s a rare thermal regulator prototype. He thinks the only working unit left might be hidden in an old Trin fuel depot nearby…
 
 **Reward**
 
@@ -449,7 +449,7 @@ Looks like the place. Overgrown forecourt, rusting signage... and definitely not
 
 **Quest Log**
 
-There’s a van parked by the depot’s rear service alley. Someone's inside — I can hear voices and the clank of tools. Better be ready for trouble.
+There’s a van parked by the depot’s rear service alley. Someone's inside - I can hear voices and the clank of tools. Better be ready for trouble.
 
 **Objective**
 
@@ -485,7 +485,7 @@ The back door is slightly ajar, voices murmuring beyond. I see movement inside. 
 
 **Quest Log**
 
-Time to clear out the depot. Three armed scavengers are inside — a coordinated crew. This won’t be a casual brawl.
+Time to clear out the depot. Three armed scavengers are inside - a coordinated crew. This won’t be a casual brawl.
 
 **Objective**
 
@@ -500,14 +500,14 @@ Time to clear out the depot. Three armed scavengers are inside — a coordinated
 
 **On Completion**
 
-They went down fighting. No doubt about it — these weren’t just looters. I should look around for what they were protecting.
+They went down fighting. No doubt about it - these weren’t just looters. I should look around for what they were protecting.
 
 **Reward**
 
 * Items:
-  * 1 × `growthcraft_cellar:barrel_tap` — **[鏺 Experimental Component ]** — A rare Trin regulator once commissioned by Seagull Trin himself. Uncatalogued, unreplicated — only a few were ever made. — Rumored to survive only in deep storage, or in places where rust and silence rule. — Recovered from Depot Kirelli. No manual. No warranty. Just legacy. [錭 Trin Motors Heritage Division ] ✩ Classified Prototype
-  * 1 × `variedcommodities:wrench` — **Industrial-grade, shaft-heavy adjustable wrench** — Stamped: "Depot Kirelli / Heavy Bench Use Only" - Dried oil, faint dents. Too sharp to be just a tool. Feels... personal.
-  * 1 × `minecraft:paper` — **Extract from Rivetshore Municipal Records** — Date: 12/03/692 GE (1992) Suspect: S. Kirelli Charge: Smuggling proprietary parts via Trin transport lanes - "Claimed depot access was 'a family tradition'." "Confiscated: thermal regulator casing, marked 'T-Beta'." Ink smudged. The rest is illegible...
+  * 1 × `growthcraft_cellar:barrel_tap` - **[鏺 Experimental Component ]** - A rare Trin regulator once commissioned by Seagull Trin himself. Uncatalogued, unreplicated - only a few were ever made. - Rumored to survive only in deep storage, or in places where rust and silence rule. - Recovered from Depot Kirelli. No manual. No warranty. Just legacy. [錭 Trin Motors Heritage Division ] ✩ Classified Prototype
+  * 1 × `variedcommodities:wrench` - **Industrial-grade, shaft-heavy adjustable wrench** - Stamped: "Depot Kirelli / Heavy Bench Use Only" - Dried oil, faint dents. Too sharp to be just a tool. Feels... personal.
+  * 1 × `minecraft:paper` - **Extract from Rivetshore Municipal Records** - Date: 12/03/692 GE (1992) Suspect: S. Kirelli Charge: Smuggling proprietary parts via Trin transport lanes - "Claimed depot access was 'a family tradition'." "Confiscated: thermal regulator casing, marked 'T-Beta'." Ink smudged. The rest is illegible...
 * XP: 0
 
 **Repeatability**
@@ -576,7 +576,7 @@ Time to show Almard the part and get his reaction. He might have advice before I
 
 **On Completion**
 
-Almard grinned like a kid at a candy fair. Says if it fits, it should work — as long as I don’t install it "like a clown with a crowbar."
+Almard grinned like a kid at a candy fair. Says if it fits, it should work - as long as I don’t install it "like a clown with a crowbar."
 
 **Reward**
 
@@ -743,7 +743,7 @@ He nodded slowly, looking both grateful and a little bewildered. All that for on
 
 **Quest Log**
 
-The part is ready — now it’s time to install it. I need to interact with the boiler to start the final diagnostic check. Let’s see if I actually understand how this thing works.
+The part is ready - now it’s time to install it. I need to interact with the boiler to start the final diagnostic check. Let’s see if I actually understand how this thing works.
 
 **Objective**
 
@@ -784,7 +784,7 @@ With everything in place, it’s time to fire up the boiler.
 
 **Objective**
 
-* Collect 1 × `growthcraft_cellar:barrel_tap` — **[鏺 Experimental Component ]** — A rare Trin regulator once commissioned by Seagull Trin himself. Uncatalogued, unreplicated — only a few were ever made. — Rumored to survive only in deep storage, or in places where rust and silence rule. — Recovered from Depot Kirelli. No manual. No warranty. Just legacy. [錭 Trin Motors Heritage Division ] ✩ Classified Prototype
+* Collect 1 × `growthcraft_cellar:barrel_tap` - **[鏺 Experimental Component ]** - A rare Trin regulator once commissioned by Seagull Trin himself. Uncatalogued, unreplicated - only a few were ever made. - Rumored to survive only in deep storage, or in places where rust and silence rule. - Recovered from Depot Kirelli. No manual. No warranty. Just legacy. [錭 Trin Motors Heritage Division ] ✩ Classified Prototype
 * Required items are consumed when the quest completes.
 
 **Completion**
@@ -799,7 +799,7 @@ The pipes hissed. The flames caught. The heat… returned.
 **Reward**
 
 * Items:
-  * 1 × `growthcraft_cellar:barrel_tap` — **[鍧 Faulty Component ]** — Pulled from the Moulin-Fournelet boiler. Worn, scorched, and visibly cracked — no longer operational. — Some markings are still legible... but age and soot have erased the rest. Handle with gloves - shards may still be hot. [錭 Trin Motors Heritage Division ] ✩ Decommissioned
+  * 1 × `growthcraft_cellar:barrel_tap` - **[鍧 Faulty Component ]** - Pulled from the Moulin-Fournelet boiler. Worn, scorched, and visibly cracked - no longer operational. - Some markings are still legible... but age and soot have erased the rest. Handle with gloves - shards may still be hot. [錭 Trin Motors Heritage Division ] ✩ Decommissioned
 * XP: 0
 
 **Repeatability**
@@ -831,16 +831,16 @@ I should talk to Julien one last time and wrap this up.
 
 **On Completion**
 
-Julien’s eyes lit up. The oven’s back, the bakery’s alive — and something tells me this story isn’t over.
+Julien’s eyes lit up. The oven’s back, the bakery’s alive - and something tells me this story isn’t over.
 
 **Reward**
 
 * Items:
-  * 1 × `harvestcraft:gingerbreaditem` — **Fournelet's Embercrust Loaf** — A dense sourdough baked in the first batch after the boiler's rebirth. Its crust holds the scent of woodsmoke and triumph. Said to make you stand straighter.
-  * 1 × `harvestcraft:mochicakeitem` — **Whispercake** — A soft sponge cake made with grain milled by redirected boiler steam. The texture is light, but the flavor hums with history. Julien only makes it for miracles.
-  * 1 × `minecraft:bread` — **Seagull's Reserve Baguette** — Based on a forgotten recipe written in a Trin blueprint margin. Too crunchy for the masses, too perfect for the few. Julien claims it once broke a wrench.
-  * 1 × `harvestcraft:croissantitem` — **Prototype Croissant** — Crafted using a rolling method Seagull Trin himself once patented. Layered with secrecy. You'll never get two that look the same.
-  * 1 × `harvestcraft:frosteddonutitem` — **Boiler Ring** — A donut fried on a repurposed thermal plate from the original boiler. Crunchy edges. Sweet ignition. Leave crumbs, leave history.
+  * 1 × `harvestcraft:gingerbreaditem` - **Fournelet's Embercrust Loaf** - A dense sourdough baked in the first batch after the boiler's rebirth. Its crust holds the scent of woodsmoke and triumph. Said to make you stand straighter.
+  * 1 × `harvestcraft:mochicakeitem` - **Whispercake** - A soft sponge cake made with grain milled by redirected boiler steam. The texture is light, but the flavor hums with history. Julien only makes it for miracles.
+  * 1 × `minecraft:bread` - **Seagull's Reserve Baguette** - Based on a forgotten recipe written in a Trin blueprint margin. Too crunchy for the masses, too perfect for the few. Julien claims it once broke a wrench.
+  * 1 × `harvestcraft:croissantitem` - **Prototype Croissant** - Crafted using a rolling method Seagull Trin himself once patented. Layered with secrecy. You'll never get two that look the same.
+  * 1 × `harvestcraft:frosteddonutitem` - **Boiler Ring** - A donut fried on a repurposed thermal plate from the original boiler. Crunchy edges. Sweet ignition. Leave crumbs, leave history.
 * XP: 0
 
 **Repeatability**

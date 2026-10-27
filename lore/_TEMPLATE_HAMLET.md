@@ -1,4 +1,4 @@
-# 🏡 [Hamlet Name] – Overview
+# 🏡 [Hamlet Name] - Overview
 
 ## 🌄 General Presentation
 _A brief introduction to the hamlet, its history, and its role in the region._

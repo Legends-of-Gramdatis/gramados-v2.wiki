@@ -1,10 +1,10 @@
-# 🏝️ Solterra Island – Full Lore & Landmark Guide
+# 🏝️ Solterra Island - Full Lore & Landmark Guide
 
 ## 📌 Overview
 
 Solterra is a sun-drenched island in the southern Gramados Archipelago, known for its **flat terrain**, **wide beaches**, and **old Iberian charm**. Despite its calm appearance, Solterra has long served as a crossroads of faith, tradition, and quiet miracles.
 
-The island’s identity is deeply tied to the myth of the **Holy Seagull**, a spiritual figure revered across Solterra and beyond. Pilgrims still walk the dusty paths between ancient chapels, following what is known as **El Sendero Blanco** — the White Trail.
+The island’s identity is deeply tied to the myth of the **Holy Seagull**, a spiritual figure revered across Solterra and beyond. Pilgrims still walk the dusty paths between ancient chapels, following what is known as **El Sendero Blanco** - the White Trail.
 
 Its architecture draws from **rural Spain**, with whitewashed chapels, terracotta roofs, and a palette of warm stone. Farming, fishing, and increasingly, tourism, form the basis of the local economy.
 
@@ -18,18 +18,18 @@ Its architecture draws from **rural Spain**, with whitewashed chapels, terracott
 * It became home to **early coastal settlers**, then to fishing and farming communities.
 * The myth of the **Holy Seagull** began here, centered around the **Ermita del Silencio**.
 
-### 🕊️ The Six Winds Era (Late 1600s–1800s)
+### 🕊️ The Six Winds Era (Late 1600s-1800s)
 
 * A period of spiritual transformation.
 * Shrines and chapels were built across the island, often at sites of supposed miracles.
 * The **Palacio de la Guardia** became the administrative and symbolic center.
-* The **Bell of the Sixth Wind** was installed in the northern tower — said to ring without wind.
+* The **Bell of the Sixth Wind** was installed in the northern tower - said to ring without wind.
 
-### 🚜 20th Century – Change and Industry
+### 🚜 20th Century - Change and Industry
 
 * While much of Gramados industrialized, Solterra resisted heavy development.
 * Instead, it evolved into a haven of **spiritual tourism**, **artisan production**, and **rural resilience**.
-* Some sites — like the chapel-turned-garage — reflect modern reinterpretations of faith and function.
+* Some sites - like the chapel-turned-garage - reflect modern reinterpretations of faith and function.
 
 ---
 
@@ -43,7 +43,7 @@ Its architecture draws from **rural Spain**, with whitewashed chapels, terracott
 
 **Lore:**
 
-> Caldero is the “bowl” that catches Solterra’s memory — water, wind, and time all flow through it.
+> Caldero is the “bowl” that catches Solterra’s memory - water, wind, and time all flow through it.
 
 ---
 
@@ -65,14 +65,14 @@ Its architecture draws from **rural Spain**, with whitewashed chapels, terracott
 
 **Lore:**
 
-> The bell rang during the silent storm of '1783'. No wind blew — yet sound filled the square.
+> The bell rang during the silent storm of '1783'. No wind blew - yet sound filled the square.
 
 ---
 
 ### 🔔 **Bell of the Sixth Wind**
 
 * Hung in the tower of Palacio de la Guardia.
-* Activated during spiritual ceremonies — or so they say — by windless forces.
+* Activated during spiritual ceremonies - or so they say - by windless forces.
 
 **Lore:**
 
@@ -87,14 +87,14 @@ Its architecture draws from **rural Spain**, with whitewashed chapels, terracott
 
 **Lore:**
 
-> Water that once flowed wild now dances for visitors — but the spring beneath still whispers the old ways.
+> Water that once flowed wild now dances for visitors - but the spring beneath still whispers the old ways.
 
 ---
 
 ### 🛠️ **Chapel-Garage (North Caldero)**
 
 * Once a chapel, now a vehicle garage.
-* Associated with a local miracle — one day, fish were left on its doorstep, and the broken car parked nearby started working again.
+* Associated with a local miracle - one day, fish were left on its doorstep, and the broken car parked nearby started working again.
 
 **Lore:**
 
@@ -109,7 +109,7 @@ Its architecture draws from **rural Spain**, with whitewashed chapels, terracott
 
 **Lore:**
 
-> Each step is a breath. Each chapel, a pause. The path is not for the feet — it’s for the wind inside you.
+> Each step is a breath. Each chapel, a pause. The path is not for the feet - it’s for the wind inside you.
 
 ---
 
@@ -120,7 +120,7 @@ Its architecture draws from **rural Spain**, with whitewashed chapels, terracott
 
 **Lore:**
 
-> No bird should’ve survived the drought. Yet one stayed — silent, alive, glowing in the sun.
+> No bird should’ve survived the drought. Yet one stayed - silent, alive, glowing in the sun.
 
 ---
 
@@ -153,7 +153,7 @@ Its architecture draws from **rural Spain**, with whitewashed chapels, terracott
 
 **Lore:**
 
-> Every stalk here sings — but only when no one listens.
+> Every stalk here sings - but only when no one listens.
 
 ---
 

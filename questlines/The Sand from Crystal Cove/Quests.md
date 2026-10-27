@@ -24,12 +24,12 @@ Maëline told me about a unique dune at the centre of Anse des Eaux-Claires - th
 
 **On Completion**
 
-The wind is still. The sand here glows faintly in the sunlight — fine as powder, warm underfoot, and eerily perfect. I’ve gathered a handful, just as Maëline asked. Time to bring it home.
+The wind is still. The sand here glows faintly in the sunlight - fine as powder, warm underfoot, and eerily perfect. I’ve gathered a handful, just as Maëline asked. Time to bring it home.
 
 **Reward**
 
 * Items:
-  * 1 × `furenikusroads:cement_dust` — **Pure Sand from Anse des Eaux-Claires** — Collected from the exact dune where the waters of Anse des Eaux-Claires deposit their clearest grains. It shimmers with faint warmth.  ✧ Maëline Courbe can craft master glass with this.
+  * 1 × `furenikusroads:cement_dust` - **Pure Sand from Anse des Eaux-Claires** - Collected from the exact dune where the waters of Anse des Eaux-Claires deposit their clearest grains. It shimmers with faint warmth.  ✧ Maëline Courbe can craft master glass with this.
 * XP: 0
 
 **Repeatability**
@@ -89,7 +89,7 @@ Now that I'm back at the Atelier, I just need to speak to Maëline and give her 
 
 **Objective**
 
-* Collect 1 × `furenikusroads:cement_dust` — **Pure Sand from Anse des Eaux-Claires** — Collected from the exact dune where the waters of Anse des Eaux-Claires deposit their clearest grains. It shimmers with faint warmth.  ✧ Maëline Courbe can craft master glass with this.
+* Collect 1 × `furenikusroads:cement_dust` - **Pure Sand from Anse des Eaux-Claires** - Collected from the exact dune where the waters of Anse des Eaux-Claires deposit their clearest grains. It shimmers with faint warmth.  ✧ Maëline Courbe can craft master glass with this.
 * Required items are consumed when the quest completes.
 
 **Completion**

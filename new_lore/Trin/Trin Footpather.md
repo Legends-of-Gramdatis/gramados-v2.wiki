@@ -1,14 +1,14 @@
-### **The Trin Footpather – Gramados’ Friendly Explorer**
+### **The Trin Footpather - Gramados’ Friendly Explorer**
 
-By the early 1960s, Trin Motors was known across Gramados for building honest, hard-working machines. Their Trumon trucks powered the local economy—from moving feldspar and porcelain to hauling just about anything the islands demanded.
+By the early 1960s, Trin Motors was known across Gramados for building honest, hard-working machines. Their Trumon trucks powered the local economy-from moving feldspar and porcelain to hauling just about anything the islands demanded.
 
-But life across the archipelago was changing. Roads were improving, leisure was growing, and everyday people needed a vehicle that didn’t just carry weight—it carried them. Something lighter. More casual. Something fun.
+But life across the archipelago was changing. Roads were improving, leisure was growing, and everyday people needed a vehicle that didn’t just carry weight-it carried them. Something lighter. More casual. Something fun.
 
 In **1962**, Trin introduced the answer: the **Footpather**.
 
 ---
 
-### **First Phase (1962–1964)**
+### **First Phase (1962-1964)**
 
 The first-generation Footpather was a simple, clever response to the new needs of Gramadosian life. Compact, no-nonsense, and practical, it was built not to impress but to serve. With its small footprint and open design, it became an immediate favorite among islanders who needed a vehicle for everyday errands, countryside work, or weekend outings.
 
@@ -19,10 +19,10 @@ Key features of the original model included:
 * **Fold-down windshield** and **roll bar** (equal in height) came standard
 * **Canvas top** was offered as an optional accessory, not included by default
 * **Unpainted bumpers** and exposed mechanical components gave it a rugged personality
-* The **rear interior was entirely bare**, with no carpeting—just painted metal surfaces throughout
+* The **rear interior was entirely bare**, with no carpeting-just painted metal surfaces throughout
 * Powered by a **simple inline-four engine**, known for reliability and ease of maintenance
 
-Paint quality on the early units left much to be desired. The **salty Gramadosian air** quickly caused flaking and discoloration, particularly around seams and panel edges. Owners responded with enthusiasm, applying patches of primer, local color, or whatever they had on hand. The result was a spontaneous and vibrant **patchwork aesthetic** that made each Footpather distinct—half tool, half personal expression.
+Paint quality on the early units left much to be desired. The **salty Gramadosian air** quickly caused flaking and discoloration, particularly around seams and panel edges. Owners responded with enthusiasm, applying patches of primer, local color, or whatever they had on hand. The result was a spontaneous and vibrant **patchwork aesthetic** that made each Footpather distinct-half tool, half personal expression.
 
 And Trin didn’t shy away from it.
 In a now-iconic **1963 advertisement**, a bright yellow Footpather sat parked in a rocky creek bed in Solterra, goats climbing inside with curiosity.
@@ -34,7 +34,7 @@ Production numbers for this first generation were solid. **Several thousand unit
 
 ---
 
-### **Second Phase (1965–1970)**
+### **Second Phase (1965-1970)**
 
 The second generation brought refinement while keeping the Footpather’s spirit intact. It didn’t grow in size or weight, but it became more civil without losing its charm.
 
@@ -43,11 +43,11 @@ The second generation brought refinement while keeping the Footpather’s spirit
 * Optional features expanded: **air conditioning**, a **small radio unit**, and improved weather sealing became available
 * Build quality was overall improved, with tighter panel fitment and more durable finishes
 
-This version became the most iconic and widespread. Trin never officially sold the Footpather outside of Gramados, but this phase made it feel like a finished, practical machine rather than a rolling experiment. It served postal carriers, beach vendors, resort staff, and offbeat families alike—becoming, in many ways, the informal symbol of local mobility.
+This version became the most iconic and widespread. Trin never officially sold the Footpather outside of Gramados, but this phase made it feel like a finished, practical machine rather than a rolling experiment. It served postal carriers, beach vendors, resort staff, and offbeat families alike-becoming, in many ways, the informal symbol of local mobility.
 
 ---
 
-### **Final Phase – Special Six (1970–1971)**
+### **Final Phase - Special Six (1970-1971)**
 
 In the last years of production, Trin surprised the market with a limited-run **special edition** of the Footpather, visually subtle but mechanically potent.
 
@@ -63,9 +63,9 @@ Only **100 units** of this V6 edition were produced, and they were never officia
 
 ### **Legacy**
 
-Though never exported, the Footpather became a symbol of Gramadosian identity—practical, rugged, a little eccentric, and full of charm. Its design was never flashy, but always functional. Its appeal wasn’t about performance or luxury, but **freedom**, **utility**, and a bit of mischief.
+Though never exported, the Footpather became a symbol of Gramadosian identity-practical, rugged, a little eccentric, and full of charm. Its design was never flashy, but always functional. Its appeal wasn’t about performance or luxury, but **freedom**, **utility**, and a bit of mischief.
 
-Even now, decades later, it’s not uncommon to see one rumbling down a coastal path, patched with mismatched colors, goats in tow—or parked by a hillside trail, still starting on the first try.
+Even now, decades later, it’s not uncommon to see one rumbling down a coastal path, patched with mismatched colors, goats in tow-or parked by a hillside trail, still starting on the first try.
 
 For Gramados, the Footpather wasn’t just a vehicle.
 It was a companion.

@@ -1,4 +1,4 @@
-# 🏢 City Center – District of Gramados City
+# 🏢 City Center - District of Gramados City
 
 ## 🌄 General Presentation
 City Center is the institutional and financial core of Gramados City, home to civic towers, government buildings, and the Royal Hospital. It is the administrative heart and a hub for public services.

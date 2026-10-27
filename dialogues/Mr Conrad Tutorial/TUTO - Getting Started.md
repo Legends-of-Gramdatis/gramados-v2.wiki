@@ -11,9 +11,9 @@ Before you start, let me guide you through some basics so you can get the most o
 **Player Input Options**
 
 * What's special about Gramados commands?
-  → **346 — p0.1**
+  → **346 - p0.1**
 * I would like to ask about something more specific.
-  → **349 — p0.4**
+  → **349 - p0.4**
 
 ---
 
@@ -28,7 +28,7 @@ Gramados uses a unique command system based on '!' rather than the usual '/'. Th
 **Player Input Options**
 
 * What is the Town Hall and where am I?
-  → **347 — p0.2**
+  → **347 - p0.2**
 
 ---
 
@@ -43,7 +43,7 @@ This Town Hall is the heart of Gramados City, and it's where every new arrival f
 **Player Input Options**
 
 * How can I learn more about specific systems here?
-  → **348 — p0.3**
+  → **348 - p0.3**
 
 ---
 
@@ -58,7 +58,7 @@ I can help you with that! Gramados has a range of systems, and I can direct you 
 **Player Input Options**
 
 * I'm ready to get started!
-  → **349 — p0.4**
+  → **349 - p0.4**
 
 ---
 
@@ -73,13 +73,13 @@ Great! Here's how this works: You can choose any of the six branches below to di
 **Player Input Options**
 
 * Jobs and Professions
-  → **356 — p0.0 - Jobs and Professions Branch**
+  → **356 - p0.0 - Jobs and Professions Branch**
 * Automobiles
-  → **386 — p0 - Automobile**
+  → **386 - p0 - Automobile**
 * Economy and Banking
-  → **394 — p0 -  Introduction to Gramados Economy**
+  → **394 - p0 -  Introduction to Gramados Economy**
 * Other Currencies
-  → **350 — p1.0 - Other Currencies**
+  → **350 - p1.0 - Other Currencies**
 * Real Estate and Housing
   → **Unlinked target (`Dialog: -1`)**
 * Lore and History
@@ -100,17 +100,17 @@ To get started, let's go over each type and how you can make the most of them.
 **Player Input Options**
 
 * Tell me about Vote Money.
-  → **351 — p1.1 - Vote money**
+  → **351 - p1.1 - Vote money**
 * What can I do with Arcade Money?
-  → **352 — p1.2 - Arcade Money**
+  → **352 - p1.2 - Arcade Money**
 * How does Shop Money work?
-  → **353 — p1.3 - Shop Money**
+  → **353 - p1.3 - Shop Money**
 * Can I exchange these currencies for Grons?
-  → **354 — p1.4 - Exchange For Grons**
+  → **354 - p1.4 - Exchange For Grons**
 * Can I lose these currencies if I die?
-  → **355 — p1.5 - Loss on Death**
+  → **355 - p1.5 - Loss on Death**
 * I have more questions.
-  → **349 — p0.4**
+  → **349 - p0.4**
 
 ---
 
@@ -130,7 +130,7 @@ It is planned to update this system.
 **Player Input Options**
 
 * I have more questions.
-  → **350 — p1.0 - Other Currencies**
+  → **350 - p1.0 - Other Currencies**
 * Thank you !
   → **Closes the dialogue**
 
@@ -151,7 +151,7 @@ NOTE: This system still needs working on.
 **Player Input Options**
 
 * I have more questions.
-  → **350 — p1.0 - Other Currencies**
+  → **350 - p1.0 - Other Currencies**
 * Thank you !
   → **Closes the dialogue**
 
@@ -170,7 +170,7 @@ You'll be able to purchase items like chat colors, new emotes, and car skins usi
 **Player Input Options**
 
 * I have more questions.
-  → **350 — p1.0 - Other Currencies**
+  → **350 - p1.0 - Other Currencies**
 * Thank you !
   → **Closes the dialogue**
 
@@ -182,14 +182,14 @@ You'll be able to purchase items like chat colors, new emotes, and car skins usi
 
 **NPC Text**
 
-Good question! Currently, none of these special currencies—Vote Money, Arcade Money, or Shop Money—can be exchanged for Grons. They're meant to be used in their own unique ways and can't be transferred into the main economy.
+Good question! Currently, none of these special currencies-Vote Money, Arcade Money, or Shop Money-can be exchanged for Grons. They're meant to be used in their own unique ways and can't be transferred into the main economy.
 
 This keeps each currency valuable in its own right and makes it easier to distinguish their purposes.
 
 **Player Input Options**
 
 * I have more questions.
-  → **350 — p1.0 - Other Currencies**
+  → **350 - p1.0 - Other Currencies**
 * Thank you !
   → **Closes the dialogue**
 
@@ -208,7 +208,7 @@ Whether you're carrying Vote Money, Arcade Money, or Shop Money, you can adventu
 **Player Input Options**
 
 * I have more questions.
-  → **350 — p1.0 - Other Currencies**
+  → **350 - p1.0 - Other Currencies**
 * Thank you !
   → **Closes the dialogue**
 

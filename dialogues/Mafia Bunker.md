@@ -21,7 +21,7 @@ Get out of here!
 
 **Player Input Options**
 
-* Talk — dialogue
+* Talk - dialogue
 
 ---
 

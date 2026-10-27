@@ -10,8 +10,8 @@ See [Migration Audit](Migration%20Audit.md) for broken references, placeholders,
 
 Each questline folder contains:
 
-* `Quests.md` — quest log text, exact objective, completion behavior, reward, repeatability, next-quest link, source path, and quest ID.
-* `Dialogue.md` — every associated dialogue page, its text and options, availability rules, commands, links, quest trigger, source path, and dialogue ID.
+* `Quests.md` - quest log text, exact objective, completion behavior, reward, repeatability, next-quest link, source path, and quest ID.
+* `Dialogue.md` - every associated dialogue page, its text and options, availability rules, commands, links, quest trigger, source path, and dialogue ID.
 
 The JSON files in `world/customnpcs/quests` and `world/customnpcs/dialogs` remain the live source of truth. IDs and source groups must remain in the wiki pages when text is edited so changes can be carried back into the game safely.
 

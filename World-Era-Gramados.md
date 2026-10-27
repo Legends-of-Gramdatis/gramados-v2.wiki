@@ -6,7 +6,7 @@
 
 ## 🧭 **What Is the Gramados Era?**
 
-**Gramados** is the modern age — the present-day world that rose from the ruins of the **Sundering of the Cradle**.
+**Gramados** is the modern age - the present-day world that rose from the ruins of the **Sundering of the Cradle**.
 
 It is a world shaped by **centuries of rebuilding**, that has entered a stage of **industrial power, political tension**, and **technological ambition**. It is a time where magic has vanished, myth is memory, and the future is being paved in steel, oil, and legislation.
 
@@ -16,7 +16,7 @@ It is a world shaped by **centuries of rebuilding**, that has entered a stage of
 
 The Gramados Calendar begins with **Year 0**, the year the world shattered.
 
-In the final century of the **Gramdamus Era**, conflict erupted between **humans and mythical beings** — powerful creatures like dragons and shadowkind nations. The last battles tore apart reality itself.
+In the final century of the **Gramdamus Era**, conflict erupted between **humans and mythical beings** - powerful creatures like dragons and shadowkind nations. The last battles tore apart reality itself.
 
 * Magic spiraled out of control.
 * Earthquakes and skyfire broke the landmasses apart.
@@ -48,7 +48,7 @@ Now, after **seven centuries**, Gramados is a **modernized archipelago-nation**,
 Gramados is a **unitary state with a royal family**, governed by a centralized power based in the **Gramados Royal Island**.
 
 * Each island operates with **partial autonomy**.
-* Major ministries — like the **Ministry of the Substrate** (Verdanite) or **Neonvale Research Labs** — hold real authority.
+* Major ministries - like the **Ministry of the Substrate** (Verdanite) or **Neonvale Research Labs** - hold real authority.
 * Political power is split between **urban bureaucracies** and **regional identity**.
 
 The country is modern, but still uneven.
@@ -79,9 +79,9 @@ But beneath it all, **ancient cracks remain**.
 
 Though modernized, Gramados is still haunted by the past.
 
-* **Gramdamus ruins** are rare but real — some rebuilt into modern structures, others sealed off by law.
+* **Gramdamus ruins** are rare but real - some rebuilt into modern structures, others sealed off by law.
 * Entire cities (like **Caldero** or **Arganza**) may stand atop buried temples, fortress foundations, or forgotten passageways.
-* The **Six Winds**, a byproduct of the Sundering, still shape weather, folklore, and local identity — especially in regions like **Solterra**.
+* The **Six Winds**, a byproduct of the Sundering, still shape weather, folklore, and local identity - especially in regions like **Solterra**.
 
 Some citizens worship ancient forces in secret. Others exploit them for profit.
 No one truly understands them.
@@ -93,16 +93,16 @@ No one truly understands them.
 Over the past century, mysterious **rifts** have begun to appear.
 
 * Seemingly random disturbances in space-time.
-* Always small — lasting moments, or flickering in machines.
+* Always small - lasting moments, or flickering in machines.
 * Sometimes transferring objects, data, or blueprints.
 
 The state has **never confirmed** them publicly.
 
 * The **Neonvale Research Labs** monitor and contain the rifts.
 * Their belief: these are dangerous anomalies, potentially linked to lost magic.
-* They do **not** realize they are being caused by **future technology** — from **Gramthanix**.
+* They do **not** realize they are being caused by **future technology** - from **Gramthanix**.
 
-The future is calling — and Gramados is not listening.
+The future is calling - and Gramados is not listening.
 
 ---
 
@@ -110,14 +110,14 @@ The future is calling — and Gramados is not listening.
 
 The Gramados era spans a diverse set of islands:
 
-* **Solterra** – Spiritual heartland, tied to the myth of the Holy Seagull and the Six Winds.
-* **Foréval** – Rural industries, origin of Trin Motors.
-* **Rivetshore** – Industrial core, once communist, still gritty.
-* **Farmiston** – Agricultural, peasant legacy, tied to Rivetshore.
-* **Monsalac** – Alpine, isolated, known for dairy, rebellion, and cold governance.
-* **Allenis** – Hilly, fertile, source of meat and wine, culturally quiet.
-* **Verdanite** – Bureaucratic center of excavation and geological control.
-* **Gramados Island** – The capital and seat of power, a mix of modernity and historic collapse (like Citrus Alley).
+* **Solterra** - Spiritual heartland, tied to the myth of the Holy Seagull and the Six Winds.
+* **Foréval** - Rural industries, origin of Trin Motors.
+* **Rivetshore** - Industrial core, once communist, still gritty.
+* **Farmiston** - Agricultural, peasant legacy, tied to Rivetshore.
+* **Monsalac** - Alpine, isolated, known for dairy, rebellion, and cold governance.
+* **Allenis** - Hilly, fertile, source of meat and wine, culturally quiet.
+* **Verdanite** - Bureaucratic center of excavation and geological control.
+* **Gramados Island** - The capital and seat of power, a mix of modernity and historic collapse (like Citrus Alley).
 
 Each region holds its own tension, beauty, and broken parts of the past.
 
@@ -126,11 +126,11 @@ Each region holds its own tension, beauty, and broken parts of the past.
 ## 🧭 **The Present Moment**
 
 It is currently **Year 725 GC**.
-The world is stable — but strained.
+The world is stable - but strained.
 
 Science pushes forward. Cities grow taller.
 Fewer people remember the winds. Fewer still ask where the rifts come from.
 And far beneath it all, the cracks are beginning to stir again.
 
 This is Gramados.
-**The world rebuilt from ash — and already starting to forget why.**
+**The world rebuilt from ash - and already starting to forget why.**

@@ -1,4 +1,4 @@
-### 🪧 **Plaque – Capilla del Arranque**
+### 🪧 **Plaque - Capilla del Arranque**
 
 **Capilla del Arranque**
 *Once a place of silent prayer, now a place of roaring engines.*
@@ -13,4 +13,4 @@ Today, Capilla del Arranque operates as both a shrine and a garage. Visitors sti
 
 This plaque was placed in honor of the miracle of ignition, when stillness turned to motion and doubt to faith.
 Here, the faithful once offered fish, and the Holy Seagull answered with wheels turning once more.
-— Commissioned by the Solterra Department of Culture and Heritage, 1993
+- Commissioned by the Solterra Department of Culture and Heritage, 1993

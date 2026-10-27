@@ -28,4 +28,4 @@ Welcome you enemy. I'll let you get out here alive at one condition: bring me a 
 **Player Input Options**
 
 * Oh damn. Ok
-* Nope. — disabled
+* Nope. - disabled

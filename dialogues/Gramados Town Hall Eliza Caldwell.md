@@ -15,7 +15,7 @@ Welcome to the Gramados Town Hall! How can I assist you today?
 
 **Player Input Options**
 
-* I'm here to learn about the gun permit system. — opens **Gun System Presentation** (`223`)
+* I'm here to learn about the gun permit system. - opens **Gun System Presentation** (`223`)
 
 ---
 
@@ -31,9 +31,9 @@ Of course! In Gramados, we have a structured system for obtaining firearm permit
 
 **Player Input Options**
 
-* Personal Defense Permit (PDP) — opens **Permit PDP** (`224`)
-* Marksmanship License (ML) — opens **Permit ML** (`225`)
-* Guardian License (GL) — opens **Permit GL** (`226`)
+* Personal Defense Permit (PDP) - opens **Permit PDP** (`224`)
+* Marksmanship License (ML) - opens **Permit ML** (`225`)
+* Guardian License (GL) - opens **Permit GL** (`226`)
 
 ---
 
@@ -49,10 +49,10 @@ This permit focuses on small and concealable firearms suitable for personal defe
 
 **Player Input Options**
 
-* Personal Defense Permit (PDP) — opens **Permit PDP** (`224`)
-* Marksmanship License (ML) — opens **Permit ML** (`225`)
-* Guardian License (GL) — opens **Permit GL** (`226`)
-* How do I get the PDP permit? — opens **See Marcus Eldridge (PDP)** (`228`)
+* Personal Defense Permit (PDP) - opens **Permit PDP** (`224`)
+* Marksmanship License (ML) - opens **Permit ML** (`225`)
+* Guardian License (GL) - opens **Permit GL** (`226`)
+* How do I get the PDP permit? - opens **See Marcus Eldridge (PDP)** (`228`)
 
 ---
 
@@ -68,10 +68,10 @@ This permit is for individuals interested in precision shooting, allowing the us
 
 **Player Input Options**
 
-* Personal Defense Permit (PDP) — opens **Permit PDP** (`224`)
-* Marksmanship License (ML) — opens **Permit ML** (`225`)
-* Guardian License (GL) — opens **Permit GL** (`226`)
-* How do I get the ML permit? — opens **See Marcus Eldridge (ML)** (`236`)
+* Personal Defense Permit (PDP) - opens **Permit PDP** (`224`)
+* Marksmanship License (ML) - opens **Permit ML** (`225`)
+* Guardian License (GL) - opens **Permit GL** (`226`)
+* How do I get the ML permit? - opens **See Marcus Eldridge (ML)** (`236`)
 
 ---
 
@@ -87,10 +87,10 @@ Designed for those who seek to protect and serve the community, this permit allo
 
 **Player Input Options**
 
-* Personal Defense Permit (PDP) — opens **Permit PDP** (`224`)
-* Marksmanship License (ML) — opens **Permit ML** (`225`)
-* Guardian License (GL) — opens **Permit GL** (`226`)
-* How do I get the GL permit? — opens **Permit not implemented** (`227`)
+* Personal Defense Permit (PDP) - opens **Permit PDP** (`224`)
+* Marksmanship License (ML) - opens **Permit ML** (`225`)
+* Guardian License (GL) - opens **Permit GL** (`226`)
+* How do I get the GL permit? - opens **Permit not implemented** (`227`)
 
 ---
 

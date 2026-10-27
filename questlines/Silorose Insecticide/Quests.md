@@ -24,12 +24,12 @@ Hendrik is having trouble with snails eating his cabbages. He asked me to squash
 
 **On Completion**
 
-That’s five slimy intruders taken care of. Time to let Hendrik know his cabbages are safe — for now.
+That’s five slimy intruders taken care of. Time to let Hendrik know his cabbages are safe - for now.
 
 **Reward**
 
 * Items:
-  * 3 × `harvestcraft:cabbageitem` — **Hendrik's Cabbage** — Grown with rage and snail guts!
+  * 3 × `harvestcraft:cabbageitem` - **Hendrik's Cabbage** - Grown with rage and snail guts!
   * 1 × `forestry:fertilizer_bio`
 * XP: 0
 

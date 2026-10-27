@@ -1,4 +1,4 @@
-# 🏙️ [City Name] – City Overview
+# 🏙️ [City Name] - City Overview
 
 ## 🏛️ General Presentation
 

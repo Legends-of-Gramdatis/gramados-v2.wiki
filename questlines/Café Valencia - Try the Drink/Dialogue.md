@@ -11,11 +11,11 @@
 
 **NPC Text**
 
-Oh my gosh, you’re here too? This place is amazing. The plaza tiles even have little orange slices – did you notice?? And the air smells like fresh lemon zest! I swear there’s a guy somewhere misting the streets.
+Oh my gosh, you’re here too? This place is amazing. The plaza tiles even have little orange slices - did you notice?? And the air smells like fresh lemon zest! I swear there’s a guy somewhere misting the streets.
 
 *She leans in, lowering her voice.*
 
-Okay but the real magic? Café Valencia, just tucked under that wall over there. They do this wild frozen citrus drink – like sour, sweet, fizzy, and spicy all at once. It’s called the Valencian Fire Zest. It literally made my eyes water and I still went back for more.
+Okay but the real magic? Café Valencia, just tucked under that wall over there. They do this wild frozen citrus drink - like sour, sweet, fizzy, and spicy all at once. It’s called the Valencian Fire Zest. It literally made my eyes water and I still went back for more.
 
 *She grins wide.*
 
@@ -23,8 +23,8 @@ Have you tried it yet?
 
 **Player Input Options**
 
-* No, not yet. — opens **Go Taste It!** (`568`)
-* Yes! That drink’s no joke. — opens **Zest Buddies!** (`569`)
+* No, not yet. - opens **Go Taste It!** (`568`)
+* Yes! That drink’s no joke. - opens **Zest Buddies!** (`569`)
 
 ---
 
@@ -40,11 +40,11 @@ Have you tried it yet?
 
 **NPC Text**
 
-You have to! It's just 30m from here – see that little building built into the plaza wall? Between the hotel and the hall? That’s Café Valencia. Just ask for their signature drink.
+You have to! It's just 30m from here - see that little building built into the plaza wall? Between the hotel and the hall? That’s Café Valencia. Just ask for their signature drink.
 
 *She raises her half-finished glass.*
 
-I’ll wait here. And no cheating – I’ll know if you didn’t actually drink it!
+I’ll wait here. And no cheating - I’ll know if you didn’t actually drink it!
 
 > Starts quest: **Valencian Fire Zest** (`158`).
 

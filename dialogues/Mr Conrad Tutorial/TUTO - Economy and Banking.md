@@ -9,17 +9,17 @@ Gramados has a dynamic economy where Grons and cents are the lifeblood of your j
 **Player Input Options**
 
 * Tell me about money commands!
-  → **395 — p1 - Money Commands Tutorial**
+  → **395 - p1 - Money Commands Tutorial**
 * What about banks?
-  → **396 — p2 - Banking System**
+  → **396 - p2 - Banking System**
 * How do loans work?
-  → **397 — p3 - Loans**
+  → **397 - p3 - Loans**
 * What's this stock market you mentioned?
-  → **398 — p4 - Stock Market**
+  → **398 - p4 - Stock Market**
 * What's the deal with banks as structures?
-  → **399 — p5 - Banks and Structures**
+  → **399 - p5 - Banks and Structures**
 * I've heard enough for now.
-  → **349 — p0.4**
+  → **349 - p0.4**
 
 ---
 
@@ -39,9 +39,9 @@ Managing your money efficiently is key. Your pouch holds Grons and cents, but yo
 **Player Input Options**
 
 * What happens if I die while holding money?
-  → **400 — p1.1 - Money on death**
+  → **400 - p1.1 - Money on death**
 * Go back to main menu.
-  → **394 — p0 -  Introduction to Gramados Economy**
+  → **394 - p0 -  Introduction to Gramados Economy**
 
 ---
 
@@ -69,13 +69,13 @@ Run !bank freeze <code> <freezePlan> to lock in your earnings. To collect your p
 **Player Input Options**
 
 * What happens if I want to remove or rename my bank?
-  → **401 — p2.1 - Remove or rename bank**
+  → **401 - p2.1 - Remove or rename bank**
 * What else can I do with banks?
-  → **402 — p2.2 - Banks Autopay**
+  → **402 - p2.2 - Banks Autopay**
 * What about loans?
-  → **397 — p3 - Loans**
+  → **397 - p3 - Loans**
 * Go back to main menu.
-  → **394 — p0 -  Introduction to Gramados Economy**
+  → **394 - p0 -  Introduction to Gramados Economy**
 
 ---
 
@@ -96,9 +96,9 @@ Loans are powerful tools but carry significant risks if misused.
 **Player Input Options**
 
 * How does criminality work?
-  → **405 — p3.1 - Criminality**
+  → **405 - p3.1 - Criminality**
 * Go back to main menu.
-  → **394 — p0 -  Introduction to Gramados Economy**
+  → **394 - p0 -  Introduction to Gramados Economy**
 
 ---
 
@@ -118,9 +118,9 @@ Each island has unique demands. For example, in Greenfield Island, variety is ki
 **Player Input Options**
 
 * What are wholesales?
-  → **403 — p4.1 - Wholesales**
+  → **403 - p4.1 - Wholesales**
 * Go back to main menu.
-  → **394 — p0 -  Introduction to Gramados Economy**
+  → **394 - p0 -  Introduction to Gramados Economy**
 
 ---
 
@@ -135,9 +135,9 @@ While bank accounts are managed entirely through commands, there are physical ba
 **Player Input Options**
 
 * How does criminality work?
-  → **405 — p3.1 - Criminality**
+  → **405 - p3.1 - Criminality**
 * Go back to main menu.
-  → **394 — p0 -  Introduction to Gramados Economy**
+  → **394 - p0 -  Introduction to Gramados Economy**
 
 ---
 
@@ -159,9 +159,9 @@ Perhaps, you could also store your money in a bank account, those are guaranteed
 **Player Input Options**
 
 * Tell me more about banks.
-  → **396 — p2 - Banking System**
+  → **396 - p2 - Banking System**
 * What about loans?
-  → **397 — p3 - Loans**
+  → **397 - p3 - Loans**
 
 ---
 
@@ -180,11 +180,11 @@ Managing your bank account is simple:
 **Player Input Options**
 
 * What else can I do with banks?
-  → **402 — p2.2 - Banks Autopay**
+  → **402 - p2.2 - Banks Autopay**
 * What about loans?
-  → **397 — p3 - Loans**
+  → **397 - p3 - Loans**
 * Go back to main menu.
-  → **394 — p0 -  Introduction to Gramados Economy**
+  → **394 - p0 -  Introduction to Gramados Economy**
 
 ---
 
@@ -205,11 +205,11 @@ You can also collect accumulated autopay funds using !myBank collectAutopay <ban
 **Player Input Options**
 
 * How do loans work?
-  → **397 — p3 - Loans**
+  → **397 - p3 - Loans**
 * What's the stock market about?
   → **Unlinked target (`Dialog: -1`)**
 * Go back to main menu.
-  → **394 — p0 -  Introduction to Gramados Economy**
+  → **394 - p0 -  Introduction to Gramados Economy**
 
 ---
 
@@ -229,9 +229,9 @@ Remember, each island has specific demands, so adapt your production to the loca
 **Player Input Options**
 
 * Can I track stock prices?
-  → **404 — p4.1.1 - Track Stock Prices**
+  → **404 - p4.1.1 - Track Stock Prices**
 * Go back to main menu.
-  → **394 — p0 -  Introduction to Gramados Economy**
+  → **394 - p0 -  Introduction to Gramados Economy**
 
 ---
 
@@ -246,7 +246,7 @@ Absolutely! The Stock Exchange Dashboard (https://legends-of-gramdatis.com/grama
 **Player Input Options**
 
 * I'm ready to go back to the main menu.
-  → **394 — p0 -  Introduction to Gramados Economy**
+  → **394 - p0 -  Introduction to Gramados Economy**
 
 ---
 
@@ -263,9 +263,9 @@ High scores can trigger police investigations, and if you're caught, you may fac
 **Player Input Options**
 
 * What are the benefits of robbing banks?
-  → **406 — p3.1.1 - Robbing Banks**
+  → **406 - p3.1.1 - Robbing Banks**
 * I'm done with this topic.
-  → **394 — p0 -  Introduction to Gramados Economy**
+  → **394 - p0 -  Introduction to Gramados Economy**
 
 ---
 
@@ -280,7 +280,7 @@ Pillaging banks is dangerous but lucrative. Successfully robbing a bank can yiel
 **Player Input Options**
 
 * What else can I learn about Gramados?
-  → **349 — p0.4**
+  → **349 - p0.4**
 
 ---
 

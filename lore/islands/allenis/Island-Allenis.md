@@ -1,8 +1,8 @@
-# 🏝️ Allenis Island – Full Lore & Landmark Guide
+# 🏝️ Allenis Island - Full Lore & Landmark Guide
 
 ## 📌 Overview
 
-Allenis is a small, scenic island located north of Gramados Island. Known for its charming early-renaissance architecture and agricultural heritage, the island is a hub for **prime meat** and **vintage wine**. Despite its size, Allenis plays an outsized role in the Archipelago’s economy and culture. Its terrain is hilly, its forests dense, and its roads remain untarred — only well-maintained dirt and cobbled paths cross the land.
+Allenis is a small, scenic island located north of Gramados Island. Known for its charming early-renaissance architecture and agricultural heritage, the island is a hub for **prime meat** and **vintage wine**. Despite its size, Allenis plays an outsized role in the Archipelago’s economy and culture. Its terrain is hilly, its forests dense, and its roads remain untarred - only well-maintained dirt and cobbled paths cross the land.
 
 The island is divided into two halves:
 
@@ -11,7 +11,7 @@ The island is divided into two halves:
 
 Its **western arm** is entirely uninhabited, covered in forested hills and accessible only by walking paths.
 
-Though largely peaceful today, Allenis carries deep scars from an industrial past. Its people still remember a time when the mines nearly devoured the land — and how the farmers pushed back.
+Though largely peaceful today, Allenis carries deep scars from an industrial past. Its people still remember a time when the mines nearly devoured the land - and how the farmers pushed back.
 
 ---
 
@@ -22,22 +22,22 @@ Though largely peaceful today, Allenis carries deep scars from an industrial pas
 * The island’s economy centered on **pastoral farming and viticulture**.
 * Meat and wine were locally consumed and modestly traded.
 
-### ⛏️ 19th–20th Century – The Mining Boom
+### ⛏️ 19th-20th Century - The Mining Boom
 
 * Discovery of **coal and valuable gems** beneath Coalgrove Forest.
 * Rapid industrial development of mines, backed by external investors.
 * Led to the construction of **Allen Point village** to house miners.
 * A **train line** and small station were built to export ore.
 
-### ⚖️ The Soil Wars (1923–1947)
+### ⚖️ The Soil Wars (1923-1947)
 
 * Farming quality dropped: polluted water, degraded soil, sick animals.
 * Local farmers, vintners, and religious leaders resisted mining expansion.
-* Known locally as *Les Guerres du Sol* — "The Soil Wars."
+* Known locally as *Les Guerres du Sol* - "The Soil Wars."
 * Mass petitions, blockades, and sermons at **Sanctuaire des Plumes**.
 * In 1947, the island council shut the mines down permanently.
 
-### 🌱 Post-1947 – Restoration & Present Day
+### 🌱 Post-1947 - Restoration & Present Day
 
 * Farming and winemaking flourished again.
 * The old train station became the **Prime Meat & Vintage Wine Market**.
@@ -48,7 +48,7 @@ Though largely peaceful today, Allenis carries deep scars from an industrial pas
 
 ## 🏘️ Towns & Villages
 
-- **[Allen Point (Village)](Towns/AllenPoint.md)** – The main settlement, featuring the old train station (now a market), butcher shops, and homes.
+- **[Allen Point (Village)](Towns/AllenPoint.md)** - The main settlement, featuring the old train station (now a market), butcher shops, and homes.
 
 ---
 
@@ -143,7 +143,7 @@ Though largely peaceful today, Allenis carries deep scars from an industrial pas
 
 **Lore:**
 
-> The lowest terrace yields the finest grapes, known as *le Pied du Ciel* — *The Foot of Heaven*.
+> The lowest terrace yields the finest grapes, known as *le Pied du Ciel* - *The Foot of Heaven*.
 
 ---
 
@@ -198,7 +198,7 @@ Though largely peaceful today, Allenis carries deep scars from an industrial pas
 
 **Lore:**
 
-> Few walk it now. But those who do say the silence is soft — not empty, but listening.
+> Few walk it now. But those who do say the silence is soft - not empty, but listening.
 
 ---
 

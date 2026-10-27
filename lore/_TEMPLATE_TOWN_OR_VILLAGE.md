@@ -1,4 +1,4 @@
-# 🏘️ [Town/Village Name] – Overview
+# 🏘️ [Town/Village Name] - Overview
 
 ## 🌄 General Presentation
 _A brief introduction to the town or village, its history, and its role in the region._

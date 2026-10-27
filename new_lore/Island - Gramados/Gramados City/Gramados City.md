@@ -1,4 +1,4 @@
-# 🏙️ Gramados City – Capital of the Country of Gramados
+# 🏙️ Gramados City - Capital of the Country of Gramados
 
 ## 📌 Overview
 
@@ -10,44 +10,44 @@ The city is defined by:
 * A patchwork of highly distinct **districts**, some elegant and refined, others violent or decaying.
 * A legacy shaped by the **Citrus Fall disaster**, the **industrial revolution**, and **brutalist worker expansions**.
 
-Buildings typically range from **4–5 floors**, with a few locally dubbed "towers" reaching **7–8 floors**, which are considered tall by local standards.
+Buildings typically range from **4-5 floors**, with a few locally dubbed "towers" reaching **7-8 floors**, which are considered tall by local standards.
 
 ---
 
 ## 📃 Historical Timeline
 
-### 🍊 1600s–1700s – Citrus Beginnings
+### 🍊 1600s-1700s - Citrus Beginnings
 
 * The city was founded as a **citrus trading town**.
 * Northern coast became the core of the citrus economy.
 
-### 🏛️ 1800s – Industrial Arrival
+### 🏛️ 1800s - Industrial Arrival
 
 * Factories and storage halls appeared, particularly around Citrus Alley.
 * The first civic and financial buildings were constructed.
 
-### ⚡ 1890–1920 – Collapse of Citrus
+### ⚡ 1890-1920 - Collapse of Citrus
 
 * Global shifts in trade weaken citrus export.
-* **1920 – Citrus Hall collapses**, killing 70+ and ending the citrus trade.
+* **1920 - Citrus Hall collapses**, killing 70+ and ending the citrus trade.
 
-### 🏙️ 1925–1930s – Rebirth and Expansion
+### 🏙️ 1925-1930s - Rebirth and Expansion
 
 * Citrus Alley rebuilt into a luxury district.
 * Industrial zones boom.
-* City begins expanding upward with 6–8 floor towers.
+* City begins expanding upward with 6-8 floor towers.
 
-### 🏭 1950s–60s – Brutalist Growth
+### 🏭 1950s-60s - Brutalist Growth
 
 * Construction of **Minchaly Block** and other concrete worker districts.
 * Growth of mafia and underground economies.
 
-### ✈️ 1990s – Airport and Rezoning
+### ✈️ 1990s - Airport and Rezoning
 
 * **Drabus Strip** partially demolished to build Gramados International Airport.
 * Shift to mixed-use zoning.
 
-### 🏢 2000s–Today – Gentrification and Duality
+### 🏢 2000s-Today - Gentrification and Duality
 
 * Select zones like Citrus Alley and Billionaire's Mount thrive.
 * Others, like Drabus and Minchaly, remain symbols of decay and danger.
@@ -78,7 +78,7 @@ Former working-class district with decaying **brick-and-wood townhouses**. Parti
 
 ### 🏛️ Minchaly Block
 
-Massive **1950s–60s brutalist housing** for workers. Now crime-ridden and mafia-controlled. Gunfire and theft are common, though renovation is underway.
+Massive **1950s-60s brutalist housing** for workers. Now crime-ridden and mafia-controlled. Gunfire and theft are common, though renovation is underway.
 
 **Known for:**
 
@@ -94,7 +94,7 @@ Institutional core of Gramados. Contains civic towers, financial buildings, and 
 
 * **Royal Hospital** (Art Deco, U-shaped)
 * **Gramados National Bank**
-* Early skyscraper-style buildings (6–8 floors)
+* Early skyscraper-style buildings (6-8 floors)
 
 ### 🏔️ Billionaire's Mount
 

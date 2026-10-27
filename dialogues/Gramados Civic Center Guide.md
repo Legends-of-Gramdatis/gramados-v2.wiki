@@ -15,8 +15,8 @@ Greetings, esteemed visitor! Welcome to the Gramados Civic Center, a true gem of
 
 **Player Input Options**
 
-* Learn more about the structure. — opens **Structure presentation** (`141`)
-* Tell me about the auditoriums. — opens **Auditoriums** (`142`)
+* Learn more about the structure. - opens **Structure presentation** (`141`)
+* Tell me about the auditoriums. - opens **Auditoriums** (`142`)
 
 ---
 
@@ -34,11 +34,11 @@ Now, let me paint you a picture of this place. The bottom floor features Auditor
 
 **Player Input Options**
 
-* Tell me about the auditoriums. — opens **Auditoriums** (`142`)
-* Can you guide me to Auditorium 1? — dialogue
-* Can you guide me to Auditorium 2? — dialogue
-* Can you guide me to Auditorium 3? — dialogue
-* Can you guide me to Auditorium 4? — dialogue
+* Tell me about the auditoriums. - opens **Auditoriums** (`142`)
+* Can you guide me to Auditorium 1? - dialogue
+* Can you guide me to Auditorium 2? - dialogue
+* Can you guide me to Auditorium 3? - dialogue
+* Can you guide me to Auditorium 4? - dialogue
 
 ---
 
@@ -64,5 +64,5 @@ As for Auditorium 1,2 and 4, they are currently undergoing preparations for upco
 
 **Player Input Options**
 
-* Where can I find Auditorium 1? — dialogue
-* And Auditorium 2? — dialogue
+* Where can I find Auditorium 1? - dialogue
+* And Auditorium 2? - dialogue

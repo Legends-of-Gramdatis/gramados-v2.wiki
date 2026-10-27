@@ -19,7 +19,7 @@ Its current form is the result of a late 20th-century restoration led by a wealt
 
 **Player Input Options**
 
-* [Continue] — opens **Castle Avencliff 2** (`547`)
+* [Continue] - opens **Castle Avencliff 2** (`547`)
 
 ---
 

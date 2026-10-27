@@ -19,7 +19,7 @@ By the mid-1800, Citrus Alley had become the economic heart of Gramados Island. 
 
 **Player Input Options**
 
-* [Continue] — opens **Citrus Alley p2** (`464`)
+* [Continue] - opens **Citrus Alley p2** (`464`)
 
 ---
 
@@ -39,7 +39,7 @@ But from grief came rebirth. In 1925, a collective civic effort brought new life
 
 **Player Input Options**
 
-* [Continue] — opens **Citrus Alley p3** (`465`)
+* [Continue] - opens **Citrus Alley p3** (`465`)
 
 ---
 

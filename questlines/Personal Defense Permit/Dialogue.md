@@ -65,7 +65,7 @@ Hello again, @p! I hope your training has been enlightening so far. To continue 
 
 **Player Input Options**
 
-* Talk — dialogue
+* Talk - dialogue
 
 ---
 
@@ -85,7 +85,7 @@ Ah, welcome! I'm Marcus Eldridge, the coordinator for firearm permits here in Gr
 
 **Player Input Options**
 
-* Hello! I am @p and I'm seeking a Personal Defense Permit for my safety. — opens **Self-Defense Awareness Workshop** (`143`)
+* Hello! I am @p and I'm seeking a Personal Defense Permit for my safety. - opens **Self-Defense Awareness Workshop** (`143`)
 
 ---
 
@@ -119,7 +119,7 @@ Welcome to the Gramados Police Station. How can I assist you today?
 
 **Player Input Options**
 
-* Hi there. I'm here on behalf of Marcus Eldridge. He sent me to speak with one of your officers about some community policing matters. — opens **Police Station 1** (`158`)
+* Hi there. I'm here on behalf of Marcus Eldridge. He sent me to speak with one of your officers about some community policing matters. - opens **Police Station 1** (`158`)
 
 ---
 
@@ -145,7 +145,7 @@ Officer Reynolds is expecting you. You'll find his office at the second floor, t
 
 **Player Input Options**
 
-* Great, thank you for your help. — opens **Police Station 2** (`159`)
+* Great, thank you for your help. - opens **Police Station 2** (`159`)
 
 ---
 
@@ -184,7 +184,7 @@ Welcome, welcome. Marcus Eldridge sent you, didn't he? What brings you to my off
 
 **Player Input Options**
 
-* Yes, indeed. I'm here to learn more about community policing and to see how I can assist. — opens **Officer Reynolds 1** (`161`)
+* Yes, indeed. I'm here to learn more about community policing and to see how I can assist. - opens **Officer Reynolds 1** (`161`)
 
 ---
 
@@ -200,7 +200,7 @@ Excellent. Always glad to have eager recruits. Let's get started, shall we?
 
 **Player Input Options**
 
-* Absolutely. — opens **Officer Reynolds 2** (`162`)
+* Absolutely. - opens **Officer Reynolds 2** (`162`)
 
 ---
 
@@ -216,7 +216,7 @@ First things first, let's go over some common crimes we deal with here in Gramad
 
 **Player Input Options**
 
-* Sounds good. What should I know? — opens **Officer Reynolds - crimes** (`163`)
+* Sounds good. What should I know? - opens **Officer Reynolds - crimes** (`163`)
 
 ---
 
@@ -232,7 +232,7 @@ Well, we often deal with cases of petty theft, vehicle theft, and public safety.
 
 **Player Input Options**
 
-* Understood. — opens **Officer Reynolds - crimes 1** (`164`)
+* Understood. - opens **Officer Reynolds - crimes 1** (`164`)
 
 ---
 
@@ -248,7 +248,7 @@ Now, let me brief you on the protocols we follow for each of these situations. I
 
 **Player Input Options**
 
-* I'm ready to learn. — opens **Officer Reynolds - Protocol Presentation** (`165`)
+* I'm ready to learn. - opens **Officer Reynolds - Protocol Presentation** (`165`)
 
 ---
 
@@ -264,10 +264,10 @@ Excellent. Pay close attention, and we'll make sure you're well-equipped to hand
 
 **Player Input Options**
 
-* Protocol 1: Petty Theft — opens **Protocol 1: Petty Theft** (`166`)
-* Protocol 2: Vehicle Theft — opens **Protocol 2: Vehicle Theft** (`167`)
-* Protocol 3: Public Safety — opens **Protocol 3: Public Safety** (`168`)
-* Thank you! — disabled
+* Protocol 1: Petty Theft - opens **Protocol 1: Petty Theft** (`166`)
+* Protocol 2: Vehicle Theft - opens **Protocol 2: Vehicle Theft** (`167`)
+* Protocol 3: Public Safety - opens **Protocol 3: Public Safety** (`168`)
+* Thank you! - disabled
 
 ---
 
@@ -283,9 +283,9 @@ When dealing with petty theft, it's essential to act swiftly but cautiously. You
 
 **Player Input Options**
 
-* Protocol 1: Petty Theft — opens **Protocol 1: Petty Theft** (`166`)
-* Protocol 2: Vehicle Theft — opens **Protocol 2: Vehicle Theft** (`167`)
-* Protocol 3: Public Safety — opens **Protocol 3: Public Safety** (`168`)
+* Protocol 1: Petty Theft - opens **Protocol 1: Petty Theft** (`166`)
+* Protocol 2: Vehicle Theft - opens **Protocol 2: Vehicle Theft** (`167`)
+* Protocol 3: Public Safety - opens **Protocol 3: Public Safety** (`168`)
 * Thank you!
 
 ---
@@ -302,9 +302,9 @@ Vehicle theft is a serious crime that requires a systematic approach. Start by g
 
 **Player Input Options**
 
-* Protocol 1: Petty Theft — opens **Protocol 1: Petty Theft** (`166`)
-* Protocol 2: Vehicle Theft — opens **Protocol 2: Vehicle Theft** (`167`)
-* Protocol 3: Public Safety — opens **Protocol 3: Public Safety** (`168`)
+* Protocol 1: Petty Theft - opens **Protocol 1: Petty Theft** (`166`)
+* Protocol 2: Vehicle Theft - opens **Protocol 2: Vehicle Theft** (`167`)
+* Protocol 3: Public Safety - opens **Protocol 3: Public Safety** (`168`)
 * Thank you!
 
 ---
@@ -321,9 +321,9 @@ When dealing with incidents of assault in public spaces like parks, it's crucial
 
 **Player Input Options**
 
-* Protocol 1: Petty Theft — opens **Protocol 1: Petty Theft** (`166`)
-* Protocol 2: Vehicle Theft — opens **Protocol 2: Vehicle Theft** (`167`)
-* Protocol 3: Public Safety — opens **Protocol 3: Public Safety** (`168`)
+* Protocol 1: Petty Theft - opens **Protocol 1: Petty Theft** (`166`)
+* Protocol 2: Vehicle Theft - opens **Protocol 2: Vehicle Theft** (`167`)
+* Protocol 3: Public Safety - opens **Protocol 3: Public Safety** (`168`)
 * Thank you!
 
 ---
@@ -394,7 +394,7 @@ Ah, @p, just the person I wanted to see. I've read through your reports, and I m
 
 **Player Input Options**
 
-* Thank you, Officer Reynolds. I'm glad I could help. — opens **Officer Reynolds Conclusion 1** (`232`)
+* Thank you, Officer Reynolds. I'm glad I could help. - opens **Officer Reynolds Conclusion 1** (`232`)
 
 ---
 
@@ -406,7 +406,7 @@ Ah, @p, just the person I wanted to see. I've read through your reports, and I m
 
 **NPC Text**
 
-You've more than helped—you've proven yourself capable of handling difficult situations with professionalism and care. Because of your exemplary performance, I'm happy to inform you that your application for the Personal Defense Permit (PDP) has been approved. Congratulations, you've earned it. You should recieve it by mail, so head to the closest post office.
+You've more than helped-you've proven yourself capable of handling difficult situations with professionalism and care. Because of your exemplary performance, I'm happy to inform you that your application for the Personal Defense Permit (PDP) has been approved. Congratulations, you've earned it. You should recieve it by mail, so head to the closest post office.
 
 Keep up the good work, @p. We need more people like you looking out for this community. And remember, the PDP is a responsibility as much as it is a right. Use it wisely.
 
@@ -447,9 +447,9 @@ Greetings! Welcome to the renowned Gramados Gymnasium, where fitness meets fines
 
 **Player Input Options**
 
-* I'm interested in self-defense training. Can you guide me to the right place? — opens **Self-Defense Training** (`146`)
-* Tell me more about the different training programs available here. — opens **variety of programs** (`148`)
-* What can you tell me about this gymnasium? — opens **Gymnasium Structure** (`149`)
+* I'm interested in self-defense training. Can you guide me to the right place? - opens **Self-Defense Training** (`146`)
+* Tell me more about the different training programs available here. - opens **variety of programs** (`148`)
+* What can you tell me about this gymnasium? - opens **Gymnasium Structure** (`149`)
 
 ---
 
@@ -533,7 +533,7 @@ Good day, everyone! I see some fresh faces in the crowd, and I must say, your ti
 
 **Player Input Options**
 
-* Civility Unleashed — opens **Civility Unleashed** (`136`)
+* Civility Unleashed - opens **Civility Unleashed** (`136`)
 
 ---
 
@@ -545,11 +545,11 @@ Good day, everyone! I see some fresh faces in the crowd, and I must say, your ti
 
 **NPC Text**
 
-Civility isn't just about saying "please" and "thank you." It's the secret sauce that keeps our society running smoothly. We're going to explore how small acts of kindness and consideration can create a ripple effect of positivity. It's like throwing a pebble into a pond—watch those waves spread!
+Civility isn't just about saying "please" and "thank you." It's the secret sauce that keeps our society running smoothly. We're going to explore how small acts of kindness and consideration can create a ripple effect of positivity. It's like throwing a pebble into a pond-watch those waves spread!
 
 **Player Input Options**
 
-* Conflict: Friend or Foe? — opens **Conflict: Friend or Foe?** (`137`)
+* Conflict: Friend or Foe? - opens **Conflict: Friend or Foe?** (`137`)
 
 ---
 
@@ -565,7 +565,7 @@ Conflict is not the villain; it's the misunderstood hero of our story. We'll lea
 
 **Player Input Options**
 
-* Verbal Jiu-Jitsu — opens **Verbal Jiu-Jitsu** (`138`)
+* Verbal Jiu-Jitsu - opens **Verbal Jiu-Jitsu** (`138`)
 
 ---
 
@@ -581,7 +581,7 @@ Ever wished you had a verbal superpower to navigate tricky situations? Get ready
 
 **Player Input Options**
 
-* Mastering the Art of Apology — opens **Mastering the Art of Apology** (`139`)
+* Mastering the Art of Apology - opens **Mastering the Art of Apology** (`139`)
 
 ---
 
@@ -618,7 +618,7 @@ Hello?
 
 **Player Input Options**
 
-* Excuse me, ma'am. Officer Reynolds sent me to assist you. I understand you've experienced an unfortunate incident? — opens **Ms. Beatrice Johnson 1** (`170`)
+* Excuse me, ma'am. Officer Reynolds sent me to assist you. I understand you've experienced an unfortunate incident? - opens **Ms. Beatrice Johnson 1** (`170`)
 
 ---
 
@@ -634,8 +634,8 @@ Oh, bless your heart, young one. Yes, indeed. Just moments ago, a scoundrel snat
 
 **Player Input Options**
 
-* I'm terribly sorry to hear that, ma'am. Can you provide me with a description of the person who took your bag? — opens **Ms. Beatrice Johnson 2** (`171`)
-* I'm terribly sorry to hear that, ma'am. I will comunicate this report to Officer Raynolds, then come back to you. — opens **Ms. Beatrice Johnson Thanks** (`221`)
+* I'm terribly sorry to hear that, ma'am. Can you provide me with a description of the person who took your bag? - opens **Ms. Beatrice Johnson 2** (`171`)
+* I'm terribly sorry to hear that, ma'am. I will comunicate this report to Officer Raynolds, then come back to you. - opens **Ms. Beatrice Johnson Thanks** (`221`)
 
 ---
 
@@ -651,7 +651,7 @@ Of course, dear. He was a tall, lanky fellow, wearing a worn-out brown jacket an
 
 **Player Input Options**
 
-* Thank you, ma'am. And which way did he run off to? — opens **Ms. Beatrice Johnson 3** (`172`)
+* Thank you, ma'am. And which way did he run off to? - opens **Ms. Beatrice Johnson 3** (`172`)
 
 ---
 
@@ -685,7 +685,7 @@ Hello?
 
 **Player Input Options**
 
-* Good day, sir. Officer Reynolds mentioned you've had a rather unfortunate incident involving your vehicle? — opens **Mr. Robert Anderson 1** (`174`)
+* Good day, sir. Officer Reynolds mentioned you've had a rather unfortunate incident involving your vehicle? - opens **Mr. Robert Anderson 1** (`174`)
 
 ---
 
@@ -705,7 +705,7 @@ Ah, yes, indeed. My prized UNU Mastodon Coupe was stolen right from under my nos
 
 **Player Input Options**
 
-* That's terrible, sir. Could you please describe your car for me? — opens **Mr. Robert Anderson 2** (`175`)
+* That's terrible, sir. Could you please describe your car for me? - opens **Mr. Robert Anderson 2** (`175`)
 
 ---
 
@@ -721,7 +721,7 @@ Of course, lad. It's an apple-colored beauty, with a tan interior. A small two-d
 
 **Player Input Options**
 
-* Thank you, sir. Do you recall where you last saw your car? — opens **Mr. Robert Anderson 3** (`176`)
+* Thank you, sir. Do you recall where you last saw your car? - opens **Mr. Robert Anderson 3** (`176`)
 
 ---
 
@@ -759,7 +759,7 @@ Oh, hello there. You must be the one sent to assist me. I'm Ms. Sophia Rodriguez
 
 **Player Input Options**
 
-* I'm here to help. Officer Reynolds sent me to check on you and see what I can do. — opens **Ms. Sophia Rodriguez 1** (`179`)
+* I'm here to help. Officer Reynolds sent me to check on you and see what I can do. - opens **Ms. Sophia Rodriguez 1** (`179`)
 
 ---
 
@@ -775,7 +775,7 @@ Thank you. I appreciate it. I've got a few bruises and cuts from the attack. I c
 
 **Player Input Options**
 
-* I'll get a first aid kit for you right away. — opens **Ms. Sophia Rodriguez 2** (`180`)
+* I'll get a first aid kit for you right away. - opens **Ms. Sophia Rodriguez 2** (`180`)
 
 ---
 
@@ -793,7 +793,7 @@ Thank you so much. I'll be waiting here. Please, take your time. I'm sure Office
 
 **Player Input Options**
 
-* That sounds awful, ma'am. Did you get a good look at the attacker? — opens missing dialogue ID `181` (**broken reference**); disabled
+* That sounds awful, ma'am. Did you get a good look at the attacker? - opens missing dialogue ID `181` (**broken reference**); disabled
 
 ---
 
@@ -813,7 +813,7 @@ Hello again @p.
 
 **Player Input Options**
 
-* Mr. Anderson, I've come to discuss the unfortunate incident regarding your UNU Mastodon Coupe. I'm currently on a mission to gather as much information as possible about the theft and the current whereabouts of your vehicle. — opens **Mr. Robert Anderson 1 - First Quest** (`185`)
+* Mr. Anderson, I've come to discuss the unfortunate incident regarding your UNU Mastodon Coupe. I'm currently on a mission to gather as much information as possible about the theft and the current whereabouts of your vehicle. - opens **Mr. Robert Anderson 1 - First Quest** (`185`)
 
 ---
 
@@ -849,7 +849,7 @@ Hey there! Welcome to the Fabric.
 
 **Player Input Options**
 
-* Excuse me, I'm investigating a car theft and was wondering if anyone here at the Fabric might have noticed anything unusual recently. — opens **"the fabric" Waiter 1** (`188`)
+* Excuse me, I'm investigating a car theft and was wondering if anyone here at the Fabric might have noticed anything unusual recently. - opens **"the fabric" Waiter 1** (`188`)
 
 ---
 
@@ -865,7 +865,7 @@ What do you mean? What can I do for you?
 
 **Player Input Options**
 
-* I'm trying to track down a stolen vehicle, a vintage UNU Mastodon Coupe. Have you seen anything suspicious around here lately? — opens **"the fabric" Waiter 2** (`189`)
+* I'm trying to track down a stolen vehicle, a vintage UNU Mastodon Coupe. Have you seen anything suspicious around here lately? - opens **"the fabric" Waiter 2** (`189`)
 
 ---
 
@@ -881,7 +881,7 @@ Hmm, well, I mostly focus on serving drinks and food, but I do have a pretty goo
 
 **Player Input Options**
 
-* That's very helpful, thank you! I'll head over to Fortuna Street and see if I can pick up the trail from there. — opens **"the fabric" Waiter 3** (`190`)
+* That's very helpful, thank you! I'll head over to Fortuna Street and see if I can pick up the trail from there. - opens **"the fabric" Waiter 3** (`190`)
 
 ---
 
@@ -935,7 +935,7 @@ Hello, how can I help you?
 
 **Player Input Options**
 
-* Excuse me, I'm investigating a stolen car case. Have you seen a UNU Mastodon Coupe recently? — opens **Citrus Station Worker 1** (`193`)
+* Excuse me, I'm investigating a stolen car case. Have you seen a UNU Mastodon Coupe recently? - opens **Citrus Station Worker 1** (`193`)
 
 ---
 
@@ -951,7 +951,7 @@ Stolen car, huh? Well, let me think... Ah, yes! I remember now. A car matching t
 
 **Player Input Options**
 
-* Do you remember anything else about the car or the person driving it? — opens **Citrus Station Worker 2** (`194`)
+* Do you remember anything else about the car or the person driving it? - opens **Citrus Station Worker 2** (`194`)
 
 ---
 
@@ -987,7 +987,7 @@ hello, how can I help you?
 
 **Player Input Options**
 
-* Excuse me, I have reason to believe that the car in your showroom matches the description of a stolen vehicle I'm investigating. — opens **Smell Oil Fuel Station 1** (`196`)
+* Excuse me, I have reason to believe that the car in your showroom matches the description of a stolen vehicle I'm investigating. - opens **Smell Oil Fuel Station 1** (`196`)
 
 ---
 
@@ -1003,7 +1003,7 @@ Stolen vehicle? Are you serious? Let me see... Oh, that UNU Mastodon Coupe. Yes,
 
 **Player Input Options**
 
-* Do you remember anything specific about the person who brought the car in? — opens **Smell Oil Fuel Station 2** (`197`)
+* Do you remember anything specific about the person who brought the car in? - opens **Smell Oil Fuel Station 2** (`197`)
 
 ---
 
@@ -1019,7 +1019,7 @@ Not really. He seemed in a hurry to sell it and didn't stick around for long aft
 
 **Player Input Options**
 
-* Well, I've examined the car closely, and I can confirm that it matches the description of the stolen UNU Mastodon Coupe. It seems you've unwittingly purchased a stolen vehicle. — opens **Smell Oil Fuel Station 3** (`198`)
+* Well, I've examined the car closely, and I can confirm that it matches the description of the stolen UNU Mastodon Coupe. It seems you've unwittingly purchased a stolen vehicle. - opens **Smell Oil Fuel Station 3** (`198`)
 
 ---
 
@@ -1035,7 +1035,7 @@ Oh dear, this is quite the predicament. I'll cooperate fully with the authoritie
 
 **Player Input Options**
 
-* I'll need you to provide a statement, and the Gramados Police Department will help you return the car to its rightful owner. — opens **Smell Oil Fuel Station 4** (`199`)
+* I'll need you to provide a statement, and the Gramados Police Department will help you return the car to its rightful owner. - opens **Smell Oil Fuel Station 4** (`199`)
 
 ---
 
@@ -1071,7 +1071,7 @@ Hello @p, what's new?
 
 **Player Input Options**
 
-* Mr. Anderson, I have some news regarding your stolen UNU Mastodon Coupe. — opens **Mr. Robert Anderson 1 - The Report** (`201`)
+* Mr. Anderson, I have some news regarding your stolen UNU Mastodon Coupe. - opens **Mr. Robert Anderson 1 - The Report** (`201`)
 
 ---
 
@@ -1087,7 +1087,7 @@ Please, tell me you've found something. I've been on edge ever since it was take
 
 **Player Input Options**
 
-* I've tracked down your car. It turns out it was sold to the Smell Oil Fuel Station a couple of days ago by a suspicious individual. The manager there unwittingly purchased it without verifying its authenticity. — opens **Mr. Robert Anderson 2 - The Report** (`202`)
+* I've tracked down your car. It turns out it was sold to the Smell Oil Fuel Station a couple of days ago by a suspicious individual. The manager there unwittingly purchased it without verifying its authenticity. - opens **Mr. Robert Anderson 2 - The Report** (`202`)
 
 ---
 
@@ -1103,7 +1103,7 @@ Unbelievable. So, what happens now?
 
 **Player Input Options**
 
-* I've ensured that the car will be returned to you, and the manager is cooperating fully with the authorities to rectify the situation. — opens **Mr. Robert Anderson 3 - The Report** (`203`)
+* I've ensured that the car will be returned to you, and the manager is cooperating fully with the authorities to rectify the situation. - opens **Mr. Robert Anderson 3 - The Report** (`203`)
 
 ---
 
@@ -1119,7 +1119,7 @@ I can't thank you enough for your efforts. It means the world to me to have my M
 
 **Player Input Options**
 
-* It was my duty to help. I'm just glad we were able to resolve this matter swiftly. Here's a detailed report of everything that transpired. — opens **Mr. Robert Anderson 4 - The Report** (`204`)
+* It was my duty to help. I'm just glad we were able to resolve this matter swiftly. Here's a detailed report of everything that transpired. - opens **Mr. Robert Anderson 4 - The Report** (`204`)
 
 ---
 
@@ -1135,7 +1135,7 @@ Excellent work. I'll make sure to compensate you properly for your efforts. You'
 
 **Player Input Options**
 
-* I appreciate your generosity, Mr. Anderson. If you ever need assistance again, don't hesitate to reach out. — opens **Mr. Robert Anderson 5 - The Report** (`205`)
+* I appreciate your generosity, Mr. Anderson. If you ever need assistance again, don't hesitate to reach out. - opens **Mr. Robert Anderson 5 - The Report** (`205`)
 
 ---
 
@@ -1151,7 +1151,7 @@ Thank you so much.
 
 **Player Input Options**
 
-* No problem. — role
+* No problem. - role
 
 ---
 

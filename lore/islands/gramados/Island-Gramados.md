@@ -1,4 +1,4 @@
-# 🏝️ Gramados Island – Island Overview
+# 🏝️ Gramados Island - Island Overview
 
 ## 🏛️ General Presentation
 
@@ -40,8 +40,8 @@ It has a mostly flat geography, with a few hills and stony highlands. Historical
 
 ## 🌆 Settlements
 
-- **[Gramados City (City)](City-Gramados-City)** – The bustling capital city, known for its diverse districts, vibrant culture, and economic hub.
-- **[Petrolton (Town)](Town-Petrolton)** – Smaller town in the south-west, very terraced.
+- **[Gramados City (City)](City-Gramados-City)** - The bustling capital city, known for its diverse districts, vibrant culture, and economic hub.
+- **[Petrolton (Town)](Town-Petrolton)** - Smaller town in the south-west, very terraced.
 
 ---
 
@@ -71,7 +71,7 @@ It has a mostly flat geography, with a few hills and stony highlands. Historical
 
 ## 🏛️ Landmarks & Points of Interest
 
-- **[TJF Research Division - Facility 07 (« The Twingo Plant »)](Landmarks-TJFResearchDivisionFacility07)** – A high-security research facility that created the Twingo Juice.
+- **[TJF Research Division - Facility 07 (« The Twingo Plant »)](Landmarks-TJFResearchDivisionFacility07)** - A high-security research facility that created the Twingo Juice.
 
 ---
 
@@ -83,7 +83,7 @@ It has a mostly flat geography, with a few hills and stony highlands. Historical
 
 - Early era: agriculture-based (notably citrus).
 - 18th century: stone cottages survive in western forests.
-- 19th–20th century: transition to industrial economy.
+- 19th-20th century: transition to industrial economy.
 - 1920s: “Citrus Fall” disaster ended citrus trade dominance.
 - Modern: hub of economy, politics, and culture.
 - TODO: flesh out detailed timeline.

@@ -17,8 +17,8 @@ I bought this old ruin recently and I'm trying to restore it myself.
 
 **Player Input Options**
 
-* What happened to the house? — opens **p2 - Story Storm** (`5`)
-* I didn’t know someone lived here. — opens **p2 - Story Storm** (`5`)
+* What happened to the house? - opens **p2 - Story Storm** (`5`)
+* I didn’t know someone lived here. - opens **p2 - Story Storm** (`5`)
 
 ---
 
@@ -36,8 +36,8 @@ A tree came down right on the roof. The city cleared the street, but the house w
 
 **Player Input Options**
 
-* Is this place important to you? — opens **p3 - Story History** (`609`)
-* Why repair it? It looks beyond saving. — opens **p3 - Story History** (`609`)
+* Is this place important to you? - opens **p3 - Story History** (`609`)
+* Why repair it? It looks beyond saving. - opens **p3 - Story History** (`609`)
 
 ---
 
@@ -55,8 +55,8 @@ Good spruce logs for rebuilding the roof beams, and proper hand-crafted glass fo
 
 **Player Input Options**
 
-* I could bring spruce logs. — opens **p6.1.1 - Accept Spruce Offer** (`7`)
-* I could bring proper glass. — opens **p6.2.1 - Accept Glass Offer** (`613`)
+* I could bring spruce logs. - opens **p6.1.1 - Accept Spruce Offer** (`7`)
+* I could bring proper glass. - opens **p6.2.1 - Accept Glass Offer** (`613`)
 
 ---
 
@@ -80,7 +80,7 @@ Bring me 12 Spruce Logs, and I'll give you a bundle of scrap I salvaged from the
 
 **Player Input Options**
 
-* Alright, I'll bring the logs. — opens **p6.1.2 - Start Spruce Quest** (`612`)
+* Alright, I'll bring the logs. - opens **p6.1.2 - Start Spruce Quest** (`612`)
 
 ---
 
@@ -100,7 +100,7 @@ With real glass, these windows might actually survive the next storm.
 
 **Player Input Options**
 
-* Alright! — disabled
+* Alright! - disabled
 
 ---
 
@@ -118,8 +118,8 @@ This house stands on Old Seagull Road, one of the oldest streets in this part of
 
 **Player Input Options**
 
-* So you're restoring it for the history? — opens **p4 - Story Motivation** (`610`)
-* That sounds like a lot of work. I wish you good luck. — opens **p4 - Story Motivation** (`610`)
+* So you're restoring it for the history? - opens **p4 - Story Motivation** (`610`)
+* That sounds like a lot of work. I wish you good luck. - opens **p4 - Story Motivation** (`610`)
 
 ---
 
@@ -137,7 +137,7 @@ Everyone remembers the highway, but few remember what stood here before it. I wa
 
 **Player Input Options**
 
-* Can I help somehow? — opens **p5 - Offer Help Intro** (`611`)
+* Can I help somehow? - opens **p5 - Offer Help Intro** (`611`)
 
 ---
 
@@ -157,7 +157,7 @@ If you bring me supplies, I can keep the restoration moving.
 
 **Player Input Options**
 
-* What materials do you need? — opens **p6 - Offer Choices** (`6`)
+* What materials do you need? - opens **p6 - Offer Choices** (`6`)
 
 ---
 
@@ -201,7 +201,7 @@ Bring me 15 Hand-crafted Glass Panes - the dungeon ones, and I'll trade you some
 
 **Player Input Options**
 
-* I will visit the glassmaker. — opens **p6.2.2 - Start Glass Quest** (`8`)
+* I will visit the glassmaker. - opens **p6.2.2 - Start Glass Quest** (`8`)
 
 ---
 
@@ -224,4 +224,4 @@ This old house still has a long way to go. If you happen to bring more supplies,
 
 **Player Input Options**
 
-* What materials do you need now? — opens **p6 - Offer Choices** (`6`)
+* What materials do you need now? - opens **p6 - Offer Choices** (`6`)

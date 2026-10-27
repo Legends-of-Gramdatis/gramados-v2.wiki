@@ -19,7 +19,7 @@ That changed the day a rusted-down Trin Footpather broke down beside it. With no
 
 **Player Input Options**
 
-* [Continue] — opens **Capilla del Arranque 2** (`467`)
+* [Continue] - opens **Capilla del Arranque 2** (`467`)
 
 ---
 
@@ -39,7 +39,7 @@ This plaque was placed in honor of the miracle of ignition, when stillness turne
 
 Here, the faithful once offered fish, and the Holy Seagull answered with wheels turning once more.
 
-— Commissioned by the Solterra Department of Culture and Heritage, 1993
+- Commissioned by the Solterra Department of Culture and Heritage, 1993
 
 **Player Input Options**
 
@@ -59,15 +59,15 @@ The Bell of the Sixth Wind
 
 High above Caldero, in the northern tower of the Palacio de la Guardia, hangs a bell unlike any other.
 
-Its tone is said to echo not through air, but through memory — a sound not heard, but felt.
+Its tone is said to echo not through air, but through memory - a sound not heard, but felt.
 
 Legends speak of the Six Winds, ancient and unseen forces that once whispered through the land, guiding the seers and stirring the souls of pilgrims. This bell, it is believed, tolls only for those who walk with open hearts and silent purpose.
 
 It has not rung in living memory. Yet still, each year, footsteps climb the spiral, not in expectation, but in reverence.
 
-May the silence remind us that some truths are not spoken — only understood.
+May the silence remind us that some truths are not spoken - only understood.
 
-— Commissioned by the Solterra Department of Culture and Heritage, 1987
+- Commissioned by the Solterra Department of Culture and Heritage, 1987
 
 **Player Input Options**
 

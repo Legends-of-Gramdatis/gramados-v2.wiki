@@ -24,8 +24,8 @@
 
 **Player Input Options**
 
-* *pick up* (quests) — opens **pb_first_2** (`151`)
-* *pick up* (quests) — opens **pb_first_2_alt** (`152`)
+* *pick up* (quests) - opens **pb_first_2** (`151`)
+* *pick up* (quests) - opens **pb_first_2_alt** (`152`)
 * *ignore* (close)
 
 ---
@@ -71,7 +71,7 @@
 
 **Player Input Options**
 
-* Oh? Tell me more (cont.) — opens **pb_first_3** (`153`)
+* Oh? Tell me more (cont.) - opens **pb_first_3** (`153`)
 * What!? No way, I don't know what you're talking about! *hang up* (cancel)
 
 ---
@@ -97,7 +97,7 @@
 
 **Player Input Options**
 
-* Oh fine, tell me more (cont.) — opens **pb_first_3** (`153`)
+* Oh fine, tell me more (cont.) - opens **pb_first_3** (`153`)
 * *hang up* (close)
 
 ---

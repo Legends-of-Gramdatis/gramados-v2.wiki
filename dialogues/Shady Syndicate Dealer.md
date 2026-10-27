@@ -19,4 +19,4 @@ It's too light out to conduct our business at the moment. Come back at night.
 
 **Player Input Options**
 
-* Talk — disabled
+* Talk - disabled

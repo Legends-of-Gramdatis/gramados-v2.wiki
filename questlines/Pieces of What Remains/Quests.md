@@ -50,11 +50,11 @@ I handed Marcel the whitewall. He held it like something sacred - like a piece o
 
 **Quest Log**
 
-Remy handed me an old key and pointed toward the garage where he once worked. It’s boarded up and mostly collapsed, but somewhere inside, there’s a tool he left behind—a wrench that meant a lot to him. He says I’ll know it when I see it. I hope the place hasn’t swallowed it completely.
+Remy handed me an old key and pointed toward the garage where he once worked. It’s boarded up and mostly collapsed, but somewhere inside, there’s a tool he left behind-a wrench that meant a lot to him. He says I’ll know it when I see it. I hope the place hasn’t swallowed it completely.
 
 **Objective**
 
-* Collect 1 × `variedcommodities:wrench` — **Old Remy's Wrench** — A heavy, oil-stained tool with a smooth grip. The initials R.D. are carved faintly near the handle. "It fixed more than cars—it held a life together."
+* Collect 1 × `variedcommodities:wrench` - **Old Remy's Wrench** - A heavy, oil-stained tool with a smooth grip. The initials R.D. are carved faintly near the handle. "It fixed more than cars-it held a life together."
 * Required items are consumed when the quest completes.
 
 **Completion**
@@ -64,7 +64,7 @@ Remy handed me an old key and pointed toward the garage where he once worked. It
 
 **On Completion**
 
-There’s a weight to the wrench, more than just the metal. When I give it back to Remy, he holds it like it’s a piece of himself. His silence says more than thanks ever could. I don’t think this is just about cars anymore. He’s remembering the better times—one last fix before letting go.
+There’s a weight to the wrench, more than just the metal. When I give it back to Remy, he holds it like it’s a piece of himself. His silence says more than thanks ever could. I don’t think this is just about cars anymore. He’s remembering the better times-one last fix before letting go.
 
 **Reward**
 
@@ -85,7 +85,7 @@ There’s a weight to the wrench, more than just the metal. When I give it back 
 
 **Quest Log**
 
-Marcel didn’t ask me to, but something in the way he spoke about the music — and that burnt house down Drabus Street — made me want to look.
+Marcel didn’t ask me to, but something in the way he spoke about the music - and that burnt house down Drabus Street - made me want to look.
 
 There might still be something left among the ashes. A cassette, a sound, a feeling...
 

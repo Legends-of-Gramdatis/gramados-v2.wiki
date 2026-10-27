@@ -884,8 +884,8 @@ After a meticulous search of the park, I've discovered a wallet containing the a
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:satchel` — **Assaulter's Wallet** — Found at Serenity Court
-  * 1 × `variedcommodities:money` — **Money** — 20G
+  * 1 × `variedcommodities:satchel` - **Assaulter's Wallet** - Found at Serenity Court
+  * 1 × `variedcommodities:money` - **Money** - 20G
 * XP: 0
 
 **Repeatability**
@@ -908,7 +908,7 @@ I should return the wallet containing the assailant's identification papers to t
 
 **Objective**
 
-* Collect 1 × `variedcommodities:satchel` — **Assaulter's Wallet** — Found at Serenity Court
+* Collect 1 × `variedcommodities:satchel` - **Assaulter's Wallet** - Found at Serenity Court
 * Required items are consumed when the quest completes.
 
 **Completion**
@@ -1084,7 +1084,7 @@ I've successfully apprehended the thief and recovered the stolen bag. The thief 
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:bag` — **Ms. Beatrice Johnson's bag** — Recovered from bag thief
+  * 1 × `variedcommodities:bag` - **Ms. Beatrice Johnson's bag** - Recovered from bag thief
 * XP: 0
 
 **Repeatability**
@@ -1107,7 +1107,7 @@ With the thief apprehended and the stolen bag recovered, it's time to return it 
 
 **Objective**
 
-* Collect 1 × `variedcommodities:bag` — **Ms. Beatrice Johnson's bag** — Recovered from bag thief
+* Collect 1 × `variedcommodities:bag` - **Ms. Beatrice Johnson's bag** - Recovered from bag thief
 * Required items are consumed when the quest completes.
 
 **Completion**
@@ -1122,7 +1122,7 @@ I've returned the stolen bag to Ms. Beatrice Johnson, ensuring her well-being an
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:money` — **Money** — 50G
+  * 1 × `variedcommodities:money` - **Money** - 50G
 * XP: 0
 
 **Repeatability**
@@ -1169,7 +1169,7 @@ Message:
 
 **On Completion**
 
-I’ve reported the successful capture of the thief and the recovery of the stolen bag to Officer Reynolds. He was pleased with the outcome. As I was leaving, I received a notification of a new mail—seems like there’s another task waiting for me. Time to check my mailbox and see what’s next.
+I’ve reported the successful capture of the thief and the recovery of the stolen bag to Officer Reynolds. He was pleased with the outcome. As I was leaving, I received a notification of a new mail-seems like there’s another task waiting for me. Time to check my mailbox and see what’s next.
 
 **Reward**
 
@@ -1244,7 +1244,7 @@ The Personal Defense Permit is issued to responsible citizens who have demonstra
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:blueprint` — **Personal Defense Permit 锂** — The Personal Defense Permit (PDP) is issued to responsible citizens who have demonstrated the need and capacity to carry small firearms for self-defense. With rising concerns for personal safety in both urban and rural areas, this permit grants individuals the right to protect themselves while also emphasizing the importance of responsible firearm handling and compliance with Gramados laws.
+  * 1 × `variedcommodities:blueprint` - **Personal Defense Permit 锂** - The Personal Defense Permit (PDP) is issued to responsible citizens who have demonstrated the need and capacity to carry small firearms for self-defense. With rising concerns for personal safety in both urban and rural areas, this permit grants individuals the right to protect themselves while also emphasizing the importance of responsible firearm handling and compliance with Gramados laws.
 * XP: 0
 
 **Repeatability**

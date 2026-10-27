@@ -1,4 +1,4 @@
-# 🗺️ Legends of Gramdatis – Island Overview
+# 🗺️ Legends of Gramdatis - Island Overview
 
 This document provides a structured overview of all currently defined islands within the Gramados universe. Each entry includes geographic, economic, and cultural notes, as well as notable landmarks.
 

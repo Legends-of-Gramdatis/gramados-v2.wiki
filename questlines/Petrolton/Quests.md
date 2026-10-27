@@ -39,8 +39,8 @@ Thank you, just in time as well! Somebody ordered a fish delish dish! But betwee
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:money` — **Money** — 20G
-  * 1 × `harvestcraft:surfandturfitem` — **Fish Delish**
+  * 1 × `variedcommodities:money` - **Money** - 20G
+  * 1 × `harvestcraft:surfandturfitem` - **Fish Delish**
 * XP: 5
 
 **Repeatability**
@@ -115,7 +115,7 @@ Take this for- *hic* ..payment. I don't want it.
 **Reward**
 
 * Items:
-  * 1 × `mts:ivv.shovel` — **Hobo Shovel** — ...what? Try not to run with it.
+  * 1 × `mts:ivv.shovel` - **Hobo Shovel** - ...what? Try not to run with it.
 * XP: 7
 
 **Repeatability**

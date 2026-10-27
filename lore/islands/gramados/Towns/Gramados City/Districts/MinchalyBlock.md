@@ -1,7 +1,7 @@
-# 🏛️ Minchaly Block – District of Gramados City
+# 🏛️ Minchaly Block - District of Gramados City
 
 ## 🌄 General Presentation
-Minchaly Block is a massive brutalist housing district built in the 1950s–60s for workers. It is now known for its dense concrete blocks, underground black markets, and tense atmosphere, but is slowly being renovated.
+Minchaly Block is a massive brutalist housing district built in the 1950s-60s for workers. It is now known for its dense concrete blocks, underground black markets, and tense atmosphere, but is slowly being renovated.
 
 ---
 

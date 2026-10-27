@@ -15,7 +15,7 @@ Welcome to the Greenfield Hire Agency. If you are looking for work on this islan
 
 **Player Input Options**
 
-* What do you mean by "how employment works"? — opens **p0-2** (`619`)
+* What do you mean by "how employment works"? - opens **p0-2** (`619`)
 
 ---
 
@@ -31,7 +31,7 @@ A tour is a good place to start. I will show you how work is structured here on 
 
 **Player Input Options**
 
-* Alright, show me. — opens **p1-2 Tour** (`625`)
+* Alright, show me. - opens **p1-2 Tour** (`625`)
 
 ---
 
@@ -51,7 +51,7 @@ You want to register for a profession. I can guide you through what is available
 
 **Player Input Options**
 
-* What can I register for? — opens **p2-2 Join Choice** (`645`)
+* What can I register for? - opens **p2-2 Join Choice** (`645`)
 
 ---
 
@@ -71,7 +71,7 @@ You want to leave a profession. I can record that for you.
 
 **Player Input Options**
 
-* What can I leave? — opens **p3-2 Leave Jobs List** (`651`)
+* What can I leave? - opens **p3-2 Leave Jobs List** (`651`)
 
 ---
 
@@ -87,7 +87,7 @@ Not every profession is entered the same way. Some lines of work can be declared
 
 **Player Input Options**
 
-* So some jobs are open right away, and others are not? — opens **p0-3** (`624`)
+* So some jobs are open right away, and others are not? - opens **p0-3** (`624`)
 
 ---
 
@@ -103,9 +103,9 @@ I can give you a tour of the work available on Greenfield, help you join a profe
 
 **Player Input Options**
 
-* I would like a tour first. — opens **p1-1 Tour** (`616`)
-* I want to join a job. — opens **p2-1 Join Entry** (`617`)
-* I want to leave a job. — opens **p3-1 Leave Entry** (`618`)
+* I would like a tour first. - opens **p1-1 Tour** (`616`)
+* I want to join a job. - opens **p2-1 Join Entry** (`617`)
+* I want to leave a job. - opens **p3-1 Leave Entry** (`618`)
 
 ---
 
@@ -125,10 +125,10 @@ Welcome back to the Greenfield Hire Agency. Do you want to review available work
 
 **Player Input Options**
 
-* I would like a tour first. — opens **p1-6 Tour Choice** (`629`)
-* I want to join a job. — opens **p2-1 Join Entry** (`617`)
-* I want to leave a job. — opens **p3-1 Leave Entry** (`618`)
-* Remind me how employment works. — opens **p0-2** (`619`)
+* I would like a tour first. - opens **p1-6 Tour Choice** (`629`)
+* I want to join a job. - opens **p2-1 Join Entry** (`617`)
+* I want to leave a job. - opens **p3-1 Leave Entry** (`618`)
+* Remind me how employment works. - opens **p0-2** (`619`)
 
 ---
 
@@ -144,7 +144,7 @@ That is correct. My role is to guide you through what is available, help you ent
 
 **Player Input Options**
 
-* Alright. What can I ask you to do? — opens **p0.1 Hub first time** (`621`)
+* Alright. What can I ask you to do? - opens **p0.1 Hub first time** (`621`)
 
 ---
 
@@ -160,7 +160,7 @@ You will not be taking any position yet. This is only to help you understand wha
 
 **Player Input Options**
 
-* Good, I want to understand first. — opens **p1-3 Tour** (`626`)
+* Good, I want to understand first. - opens **p1-3 Tour** (`626`)
 
 ---
 
@@ -176,7 +176,7 @@ Work on this island follows two main approaches. Understanding the difference wi
 
 **Player Input Options**
 
-* What are those two approaches? — opens **p1-4 Tour Explain** (`627`)
+* What are those two approaches? - opens **p1-4 Tour Explain** (`627`)
 
 ---
 
@@ -194,7 +194,7 @@ Others require something more - experience, ownership, or proof that you are cap
 
 **Player Input Options**
 
-* So it's immediate work versus earned work? — opens **p1-5 Tour Explain** (`628`)
+* So it's immediate work versus earned work? - opens **p1-5 Tour Explain** (`628`)
 
 ---
 
@@ -210,7 +210,7 @@ That is one way to put it. Both paths are important, and many people move betwee
 
 **Player Input Options**
 
-* I would like to see an example. — opens **p1-6 Tour Choice** (`629`)
+* I would like to see an example. - opens **p1-6 Tour Choice** (`629`)
 
 ---
 
@@ -226,8 +226,8 @@ We can begin with work that is immediately available, or look at paths that must
 
 **Player Input Options**
 
-* Show me work I can start immediately. — opens **p1.1-1 Tour Accessible Jobs List** (`632`)
-* Show me work I need to unlock. — dialogue
+* Show me work I can start immediately. - opens **p1.1-1 Tour Accessible Jobs List** (`632`)
+* Show me work I need to unlock. - dialogue
 
 ---
 
@@ -243,7 +243,7 @@ The lumberjack works at the lumberyard, where specific tree species are planted 
 
 **Player Input Options**
 
-* How does that work in practice? — opens **p1.1.1-2 Tour Lumberjack** (`633`)
+* How does that work in practice? - opens **p1.1.1-2 Tour Lumberjack** (`633`)
 
 ---
 
@@ -265,8 +265,8 @@ Here are a few examples available on Greenfield.
 
 **Player Input Options**
 
-* What does lumberjack work involve? — opens **p1.1.1-1 Tour Lumberjack** (`630`)
-* What does [job name] work involve? — disabled
+* What does lumberjack work involve? - opens **p1.1.1-1 Tour Lumberjack** (`630`)
+* What does [job name] work involve? - disabled
 
 ---
 
@@ -282,7 +282,7 @@ You plant, cut, and collect logs, then bring them to the appropriate place for p
 
 **Player Input Options**
 
-* I understand. What should I do now? — opens **p1.1.1-3 Tour Lumberjack** (`634`)
+* I understand. What should I do now? - opens **p1.1.1-3 Tour Lumberjack** (`634`)
 
 ---
 
@@ -318,8 +318,8 @@ Some work can be declared immediately. Other paths require ownership, experience
 
 **Player Input Options**
 
-* Show me work I can start immediately. — opens **p2.1-1 Join Accessible** (`646`)
-* Show me work I need to unlock. — opens **p2.2-1 Join Unlockable** (`649`)
+* Show me work I can start immediately. - opens **p2.1-1 Join Accessible** (`646`)
+* Show me work I need to unlock. - opens **p2.2-1 Join Unlockable** (`649`)
 
 ---
 
@@ -335,9 +335,9 @@ These roles can be declared right away. You can begin working as soon as you are
 
 **Player Input Options**
 
-* I want to become a lumberjack. — opens **p2.1.1-1 Join Lumberjack Confirm** (`647`)
-* Tell me more before I decide. — opens **p1.1-1 Tour Accessible Jobs List** (`632`)
-* I changed my mind. — opens **p0.2 Hub repeat** (`622`)
+* I want to become a lumberjack. - opens **p2.1.1-1 Join Lumberjack Confirm** (`647`)
+* Tell me more before I decide. - opens **p1.1-1 Tour Accessible Jobs List** (`632`)
+* I changed my mind. - opens **p0.2 Hub repeat** (`622`)
 
 ---
 
@@ -357,8 +357,8 @@ You wish to register as a lumberjack. This will allow you to officially sell har
 
 **Player Input Options**
 
-* Yes, register me as a lumberjack. — opens **Getting Hired (Lumberjack Greenfield)** (`56`)
-* Not yet, I have a question. — opens **p2.1.1-2 Join Lumberjack Info** (`648`)
+* Yes, register me as a lumberjack. - opens **Getting Hired (Lumberjack Greenfield)** (`56`)
+* Not yet, I have a question. - opens **p2.1.1-2 Join Lumberjack Info** (`648`)
 
 ---
 
@@ -376,7 +376,7 @@ You are free to organize your work as you see fit.
 
 **Player Input Options**
 
-* Alright, register me. — opens **Getting Hired (Lumberjack Greenfield)** (`56`)
+* Alright, register me. - opens **Getting Hired (Lumberjack Greenfield)** (`56`)
 * I will come back later.
 
 ---
@@ -393,8 +393,8 @@ These professions require more than registration. You must first meet their cond
 
 **Player Input Options**
 
-* What kind of conditions? — opens **p2.2-2 Join Unlockable Explain** (`650`)
-* I understand. — opens **p0.2 Hub repeat** (`622`)
+* What kind of conditions? - opens **p2.2-2 Join Unlockable Explain** (`650`)
+* I understand. - opens **p0.2 Hub repeat** (`622`)
 
 ---
 
@@ -426,12 +426,12 @@ Here are the professions you are currently registered in.
 
 **Player Input Options**
 
-* I want to leave the lumberjack profession. — opens **p3.1.1-1 Leave Lumberjack Confirm** (`652`)
-* I want to leave the [job name] profession. — opens **p0.2 Hub repeat** (`622`); disabled
-* I want to leave the [job name] profession. — disabled
-* I want to leave the [job name] profession. — disabled
-* I want to leave the [job name] profession. — disabled
-* I changed my mind. — opens **p0.2 Hub repeat** (`622`)
+* I want to leave the lumberjack profession. - opens **p3.1.1-1 Leave Lumberjack Confirm** (`652`)
+* I want to leave the [job name] profession. - opens **p0.2 Hub repeat** (`622`); disabled
+* I want to leave the [job name] profession. - disabled
+* I want to leave the [job name] profession. - disabled
+* I want to leave the [job name] profession. - disabled
+* I changed my mind. - opens **p0.2 Hub repeat** (`622`)
 
 ---
 
@@ -451,7 +451,7 @@ You are registered as a lumberjack. Leaving this profession will prevent you fro
 
 **Player Input Options**
 
-* I still want to leave. — opens **p3.1.1-2 Leave Lumberjack Warning** (`653`)
+* I still want to leave. - opens **p3.1.1-2 Leave Lumberjack Warning** (`653`)
 * I will keep working for now.
 
 ---
@@ -470,7 +470,7 @@ If you joined recently, this request will be refused.
 
 **Player Input Options**
 
-* Understood. Proceed anyway. — opens **Quitting (Greenfield Lumberjack)** (`442`)
+* Understood. Proceed anyway. - opens **Quitting (Greenfield Lumberjack)** (`442`)
 * I will wait.
 
 ---
@@ -492,7 +492,7 @@ You must be here from the hiring agency. This is the Timber Creek office, where 
 
 **Player Input Options**
 
-* Yes, I was sent here to learn about the work. — opens **rep intro 2** (`636`)
+* Yes, I was sent here to learn about the work. - opens **rep intro 2** (`636`)
 
 ---
 
@@ -508,7 +508,7 @@ We handle tools, equipment, and saplings here. The wood itself comes from the lu
 
 **Player Input Options**
 
-* Where does the wood go after that? — opens **rep intro 3** (`637`)
+* Where does the wood go after that? - opens **rep intro 3** (`637`)
 
 ---
 
@@ -547,7 +547,7 @@ You’ve seen the warehouse. That is where your work is turned into earnings.
 
 **Player Input Options**
 
-* Yes, I saw the trailer and the crates. — opens **rep process 2** (`639`)
+* Yes, I saw the trailer and the crates. - opens **rep process 2** (`639`)
 
 ---
 
@@ -563,7 +563,7 @@ You gather logs, pack them into crates, and sell them there. Only prepared crate
 
 **Player Input Options**
 
-* Is there more to it? — opens **rep process 3** (`640`)
+* Is there more to it? - opens **rep process 3** (`640`)
 
 ---
 
@@ -579,7 +579,7 @@ Different tree species have different values, and those values change over time.
 
 **Player Input Options**
 
-* So I should vary what I harvest? — opens **rep process 4** (`641`)
+* So I should vary what I harvest? - opens **rep process 4** (`641`)
 
 ---
 
@@ -618,7 +618,7 @@ You’ve seen the lumberyard. That is where the trees are planted and harvested.
 
 **Player Input Options**
 
-* Yes, I understand how the work is done. — opens **rep final 2** (`643`)
+* Yes, I understand how the work is done. - opens **rep final 2** (`643`)
 
 ---
 
@@ -634,7 +634,7 @@ You can purchase axes, saplings, and equipment here. Some trees require more spa
 
 **Player Input Options**
 
-* There is more to it than I thought. — opens **rep final 3** (`644`)
+* There is more to it than I thought. - opens **rep final 3** (`644`)
 
 ---
 

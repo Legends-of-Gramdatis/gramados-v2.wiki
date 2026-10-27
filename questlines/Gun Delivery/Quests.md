@@ -33,7 +33,7 @@ Here, get yourself a drink with that cash.
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:money` — **Money** — 10G
+  * 1 × `variedcommodities:money` - **Money** - 10G
 * XP: 0
 * Faction `2`: -300 points
 * Faction `7`: +10 points

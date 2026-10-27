@@ -21,7 +21,7 @@ I'd really need some [insert item] to get the power production back and working,
 
 **Player Input Options**
 
-* >> Of course! [Quest] — opens **Mechanic_Quest_1_Accept** (`48`)
+* >> Of course! [Quest] - opens **Mechanic_Quest_1_Accept** (`48`)
 * Reather not..
 
 ---
@@ -42,8 +42,8 @@ Hey there pal. I'm just a mechanic keeping the wiring intact...
 
 **Player Input Options**
 
-* Would you need anything? — opens **Mechanic_Bring_Materials_Quest** (`44`)
-* How is the status of the wiring? — dialogue
+* Would you need anything? - opens **Mechanic_Bring_Materials_Quest** (`44`)
+* How is the status of the wiring? - dialogue
 
 ---
 
@@ -63,8 +63,8 @@ It's the military mechanic, he's tending to some wiring and barely noticing you.
 
 **Player Input Options**
 
-* x Talk to him [Req. Positive Military Rep.] — opens **Mechanic_Not_Possible** (`47`)
-* ! Talk to Him [Req. Positive Military Rep] — opens **Mechanic_Base** (`45`)
+* x Talk to him [Req. Positive Military Rep.] - opens **Mechanic_Not_Possible** (`47`)
+* ! Talk to Him [Req. Positive Military Rep] - opens **Mechanic_Base** (`45`)
 * Leave
 
 ---

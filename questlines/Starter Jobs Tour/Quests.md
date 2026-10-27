@@ -137,7 +137,7 @@ I’ve returned to the Gramados Hiring Manager at the Gramados City Hiring Agenc
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:plans` — **Money** — 1K
+  * 1 × `variedcommodities:plans` - **Money** - 1K
 * XP: 0
 
 **Repeatability**

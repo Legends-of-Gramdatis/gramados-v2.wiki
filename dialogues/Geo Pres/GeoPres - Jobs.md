@@ -245,9 +245,9 @@ These notes are not player-facing dialogue.
 
 | Origin | Target |
 |---|---|
-| `GI.H0 - Gramados Island Guide` — **Jobs and opportunities** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
-| `GI.T0 - Exploring Gramados Island` — **Jobs and opportunities** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
-| General Jobs and Professions tutorial — local opportunities | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
+| `GI.H0 - Gramados Island Guide` - **Jobs and opportunities** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
+| `GI.T0 - Exploring Gramados Island` - **Jobs and opportunities** | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
+| General Jobs and Professions tutorial - local opportunities | `GIJ.0 - Jobs and Opportunities on Gramados Island` (`123`) |
 
 Town Hall welcome pages now lead to `GI.H0` instead of linking directly to the jobs dialogue. Dialogue `732` remains the Starter Jobs selector as `GIJ.S0`.
 

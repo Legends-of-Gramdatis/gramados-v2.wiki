@@ -18,7 +18,7 @@ As the central hub of the archipelago, **Gramados Island** houses **Gramados Cit
 **Notable Locations**:
 - **Gramados City**: A bustling urban center known for its vibrant industrial zone and headquarters of the archipelago’s most influential institutions.
   
-**WIP** – Additional details on historical landmarks and events are in progress.
+**WIP** - Additional details on historical landmarks and events are in progress.
 
 ---
 
@@ -58,14 +58,14 @@ The 19th century saw the rise of a large industrial establishment in Chaseals, b
 ### **Greenfield Island**
 A rural, tranquil island devoted to farming and lumber production, **Greenfield Island** offers a serene lifestyle in contrast to the industrial zones of Rivetshore and Farmiston. Here, players can explore simpler, hands-on activities like agriculture and forestry within a peaceful community.
 
-**WIP** – Additional lore and historical figures will be added soon.
+**WIP** - Additional lore and historical figures will be added soon.
 
 ---
 
 ### **Allenis Island**
 Known for its luxury and elegance, **Allenis Island** is a premier destination in the archipelago, specializing in the production of wine and premium meats. Its idyllic vineyards and elite estates attract the wealthiest individuals across Gramados, serving as the site of lavish gatherings and high-end trade.
 
-**WIP** – Further details on the island’s economic and social significance are under development.
+**WIP** - Further details on the island’s economic and social significance are under development.
 
 ---
 

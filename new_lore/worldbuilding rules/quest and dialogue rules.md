@@ -16,7 +16,7 @@ Each quest must include:
 3. **Completion Text**
 
    * Also written in **first-person**.
-   * Should feel reflective, concluding, or emotional — depending on the tone of the quest.
+   * Should feel reflective, concluding, or emotional - depending on the tone of the quest.
    * For **“give item” quests**, the completion text comes **before** the resulting dialogue.
    * For **“dialogue” quests**, the completion text comes **after** the final page of dialogue.
 
@@ -41,7 +41,7 @@ Each dialogue must:
 
    * A **Page Title** (a unique name for each).
    * A **Text** field (what the NPC says).
-   * A **Player Input** (usually one linear response, in some cases 2–6 when logical).
+   * A **Player Input** (usually one linear response, in some cases 2-6 when logical).
 
 2. Use **consistent formatting**:
 

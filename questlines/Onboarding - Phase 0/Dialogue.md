@@ -15,7 +15,7 @@ Welcome to the Zarnivik Office. You've arrived as a new immigrant, yes? Please r
 
 **Player Input Options**
 
-* Yes, I've just arrived. What happens now? — opens **Registration** (`594`)
+* Yes, I've just arrived. What happens now? - opens **Registration** (`594`)
 
 ---
 
@@ -31,7 +31,7 @@ We'll register you under temporary residency. A state-run hotel room will be ass
 
 **Player Input Options**
 
-* So I'll have a place to stay right away? — opens **Starter Support** (`595`)
+* So I'll have a place to stay right away? - opens **Starter Support** (`595`)
 
 ---
 
@@ -47,7 +47,7 @@ Correct. You'll receive basic tools to move around: a bike for transport and a w
 
 **Player Input Options**
 
-* That sounds fair. What do I do after I leave here? — opens **Orientation** (`596`)
+* That sounds fair. What do I do after I leave here? - opens **Orientation** (`596`)
 
 ---
 
@@ -63,7 +63,7 @@ After processing, you'll be escorted to the state hotel. Find your assigned room
 
 **Player Input Options**
 
-* Understood. I'm ready to begin. — opens **Quest Start** (`597`)
+* Understood. I'm ready to begin. - opens **Quest Start** (`597`)
 
 ---
 

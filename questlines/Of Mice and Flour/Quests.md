@@ -29,7 +29,7 @@ I found the pitchfork just where he said it’d be. Let’s deal with those Gran
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:stone_trident` — **Pitchfork**
+  * 1 × `variedcommodities:stone_trident` - **Pitchfork**
 * XP: 0
 
 **Repeatability**
@@ -103,7 +103,7 @@ Julien seemed relieved. Hopefully this buys him some time before the next infest
 
 * Items:
   * 1 × `minecraft:cookie`
-  * 3 × `minecraft:bread` — **Small Bread Loaf**
+  * 3 × `minecraft:bread` - **Small Bread Loaf**
 * XP: 3
 
 **Repeatability**

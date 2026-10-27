@@ -21,7 +21,7 @@ Before we proceed, here's what you can do:
 
 1. You can take a tour of the starter worksites to get a feel for the jobs available here.
 
-2. If you've already completed the tour, you can ask me directly to get hired for one of the jobs—provided you don't already have one.
+2. If you've already completed the tour, you can ask me directly to get hired for one of the jobs-provided you don't already have one.
 
 3. If you currently have a job on this island and want to switch, you can choose to quit your job. Just remember, you can only quit after holding the job for at least 1 real-life day.
 
@@ -29,9 +29,9 @@ Also, keep in mind: you can only have one starter job per region. But you're fre
 
 **Player Input Options**
 
-* I'd like to take a tour of the worksites. — opens **p1 - Tour of the Starter Worksites** (`370`)
-* I'm ready to get hired for a job. — opens **p2 - Get Hired for a Job** (`371`)
-* I want to quit my current job. — opens **p3 - Quit Your Job** (`376`)
+* I'd like to take a tour of the worksites. - opens **p1 - Tour of the Starter Worksites** (`370`)
+* I'm ready to get hired for a job. - opens **p2 - Get Hired for a Job** (`371`)
+* I want to quit my current job. - opens **p3 - Quit Your Job** (`376`)
 
 ---
 
@@ -77,9 +77,9 @@ Now that you've seen what Gramados has to offer, it's time to get you hired! Sel
 
 **Player Input Options**
 
-* I want to be a Lumberjack. — opens **Getting Hired (Lumberjack Gramados)** (`59`)
-* I want to work at the Concrete Factory. — opens **Getting Hired (Concrete Gramados)** (`54`)
-* I want to work at the Terracotta Factory. — opens **Getting Hired (Gramados Terracotta)** (`61`)
+* I want to be a Lumberjack. - opens **Getting Hired (Lumberjack Gramados)** (`59`)
+* I want to work at the Concrete Factory. - opens **Getting Hired (Concrete Gramados)** (`54`)
+* I want to work at the Terracotta Factory. - opens **Getting Hired (Gramados Terracotta)** (`61`)
 
 ---
 
@@ -99,8 +99,8 @@ So, you want to quit your current job? That's fine, but remember: you can only q
 
 **Player Input Options**
 
-* Yes, I want to quit my job. — opens **p3.1 - Confirm Job Quitting** (`446`)
-* No, I've changed my mind. — opens **p3.2 - Cancel Quit Starter Job** (`378`)
+* Yes, I want to quit my job. - opens **p3.1 - Confirm Job Quitting** (`446`)
+* No, I've changed my mind. - opens **p3.2 - Cancel Quit Starter Job** (`378`)
 
 ---
 
@@ -158,6 +158,6 @@ What job do you wish to quit?
 
 **Player Input Options**
 
-* I want to quit Gramados Lumberjack — opens **Quitting (Gramados Lumberjack)** (`441`)
-* I want to quit Gramados Terracotta Factory — opens **Quitting (Gramados Terracotta)** (`445`)
-* I want to quit Gramados Concrete Factory — opens **Quitting (Gramados Concrete)** (`436`)
+* I want to quit Gramados Lumberjack - opens **Quitting (Gramados Lumberjack)** (`441`)
+* I want to quit Gramados Terracotta Factory - opens **Quitting (Gramados Terracotta)** (`445`)
+* I want to quit Gramados Concrete Factory - opens **Quitting (Gramados Concrete)** (`436`)

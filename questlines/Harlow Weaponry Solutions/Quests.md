@@ -24,7 +24,7 @@ I’ve been hired by Clayton Harlow of Harlow Weaponry Solutions to eliminate 10
 
 **On Completion**
 
-I’ve taken down the 10 bandits in Minchally Block. I also found part of the stolen shipment—4 Desert Eagles and some ammo. I can return to Clayton Harlow to report the job. I’ll have to decide if I want to give back the recovered cargo or just report the kills.
+I’ve taken down the 10 bandits in Minchally Block. I also found part of the stolen shipment-4 Desert Eagles and some ammo. I can return to Clayton Harlow to report the job. I’ll have to decide if I want to give back the recovered cargo or just report the kills.
 
 **Reward**
 
@@ -73,7 +73,7 @@ I returned to Clayton Harlow to report the successful elimination of the bandits
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:plans` — **Money** — 10K
+  * 1 × `variedcommodities:plans` - **Money** - 10K
 * XP: 0
 
 **Repeatability**
@@ -113,7 +113,7 @@ I returned to Clayton Harlow and reported that I had not only killed the 10 band
 **Reward**
 
 * Items:
-  * 5 × `variedcommodities:plans` — **Money** — 1K
+  * 5 × `variedcommodities:plans` - **Money** - 1K
 * XP: 20
 
 **Repeatability**

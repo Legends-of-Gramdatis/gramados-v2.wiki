@@ -15,7 +15,7 @@ Mira told me about the legendary "Valencian Fire Zest," a spicy citrus drink sol
 
 **Objective**
 
-* Collect 1 × `harvestcraft:sweetteaitem` — **Valencian Fire Zest** — Café Valencia's signature drink. A frozen citrus blend with a pepper twist, meant to kick twice - first sweet, then fire. "Burn bright, drink bold."
+* Collect 1 × `harvestcraft:sweetteaitem` - **Valencian Fire Zest** - Café Valencia's signature drink. A frozen citrus blend with a pepper twist, meant to kick twice - first sweet, then fire. "Burn bright, drink bold."
 * Required items are kept when the quest completes.
 
 **Completion**

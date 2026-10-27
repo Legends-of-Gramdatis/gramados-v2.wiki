@@ -23,7 +23,7 @@ Not you, don’t worry. Just the kind of items that shine a bit too brightly to 
 
 **Player Input Options**
 
-* What do you actually do here? — opens **A Professional Line** (`558`)
+* What do you actually do here? - opens **A Professional Line** (`558`)
 
 ---
 
@@ -49,7 +49,7 @@ Me? I know nothing.
 
 **Player Input Options**
 
-* How do I get started? — opens **Procedure and Precaution** (`559`)
+* How do I get started? - opens **Procedure and Precaution** (`559`)
 
 ---
 
@@ -73,7 +73,7 @@ After that, it’s your business. Not mine.
 
 **Player Input Options**
 
-* I have 10 levels. Let’s begin. — opens **Let the Light Speak** (`560`)
+* I have 10 levels. Let’s begin. - opens **Let the Light Speak** (`560`)
 * Wait, how many levels do I have again?
 
 ---
@@ -90,7 +90,7 @@ After that, it’s your business. Not mine.
 
 **NPC Text**
 
-Ah… very good. I can tell by your eyes—and your aura—you’re not new to this.
+Ah… very good. I can tell by your eyes-and your aura-you’re not new to this.
 
 Then let’s not waste time. Present your item. I’ll give you a fee. You decide if it’s worth the risk.
 
@@ -150,7 +150,7 @@ You walk in here, thinking we just buy rocks? That this is a pawn shop?
 
 **Player Input Options**
 
-* I know this isn't a pawn shop. — opens **No XP, No Business** (`564`)
+* I know this isn't a pawn shop. - opens **No XP, No Business** (`564`)
 
 ---
 
@@ -177,7 +177,7 @@ One item. One chance. If it sings, you walk out richer. If it doesn’t… well,
 
 **Player Input Options**
 
-* I'm ready to make a deal. — opens **Terms of the Trade** (`565`)
+* I'm ready to make a deal. - opens **Terms of the Trade** (`565`)
 
 ---
 
@@ -197,7 +197,7 @@ And for that, I need to see signs you’ve walked a path longer than five levels
 
 Come back when you’ve got §e16 experience levels§r.
 
-Until then, you’re not worth the risk — or the payout.
+Until then, you’re not worth the risk - or the payout.
 
 If you last that long, we might have something to talk about.
 
@@ -217,7 +217,7 @@ If you last that long, we might have something to talk about.
 
 Here’s how this works:
 
-You hand over §oone expertised item§r — not two, not a stack. I’ll give you what I think it’s worth. You take the money, no questions asked.
+You hand over §oone expertised item§r - not two, not a stack. I’ll give you what I think it’s worth. You take the money, no questions asked.
 
 Don’t ask for details. Don’t haggle.
 

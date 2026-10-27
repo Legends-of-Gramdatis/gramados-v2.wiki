@@ -35,7 +35,7 @@ But Seagull himself stood out: a gifted **tinkerer and mechanic**, known for fix
 
 The breakthrough came when a **car crashed near Trilnat**, and Seagull managed to **salvage the engine**. With that, he began crafting a **makeshift truck** using scrap wood and metal. Crude as it was, the vehicle moved.
 
-Despite its rough build, Seagull saw a need—and filled it. He offered **transport services** for the mine and **Ateliers de la Roche Brune**, becoming a **local logistics pioneer**.
+Despite its rough build, Seagull saw a need-and filled it. He offered **transport services** for the mine and **Ateliers de la Roche Brune**, becoming a **local logistics pioneer**.
 
 ---
 
@@ -49,7 +49,7 @@ Using his saved earnings, he **rebuilt a superior version**: a truck with **meta
 
 ### **The Investor and the Birth of Trin**
 
-During his next delivery, a **wealthy investor** noticed Seagull’s truck and offered to finance **three more builds**. Seagull constructed them **by hand in the family cellar**—all successful.
+During his next delivery, a **wealthy investor** noticed Seagull’s truck and offered to finance **three more builds**. Seagull constructed them **by hand in the family cellar**-all successful.
 
 Impressed, the investor backed further expansion. This marked the founding of the **Trin brand**, beginning with its first official model: the **Trin Trumon**, a compact utility truck inspired by 1930s design.
 
@@ -71,7 +71,7 @@ For decades, Trin focused on the evolving **Trumon line**, staying true to its w
 
 ### **Trouble and Transformation**
 
-By the **late 1970s**, the market had shifted—and Trin had not. Sales declined. Even ventures like the iconic **Footpather**, a small beach SUV from the 1960s, weren’t enough to revive interest.
+By the **late 1970s**, the market had shifted-and Trin had not. Sales declined. Even ventures like the iconic **Footpather**, a small beach SUV from the 1960s, weren’t enough to revive interest.
 
 On the brink of collapse, Trin made a **bold final gamble**:
 
@@ -87,4 +87,4 @@ In the **1980s**, Trin hit the market with **affordable, stylish vehicles** on a
 
 It worked.
 
-Trin rose from near-bankruptcy to become a **worldwide name**, built on scrap metal, a salvaged engine, and the determination of a rural mechanic from Trilnat—and born within the walls of a forgotten porcelain factory: **Ateliers de la Roche Brune**.
+Trin rose from near-bankruptcy to become a **worldwide name**, built on scrap metal, a salvaged engine, and the determination of a rural mechanic from Trilnat-and born within the walls of a forgotten porcelain factory: **Ateliers de la Roche Brune**.

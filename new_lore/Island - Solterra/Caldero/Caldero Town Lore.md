@@ -1,8 +1,8 @@
-# 🏘️ Caldero – Town Lore & Landmark Guide
+# 🏘️ Caldero - Town Lore & Landmark Guide
 
 ## 📌 Overview
 
-Caldero is the **heart of Solterra** — a town built where the **spring meets the stone**, shaped like a basin and filled with faith, daily rhythm, and layered time. From its **pedestrian paseo** to its **towering bell**, Caldero offers both mystery and warmth in equal measure.
+Caldero is the **heart of Solterra** - a town built where the **spring meets the stone**, shaped like a basin and filled with faith, daily rhythm, and layered time. From its **pedestrian paseo** to its **towering bell**, Caldero offers both mystery and warmth in equal measure.
 
 ---
 
@@ -12,11 +12,11 @@ Caldero is the **heart of Solterra** — a town built where the **spring meets t
 
 * Square keep now integrated into the town layout.
 * Contains the **Bell of the Sixth Wind** in its tower.
-* Now privately owned — players can **purchase it as real estate**.
+* Now privately owned - players can **purchase it as real estate**.
 
 **Lore:**
 
-> Its windows watch more than the street. Some say, the bell doesn't need to ring — it already knows.
+> Its windows watch more than the street. Some say, the bell doesn't need to ring - it already knows.
 
 ---
 

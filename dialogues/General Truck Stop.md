@@ -15,7 +15,7 @@ Welcome to our trucker stop hotel! Need a room for the night?
 
 **Player Input Options**
 
-* What are the prices? — opens **Clerk prices** (`217`)
+* What are the prices? - opens **Clerk prices** (`217`)
 * No thanks, good bye.
 
 ---

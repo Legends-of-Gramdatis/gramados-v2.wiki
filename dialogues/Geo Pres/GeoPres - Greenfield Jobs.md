@@ -175,9 +175,9 @@ These notes are not player-facing dialogue.
 
 | Origin | Target |
 |---|---|
-| `GF.H0 - Greenfield Island Guide` — **Jobs and opportunities** | `GFJ.0 - Jobs and Opportunities on Greenfield Island` (`111`) |
-| `GF.T0 - Exploring Greenfield Island` — **Jobs and opportunities** | `GFJ.0 - Jobs and Opportunities on Greenfield Island` (`111`) |
-| General Jobs and Professions tutorial — Greenfield opportunities | `GFJ.0 - Jobs and Opportunities on Greenfield Island` (`111`) |
+| `GF.H0 - Greenfield Island Guide` - **Jobs and opportunities** | `GFJ.0 - Jobs and Opportunities on Greenfield Island` (`111`) |
+| `GF.T0 - Exploring Greenfield Island` - **Jobs and opportunities** | `GFJ.0 - Jobs and Opportunities on Greenfield Island` (`111`) |
+| General Jobs and Professions tutorial - Greenfield opportunities | `GFJ.0 - Jobs and Opportunities on Greenfield Island` (`111`) |
 
 Town Hall welcome pages lead to `GF.H0` instead of linking directly to a local jobs page.
 

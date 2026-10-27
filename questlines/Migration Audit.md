@@ -46,7 +46,7 @@ The imported text is intentionally unchanged from the live files. These occurren
 
 | Record | Source | Outdated name | Current name |
 |---|---|---|---|
-| — | — | — | No known outdated names detected. |
+| - | - | - | No known outdated names detected. |
 
 ## Coverage Notes
 

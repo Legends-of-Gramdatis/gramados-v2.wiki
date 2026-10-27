@@ -24,7 +24,7 @@ The fountain at the south end of Paseo Caldero has stopped working. I should go 
 
 **On Completion**
 
-I found a damaged valve and some lodged debris — it looks fixable with basic tools and a new part.
+I found a damaged valve and some lodged debris - it looks fixable with basic tools and a new part.
 
 **Reward**
 
@@ -142,12 +142,12 @@ The fountain’s fixed. I should go tell Ernesto the good news.
 
 **On Completion**
 
-I told Ernesto the fountain’s working again. He seemed genuinely touched — maybe this little act meant more than I thought.
+I told Ernesto the fountain’s working again. He seemed genuinely touched - maybe this little act meant more than I thought.
 
 **Reward**
 
 * Items:
-  * 1 × `mts:mtsofficialpack.repairkit` — **Tinker’s Toolbox** — A well-worn kit filled with spare parts, old bolts, and Ernesto’s favorite screwdriver. It’s not fancy, but it gets the job done - just like him.
+  * 1 × `mts:mtsofficialpack.repairkit` - **Tinker’s Toolbox** - A well-worn kit filled with spare parts, old bolts, and Ernesto’s favorite screwdriver. It’s not fancy, but it gets the job done - just like him.
 * XP: 0
 
 **Repeatability**

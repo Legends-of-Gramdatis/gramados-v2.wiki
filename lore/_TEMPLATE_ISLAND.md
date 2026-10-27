@@ -1,4 +1,4 @@
-# 🏝️ \[Island Name] – Island Overview
+# 🏝️ \[Island Name] - Island Overview
 
 ## 🏛️ General Presentation
 

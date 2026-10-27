@@ -121,7 +121,7 @@ I've explored the museum and gained a deeper understanding of Gramados' military
 
 **Quest Log**
 
-After exploring the museum exhibits, I should return to Curator Evelyn Marston. She mentioned she'd have something for me once I finished the tour—likely a recommendation that I need to proceed further in the process of obtaining my Marksmanship License.
+After exploring the museum exhibits, I should return to Curator Evelyn Marston. She mentioned she'd have something for me once I finished the tour-likely a recommendation that I need to proceed further in the process of obtaining my Marksmanship License.
 
 **Objective**
 
@@ -139,7 +139,7 @@ Curator Evelyn Marston was pleased with my exploration of the museum and provide
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:plans` — **Curator's Recommendation Letter** — Endorsed by the War Museum for dedication to Gramados' legacy.
+  * 1 × `variedcommodities:plans` - **Curator's Recommendation Letter** - Endorsed by the War Museum for dedication to Gramados' legacy.
 * XP: 0
 
 **Repeatability**
@@ -162,7 +162,7 @@ I've completed my visit to the War Museum and received a recommendation letter f
 
 **Objective**
 
-* Collect 1 × `variedcommodities:plans` — **Curator's Recommendation Letter** — Endorsed by the War Museum for dedication to Gramados' legacy.
+* Collect 1 × `variedcommodities:plans` - **Curator's Recommendation Letter** - Endorsed by the War Museum for dedication to Gramados' legacy.
 * Required items are kept when the quest completes.
 
 **Completion**
@@ -646,7 +646,7 @@ I’ve successfully hunted the rare White Stag. I need to return to Ranger Samue
 **Reward**
 
 * Items:
-  * 1 × `betteranimalsplus:wolf_pelt_snowy` — **Rare White Stag Carcass** — Bring to Taxidermist to process
+  * 1 × `betteranimalsplus:wolf_pelt_snowy` - **Rare White Stag Carcass** - Bring to Taxidermist to process
 * XP: 0
 
 **Repeatability**
@@ -780,7 +780,7 @@ I need to deliver the White Stag's carcass to the taxidermist at the Truck Stop 
 
 **Objective**
 
-* Collect 1 × `betteranimalsplus:wolf_pelt_snowy` — **Rare White Stag Carcass** — Bring to Taxidermist to process
+* Collect 1 × `betteranimalsplus:wolf_pelt_snowy` - **Rare White Stag Carcass** - Bring to Taxidermist to process
 * Required items are consumed when the quest completes.
 
 **Completion**
@@ -843,7 +843,7 @@ Message:
 
 Attached items:
 
-* 1 × `betteranimalsplus:moosehead_3` — **Rare White Stag Trophy**
+* 1 × `betteranimalsplus:moosehead_3` - **Rare White Stag Trophy**
 
 **On Completion**
 
@@ -1037,7 +1037,7 @@ I’ve achieved a high score in the tournament, proving myself worthy among the 
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:letter` — **Tournament Score Card** — 锅 Victor Stone - 92 points 锊 锆 Lila Rivers - 89 points 锇 YOU! - 85 points  Honorable Mentions: 锈 Eli Thompson - 84 points
+  * 1 × `variedcommodities:letter` - **Tournament Score Card** - 锅 Victor Stone - 92 points 锊 锆 Lila Rivers - 89 points 锇 YOU! - 85 points  Honorable Mentions: 锈 Eli Thompson - 84 points
 * XP: 80
 
 **Repeatability**
@@ -1096,7 +1096,7 @@ With the tournament completed and my score secured, it’s time to return to Mar
 
 **Objective**
 
-* Collect 1 × `variedcommodities:letter` — **Tournament Score Card** — 锅 Victor Stone - 92 points 锊 锆 Lila Rivers - 89 points 锇 YOU! - 85 points  Honorable Mentions: 锈 Eli Thompson - 84 points
+* Collect 1 × `variedcommodities:letter` - **Tournament Score Card** - 锅 Victor Stone - 92 points 锊 锆 Lila Rivers - 89 points 锇 YOU! - 85 points  Honorable Mentions: 锈 Eli Thompson - 84 points
 * Required items are kept when the quest completes.
 
 **Completion**
@@ -1212,7 +1212,7 @@ I need to enter the main keep of Fort Harbenshire and meet Captain Adrian Falkne
 
 **On Completion**
 
-I’ve met Captain Adrian Falkner inside the main keep. His demeanor is all business—this is no ordinary test. He’s explained the first part of my final evaluation and provided me with a Dragunov rifle: Time to head to the shooting range.
+I’ve met Captain Adrian Falkner inside the main keep. His demeanor is all business-this is no ordinary test. He’s explained the first part of my final evaluation and provided me with a Dragunov rifle: Time to head to the shooting range.
 
 **Reward**
 
@@ -1386,7 +1386,7 @@ The defense simulation has started. Enemy robots are closing in from all directi
 
 **Quest Log**
 
-Waves of enemy robots are attacking from all sides, trying to reach Guardian-RX. I need to defend it by taking down these attackers as fast as I can. If I run low on ammo or health, I’ll need to scavenge the crates scattered around the ruins for supplies—ammunition, medical kits, and other essential resources. Once I’ve neutralized enough robots, the simulation will end.
+Waves of enemy robots are attacking from all sides, trying to reach Guardian-RX. I need to defend it by taking down these attackers as fast as I can. If I run low on ammo or health, I’ll need to scavenge the crates scattered around the ruins for supplies-ammunition, medical kits, and other essential resources. Once I’ve neutralized enough robots, the simulation will end.
 
 **Objective**
 
@@ -1492,7 +1492,7 @@ Message:
 
 Attached items:
 
-* 1 × `variedcommodities:plans` — **Final Test Results Letter** — You have passed! You have successfully defended Guardian-RX at Fort Harbenshire
+* 1 × `variedcommodities:plans` - **Final Test Results Letter** - You have passed! You have successfully defended Guardian-RX at Fort Harbenshire
 
 **On Completion**
 
@@ -1523,7 +1523,7 @@ My final score is being mailed to me. I need to visit any post office to collect
 
 **Objective**
 
-* Collect 1 × `variedcommodities:plans` — **Final Test Results Letter** — You have passed! You have successfully defended Guardian-RX at Fort Harbenshire
+* Collect 1 × `variedcommodities:plans` - **Final Test Results Letter** - You have passed! You have successfully defended Guardian-RX at Fort Harbenshire
 * Required items are kept when the quest completes.
 
 **Completion**
@@ -1628,7 +1628,7 @@ The Marksman License is a symbol of precision, discipline, and responsibility. O
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:blueprint` — **Marksman License 锂** — The Marksman License is a symbol of precision, discipline, and responsibility. Only a select few earn it, and those who do are often called upon for high-level tasks, competitive events, and professional hunting contracts. With this license, your reputation in the shooting community will grow, and doors to new challenges will open.
+  * 1 × `variedcommodities:blueprint` - **Marksman License 锂** - The Marksman License is a symbol of precision, discipline, and responsibility. Only a select few earn it, and those who do are often called upon for high-level tasks, competitive events, and professional hunting contracts. With this license, your reputation in the shooting community will grow, and doors to new challenges will open.
 * XP: 0
 
 **Repeatability**

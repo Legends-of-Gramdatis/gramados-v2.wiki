@@ -21,9 +21,9 @@ Ah, you must be the one with the Marksman License I've heard about. I'm Clayton 
 
 **Player Input Options**
 
-* What's the issue? — opens **p1.2** (`335`)
-* Not interested sorry. — disabled
-* [Report Danniel to the Police] — disabled
+* What's the issue? - opens **p1.2** (`335`)
+* Not interested sorry. - disabled
+* [Report Danniel to the Police] - disabled
 
 ---
 
@@ -39,7 +39,7 @@ We just had one of our delivery trucks ambushed by bandits while transporting a 
 
 **Player Input Options**
 
-* So, what do you need from me? — opens **p1.3** (`336`)
+* So, what do you need from me? - opens **p1.3** (`336`)
 
 ---
 
@@ -55,7 +55,7 @@ I need someone with real skills to handle this. I want you to track down those b
 
 **Player Input Options**
 
-* Consider it done. Where do I start? — opens **p1.4** (`337`)
+* Consider it done. Where do I start? - opens **p1.4** (`337`)
 
 ---
 
@@ -67,13 +67,13 @@ I need someone with real skills to handle this. I want you to track down those b
 
 **NPC Text**
 
-Last we tracked them, they were camped out near Minchally Block. Be careful—these aren't amateurs, they know their way around weapons.
+Last we tracked them, they were camped out near Minchally Block. Be careful-these aren't amateurs, they know their way around weapons.
 
 > Starts quest: **Bandit Extermination: Desert Eagle Recovery** (`11`).
 
 **Player Input Options**
 
-* I'll handle it. Anything else I need to know? — opens **p1.5** (`338`)
+* I'll handle it. Anything else I need to know? - opens **p1.5** (`338`)
 
 ---
 
@@ -114,8 +114,8 @@ Ah, you're back! Got those bandits sorted out?
 
 **Player Input Options**
 
-* Yes, I took down all 10 of them. The job's done. — opens **p2.1 - kill report** (`340`)
-* I took down all 10 of them. And while I was there, I managed to recover some of the stolen cargo—3 Desert Eagles and ammo. — opens **p2.2 - kill and cargo report** (`341`)
+* Yes, I took down all 10 of them. The job's done. - opens **p2.1 - kill report** (`340`)
+* I took down all 10 of them. And while I was there, I managed to recover some of the stolen cargo-3 Desert Eagles and ammo. - opens **p2.2 - kill and cargo report** (`341`)
 
 ---
 
@@ -167,7 +167,7 @@ Tell you what, I'll bump up the reward to 15,000 Grons. And hey, I might need so
 
 **NPC Text**
 
-Hold it right there. I don't do business with just anyone—especially not when it comes to firearms. You'll need an official Marksman License before we can talk. Get one, and maybe we'll have something to discuss.
+Hold it right there. I don't do business with just anyone-especially not when it comes to firearms. You'll need an official Marksman License before we can talk. Get one, and maybe we'll have something to discuss.
 
 **Player Input Options**
 
@@ -187,7 +187,7 @@ Hold it right there. I don't do business with just anyone—especially not when 
 
 **NPC Text**
 
-I run a legitimate business, and I don't associate with criminals. Your record says otherwise. Clean up your act, and maybe—just maybe—we can talk.
+I run a legitimate business, and I don't associate with criminals. Your record says otherwise. Clean up your act, and maybe-just maybe-we can talk.
 
 **Player Input Options**
 

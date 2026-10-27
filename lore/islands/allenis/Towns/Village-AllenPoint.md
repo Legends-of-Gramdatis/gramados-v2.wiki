@@ -1,4 +1,4 @@
-# 🏘️ Allen Point – Village Overview
+# 🏘️ Allen Point - Village Overview
 
 [Find on Dynmap](http://legends-of-gramdatis.com:8125/?worldname=world&mapname=flat&zoom=4&x=-1228&y=64&z=-1380)
 

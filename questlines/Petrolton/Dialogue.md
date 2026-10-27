@@ -24,7 +24,7 @@ This is horrible, there's no fish left in the back freezer! I won't be able to m
 
 **Player Input Options**
 
-* I can get some fish for you! (quest) — opens **elzou_fish** (`70`)
+* I can get some fish for you! (quest) - opens **elzou_fish** (`70`)
 * Sucks for you! (close)
 
 ---
@@ -93,7 +93,7 @@ Here... *hic* I found this somewhere... it's scary, I don't want it.
 
 **Player Input Options**
 
-* Thanks..? Oh, wait! The ID Card! (close) — runs `give @dp mts:ivv.idcard_cowboycosmic`
+* Thanks..? Oh, wait! The ID Card! (close) - runs `give @dp mts:ivv.idcard_cowboycosmic`
 
 ---
 
@@ -117,7 +117,7 @@ I'm hungry... could you spare me some food?
 
 **Player Input Options**
 
-* I could find something to feed you (quest) — opens **hobo_bread** (`79`)
+* I could find something to feed you (quest) - opens **hobo_bread** (`79`)
 * Sorry, I don't have anything right now... (close)
 
 ---
@@ -156,7 +156,7 @@ Help! The firefreaks are nearby
 
 **Player Input Options**
 
-* On it (quest) — opens **quest_test_ff_accept** (`214`)
+* On it (quest) - opens **quest_test_ff_accept** (`214`)
 * No way! (close)
 
 ---

@@ -38,7 +38,7 @@ Ah, I see you're back. What brings you here today? Still looking to expand your 
 
 **Player Input Options**
 
-* I'm interested in obtaining the Marksmanship License. — opens **p1.2 - Marksmanship License Presentation** (`238`)
+* I'm interested in obtaining the Marksmanship License. - opens **p1.2 - Marksmanship License Presentation** (`238`)
 
 ---
 
@@ -50,7 +50,7 @@ Ah, I see you're back. What brings you here today? Still looking to expand your 
 
 **NPC Text**
 
-Ah, the Marksmanship License—ML for short. It's a step up from the PDP and requires a steady hand and sharp focus. Since you've already got your PDP, you're eligible to start the process.
+Ah, the Marksmanship License-ML for short. It's a step up from the PDP and requires a steady hand and sharp focus. Since you've already got your PDP, you're eligible to start the process.
 
 First things first, you'll need to visit the War Museum at the Gramados Arsenal Factory. It's a place rich in history, and it will give you a solid understanding of the legacy and responsibilities that come with being a marksman. The curator there, Evelyn Marston, is well-versed in everything you'll need to know. Talk to her, and she'll guide you through the museum. Once you're done, she'll provide a recommendation letter to bring back to me.
 
@@ -99,8 +99,8 @@ Ah, @p, you're back! I hope your visit to the War Museum was enlightening. The A
 
 **Player Input Options**
 
-* It was fascinating, especially learning about the marksmen in our history. — opens **p2.2 - Asking recommendation letter** (`252`)
-* It was a good reminder of the responsibilities that come with handling a firearm. — opens **p2.2 - Asking recommendation letter** (`252`)
+* It was fascinating, especially learning about the marksmen in our history. - opens **p2.2 - Asking recommendation letter** (`252`)
+* It was a good reminder of the responsibilities that come with handling a firearm. - opens **p2.2 - Asking recommendation letter** (`252`)
 
 ---
 
@@ -116,7 +116,7 @@ I'm glad to hear that. Understanding the weight of our history and the responsib
 
 **Player Input Options**
 
-* Yes, here it is! — opens **p2.3 - Letter Reception** (`253`)
+* Yes, here it is! - opens **p2.3 - Letter Reception** (`253`)
 
 ---
 
@@ -157,7 +157,7 @@ Ah, welcome back {player}! I see you've completed your training at the Marksman'
 
 **Player Input Options**
 
-* It went well. I've honed my skills, and Darius was a great mentor. — opens **p3.2 - transition** (`267`)
+* It went well. I've honed my skills, and Darius was a great mentor. - opens **p3.2 - transition** (`267`)
 
 ---
 
@@ -173,7 +173,7 @@ That's great to hear. Darius doesn't praise just anyone, so if he's pleased with
 
 **Player Input Options**
 
-* What's next? — opens **p3.3 - transition** (`268`)
+* What's next? - opens **p3.3 - transition** (`268`)
 
 ---
 
@@ -185,11 +185,11 @@ That's great to hear. Darius doesn't praise just anyone, so if he's pleased with
 
 **NPC Text**
 
-Next, you'll be heading into the wilderness for a real test of your marksmanship—hunting. But not just any hunt; you'll be tracking a rare and elusive creature, the White Stag. Ranger Samuel, an expert in the area, will guide you through this next stage. It's a true test of patience, skill, and precision.
+Next, you'll be heading into the wilderness for a real test of your marksmanship-hunting. But not just any hunt; you'll be tracking a rare and elusive creature, the White Stag. Ranger Samuel, an expert in the area, will guide you through this next stage. It's a true test of patience, skill, and precision.
 
 **Player Input Options**
 
-* Where can I find Ranger Samuel? — opens **p3.4 - transition** (`269`)
+* Where can I find Ranger Samuel? - opens **p3.4 - transition** (`269`)
 
 ---
 
@@ -201,11 +201,11 @@ Next, you'll be heading into the wilderness for a real test of your marksmanship
 
 **NPC Text**
 
-Ranger Samuel is stationed in the middle of Pinoros Forest. It's a very thick pine forest on a hill in the south of Gramados Island. You'll need to take the road that leads to the southernmost point of the island. Along the way, you'll find a small picnic stop called Pinoros Picnic Stop where you can park. From there, follow the small hiking path that leads to the Pinoros Hunting Hut. It's a wooden hut in the forest equipped with the basics for hunters—just enough to sleep, cook, and enjoy a feast with what they've hunted. That's where you'll find Ranger Samuel, ready to get you started on your next challenge.
+Ranger Samuel is stationed in the middle of Pinoros Forest. It's a very thick pine forest on a hill in the south of Gramados Island. You'll need to take the road that leads to the southernmost point of the island. Along the way, you'll find a small picnic stop called Pinoros Picnic Stop where you can park. From there, follow the small hiking path that leads to the Pinoros Hunting Hut. It's a wooden hut in the forest equipped with the basics for hunters-just enough to sleep, cook, and enjoy a feast with what they've hunted. That's where you'll find Ranger Samuel, ready to get you started on your next challenge.
 
 **Player Input Options**
 
-* I understand. I'll make my way there and prove myself. — opens **p3.5 - Get hunting!** (`270`)
+* I understand. I'll make my way there and prove myself. - opens **p3.5 - Get hunting!** (`270`)
 
 ---
 
@@ -258,11 +258,11 @@ Excellent. I'll be here when you're done, eager to hear about your progress. Saf
 
 **NPC Text**
 
-Ah, welcome back! I've heard about your successful hunt from Ranger Samuel. Congratulations on bagging the White Stag—quite an impressive feat. Let's talk about your progress.
+Ah, welcome back! I've heard about your successful hunt from Ranger Samuel. Congratulations on bagging the White Stag-quite an impressive feat. Let's talk about your progress.
 
 **Player Input Options**
 
-* Thank you, Marcus. It was a challenge, but I managed. The stag's being prepared by the taxidermist as we speak. — opens **p4.2 - transition** (`284`)
+* Thank you, Marcus. It was a challenge, but I managed. The stag's being prepared by the taxidermist as we speak. - opens **p4.2 - transition** (`284`)
 
 ---
 
@@ -274,11 +274,11 @@ Ah, welcome back! I've heard about your successful hunt from Ranger Samuel. Cong
 
 **NPC Text**
 
-Good work. The White Stag isn't easy prey. You've shown great patience, precision, and control—all traits that define a true marksman. But your journey isn't over yet. There's another challenge ahead—one that tests your skill against the best in the region.
+Good work. The White Stag isn't easy prey. You've shown great patience, precision, and control-all traits that define a true marksman. But your journey isn't over yet. There's another challenge ahead-one that tests your skill against the best in the region.
 
 **Player Input Options**
 
-* What's next? — opens **p4.3 - transition** (`285`)
+* What's next? - opens **p4.3 - transition** (`285`)
 
 ---
 
@@ -290,11 +290,11 @@ Good work. The White Stag isn't easy prey. You've shown great patience, precisio
 
 **NPC Text**
 
-Every year, the Novskaya family hosts an exclusive shooting tournament at Suncrest Estate, their ancestral manor. It's more than just a competition—it's a tradition steeped in history. The tournament brings together marksmen from all over, and only those who can prove their worth make it to the top. This is your next step.
+Every year, the Novskaya family hosts an exclusive shooting tournament at Suncrest Estate, their ancestral manor. It's more than just a competition-it's a tradition steeped in history. The tournament brings together marksmen from all over, and only those who can prove their worth make it to the top. This is your next step.
 
 **Player Input Options**
 
-* A tournament? Sounds interesting. What's the goal? — opens **p4.4 - transition** (`286`)
+* A tournament? Sounds interesting. What's the goal? - opens **p4.4 - transition** (`286`)
 
 ---
 
@@ -306,11 +306,11 @@ Every year, the Novskaya family hosts an exclusive shooting tournament at Suncre
 
 **NPC Text**
 
-The goal is to score high—very high. Lord Novskaya himself will provide you with a gun, and the competition includes a series of challenging shots. You'll need to bring your A-game. Not only will you be tested on precision, but on your ability to handle pressure.
+The goal is to score high-very high. Lord Novskaya himself will provide you with a gun, and the competition includes a series of challenging shots. You'll need to bring your A-game. Not only will you be tested on precision, but on your ability to handle pressure.
 
 **Player Input Options**
 
-* Where exactly is Suncrest Estate? — opens **p4.5 - transition** (`287`)
+* Where exactly is Suncrest Estate? - opens **p4.5 - transition** (`287`)
 
 ---
 
@@ -322,11 +322,11 @@ The goal is to score high—very high. Lord Novskaya himself will provide you wi
 
 **NPC Text**
 
-Suncrest Estate is located on Farmiston Island, in the village of Novskaya, on the island's eastern side. To get there, take the Mirefall Bridge from Monsalac Island over to Farmiston Island. It's the first village you'll cross after the bridge. Don't miss the turn—the road to Novskaya Village is a small one on your left, just before the huge wheat farms. If you see the farms, you've gone too far.
+Suncrest Estate is located on Farmiston Island, in the village of Novskaya, on the island's eastern side. To get there, take the Mirefall Bridge from Monsalac Island over to Farmiston Island. It's the first village you'll cross after the bridge. Don't miss the turn-the road to Novskaya Village is a small one on your left, just before the huge wheat farms. If you see the farms, you've gone too far.
 
 **Player Input Options**
 
-* Got it. Sounds like an amazing place. — opens **p4.6 - transition** (`288`)
+* Got it. Sounds like an amazing place. - opens **p4.6 - transition** (`288`)
 
 ---
 
@@ -342,7 +342,7 @@ It certainly is. Once you arrive, seek out Lord Novskaya at the estate. He'll gi
 
 **Player Input Options**
 
-* Sounds like a challenge, but I'm ready. — opens **p4.7 - The tournament.** (`289`)
+* Sounds like a challenge, but I'm ready. - opens **p4.7 - The tournament.** (`289`)
 
 ---
 
@@ -421,7 +421,7 @@ Hmm... very good. I had a feeling you'd pull through, but it's always good to se
 
 **Player Input Options**
 
-* It was tough, especially the simulation. The robots didn't give me much breathing room. — opens **p6.2** (`321`)
+* It was tough, especially the simulation. The robots didn't give me much breathing room. - opens **p6.2** (`321`)
 
 ---
 
@@ -437,7 +437,7 @@ That's what it's designed for. To push you, test your limits, and see if you can
 
 **Player Input Options**
 
-* So what happens now? — opens **p6.3** (`322`)
+* So what happens now? - opens **p6.3** (`322`)
 
 ---
 
@@ -455,7 +455,7 @@ You've got a bright future ahead of you. There are a lot of folks who will be ke
 
 **Player Input Options**
 
-* And in the meantime? — opens **p6.4** (`323`)
+* And in the meantime? - opens **p6.4** (`323`)
 
 ---
 
@@ -471,7 +471,7 @@ In the meantime, get some rest. You've earned it. You can check out a few other 
 
 **Player Input Options**
 
-* Sounds like I should get ready. — opens **p6.5 - Fort Harbenshire: ML Conclusion** (`324`)
+* Sounds like I should get ready. - opens **p6.5 - Fort Harbenshire: ML Conclusion** (`324`)
 
 ---
 
@@ -493,7 +493,7 @@ Alright then, off you go. We'll be in touch soon. Don't be a stranger.
 
 Attached items:
 
-* 1 × `variedcommodities:blueprint` — **Personal Defense Permit 锂** — The Personal Defense Permit (PDP) is issued to responsible citizens who have demonstrated the need and capacity to carry small firearms for self-defense. With rising concerns for personal safety in both urban and rural areas, this permit grants individuals the right to protect themselves while also emphasizing the importance of responsible firearm handling and compliance with Gramados laws.
+* 1 × `variedcommodities:blueprint` - **Personal Defense Permit 锂** - The Personal Defense Permit (PDP) is issued to responsible citizens who have demonstrated the need and capacity to carry small firearms for self-defense. With rising concerns for personal safety in both urban and rural areas, this permit grants individuals the right to protect themselves while also emphasizing the importance of responsible firearm handling and compliance with Gramados laws.
 
 **Player Input Options**
 
@@ -518,7 +518,7 @@ Ah, welcome back {player}! I heard you performed exceptionally well in the tourn
 
 **Player Input Options**
 
-* Thanks, Marcus! It was intense, but I managed to hold my own. What's next on the agenda? — opens **p5.2** (`326`)
+* Thanks, Marcus! It was intense, but I managed to hold my own. What's next on the agenda? - opens **p5.2** (`326`)
 
 ---
 
@@ -534,7 +534,7 @@ Well, now that you've proven your skills in the tournament, it's time to prepare
 
 **Player Input Options**
 
-* Absolutely! What does the final exam entail? — opens **p5.3** (`327`)
+* Absolutely! What does the final exam entail? - opens **p5.3** (`327`)
 
 ---
 
@@ -550,7 +550,7 @@ You'll be heading to Fort Harbenshire. Captain Adrian Falkner will oversee your 
 
 **Player Input Options**
 
-* Sounds challenging! How should I prepare? — opens **p5.4** (`328`)
+* Sounds challenging! How should I prepare? - opens **p5.4** (`328`)
 
 ---
 
@@ -566,7 +566,7 @@ Make sure you're familiar with your equipment. You'll be given a Dragunov for th
 
 **Player Input Options**
 
-* Got it! Is there anything else I should know before I go? — opens **p5.5 - Completing the Tournament** (`329`)
+* Got it! Is there anything else I should know before I go? - opens **p5.5 - Completing the Tournament** (`329`)
 
 ---
 
@@ -600,10 +600,10 @@ Welcome to the War Museum at the Gramados Arsenal Factory! I'm Curator Evelyn Ma
 
 **Player Input Options**
 
-* Could you tell me more about the exhibits here? — opens **Exhibits presentation** (`241`)
-* What's the history behind this museum? — opens **history of the establishment** (`242`)
-* I'm here to learn about marksmanship. Can you guide me to the relevant exhibits? — opens **Ask about the quest** (`243`)
-* Talk — disabled
+* Could you tell me more about the exhibits here? - opens **Exhibits presentation** (`241`)
+* What's the history behind this museum? - opens **history of the establishment** (`242`)
+* I'm here to learn about marksmanship. Can you guide me to the relevant exhibits? - opens **Ask about the quest** (`243`)
+* Talk - disabled
 
 ---
 
@@ -676,9 +676,9 @@ Ah, I see you've taken the time to explore our exhibits. Gramados has a rich his
 
 **Player Input Options**
 
-* The exhibits were fascinating. I especially enjoyed learning about the marksmen's legacy. — opens **Post-visit satisfaction 1** (`245`)
-* It was impressive to see how much history is preserved here. — dialogue
-* The museum is well-curated. I appreciate the effort put into each exhibit. — dialogue
+* The exhibits were fascinating. I especially enjoyed learning about the marksmen's legacy. - opens **Post-visit satisfaction 1** (`245`)
+* It was impressive to see how much history is preserved here. - dialogue
+* The museum is well-curated. I appreciate the effort put into each exhibit. - dialogue
 
 ---
 
@@ -694,7 +694,7 @@ I'm glad to hear that. The marksmen of Gramados have played a crucial role in sh
 
 **Player Input Options**
 
-* It was impressive to see how much history is preserved here. — opens **Post-visit satisfaction 2** (`246`)
+* It was impressive to see how much history is preserved here. - opens **Post-visit satisfaction 2** (`246`)
 
 ---
 
@@ -710,7 +710,7 @@ Indeed, preserving our history helps us understand where we came from and how we
 
 **Player Input Options**
 
-* The museum is well-curated. I appreciate the effort put into each exhibit. — opens **Post-visit satisfaction 3** (`247`)
+* The museum is well-curated. I appreciate the effort put into each exhibit. - opens **Post-visit satisfaction 3** (`247`)
 
 ---
 
@@ -726,7 +726,7 @@ Thank you. We work hard to ensure that every piece tells a story, and that the l
 
 **Player Input Options**
 
-* I was told you might have something for me once I finished the tour? — opens **A little something for me** (`248`)
+* I was told you might have something for me once I finished the tour? - opens **A little something for me** (`248`)
 
 ---
 
@@ -742,7 +742,7 @@ Yes, of course. You've shown a keen interest in our history, which is exactly wh
 
 **Player Input Options**
 
-* Thank you, I appreciate it. — opens **Post-visit conclusion** (`249`)
+* Thank you, I appreciate it. - opens **Post-visit conclusion** (`249`)
 
 ---
 
@@ -779,7 +779,7 @@ Ah, you must be the one Marcus mentioned. @p, right? I've been expecting you. Wh
 
 **Player Input Options**
 
-* I'm here to learn the basics of aiming and shooting. — opens **p1.2 - getting started on aiming** (`255`)
+* I'm here to learn the basics of aiming and shooting. - opens **p1.2 - getting started on aiming** (`255`)
 
 ---
 
@@ -793,9 +793,9 @@ Ah, you must be the one Marcus mentioned. @p, right? I've been expecting you. Wh
 
 Good. Let's get started.
 
-We'll start with the basics. I'll give you a training gun to use during your practice. This isn't just about hitting a target; it's about understanding the fundamentals—stance, breathing, aim, and trigger control.
+We'll start with the basics. I'll give you a training gun to use during your practice. This isn't just about hitting a target; it's about understanding the fundamentals-stance, breathing, aim, and trigger control.
 
-Head over to the shooting range. Start with the simple targets—focus on getting comfortable with the gun and your aim. Once you've got that down, we'll move on to something a bit more challenging. I'll be here to guide you through it.
+Head over to the shooting range. Start with the simple targets-focus on getting comfortable with the gun and your aim. Once you've got that down, we'll move on to something a bit more challenging. I'll be here to guide you through it.
 
 **Player Input Options**
 
@@ -820,7 +820,7 @@ How's the training going? Ready for more?
 
 **Player Input Options**
 
-* I'm out of ammo. Could I get a new supply? — opens **t1.2** (`257`)
+* I'm out of ammo. Could I get a new supply? - opens **t1.2** (`257`)
 
 ---
 
@@ -838,7 +838,7 @@ No problem. I'll get you some more rounds. Just give me a moment.
 
 **Player Input Options**
 
-* Thank you! — disabled
+* Thank you! - disabled
 
 ---
 
@@ -859,7 +859,7 @@ Welcome back! How did the Precision Practice go?
 
 **Player Input Options**
 
-* I managed to shoot 16 targets at the Highland Shooting Range. — opens **p2.2 - recap and introduction to next step** (`259`)
+* I managed to shoot 16 targets at the Highland Shooting Range. - opens **p2.2 - recap and introduction to next step** (`259`)
 
 ---
 
@@ -896,7 +896,7 @@ Ah, you've returned the training gun. Thanks for taking care of that. How did th
 
 **Player Input Options**
 
-* I successfully shot 16 targets at the Highland Shooting Range and then practiced on robotic dummies from the tower. — opens **ch2 - concluding: transition 1** (`262`)
+* I successfully shot 16 targets at the Highland Shooting Range and then practiced on robotic dummies from the tower. - opens **ch2 - concluding: transition 1** (`262`)
 
 ---
 
@@ -912,7 +912,7 @@ Excellent work. It sounds like you're progressing well. The precision training i
 
 **Player Input Options**
 
-* I appreciate the feedback. What's next? — opens **ch2 - concluding: transition 2** (`263`)
+* I appreciate the feedback. What's next? - opens **ch2 - concluding: transition 2** (`263`)
 
 ---
 
@@ -928,7 +928,7 @@ Well, for now, this concludes your training here. You've done a good job with th
 
 **Player Input Options**
 
-* Understood. What should I do next? — opens **ch2 - concluding: transition 3** (`264`)
+* Understood. What should I do next? - opens **ch2 - concluding: transition 3** (`264`)
 
 ---
 
@@ -944,7 +944,7 @@ You should go back to Marcus Eldridge. He will guide you on the next chapter of 
 
 **Player Input Options**
 
-* Thank you, Darius. I'll head to Marcus Eldridge. — opens **ch2 - conclusion** (`265`)
+* Thank you, Darius. I'll head to Marcus Eldridge. - opens **ch2 - conclusion** (`265`)
 
 ---
 
@@ -976,7 +976,7 @@ Ah, you're here. Ready for your final challenge? This will be the culmination of
 
 **Player Input Options**
 
-* I'm ready. What's the plan? — dialogue
+* I'm ready. What's the plan? - dialogue
 
 ---
 
@@ -988,11 +988,11 @@ Ah, you're here. Ready for your final challenge? This will be the culmination of
 
 **NPC Text**
 
-You'll be tested on two areas: standard target shooting, and the hardest part—moving targets. Each section will require focus and a steady hand.
+You'll be tested on two areas: standard target shooting, and the hardest part-moving targets. Each section will require focus and a steady hand.
 
 **Player Input Options**
 
-* What kind of gun will I be using? — dialogue
+* What kind of gun will I be using? - dialogue
 
 ---
 
@@ -1004,11 +1004,11 @@ You'll be tested on two areas: standard target shooting, and the hardest part—
 
 **NPC Text**
 
-For this test, you'll be using the Dragunov. It's a reliable semi-automatic sniper rifle. Powerful, accurate—perfect for the long-distance and moving target sections. Treat it well.
+For this test, you'll be using the Dragunov. It's a reliable semi-automatic sniper rifle. Powerful, accurate-perfect for the long-distance and moving target sections. Treat it well.
 
 **Player Input Options**
 
-* Sounds good. How do I pass? — dialogue
+* Sounds good. How do I pass? - dialogue
 
 ---
 
@@ -1020,11 +1020,11 @@ For this test, you'll be using the Dragunov. It's a reliable semi-automatic snip
 
 **NPC Text**
 
-For the standard targets, you'll need to hit at least 10 out of 12. And for the moving targets—probably the toughest—you'll need at least 7 out of 10.
+For the standard targets, you'll need to hit at least 10 out of 12. And for the moving targets-probably the toughest-you'll need at least 7 out of 10.
 
 **Player Input Options**
 
-* Understood. Anything else I should know? — dialogue
+* Understood. Anything else I should know? - dialogue
 
 ---
 
@@ -1045,7 +1045,7 @@ How's the training going? Ready for more?
 
 **Player Input Options**
 
-* I'm out of ammo. Could I get a new supply? — opens **t2.2** (`331`)
+* I'm out of ammo. Could I get a new supply? - opens **t2.2** (`331`)
 
 ---
 
@@ -1080,13 +1080,13 @@ No problem. I'll get you some more rounds. Just give me a moment.
 
 **NPC Text**
 
-Ah, there you are {player}! I've been expecting you. Ready to put those skills to the test? Out here, it's just you, the wilderness, and the hunt. The White Stag is no ordinary game—legend has it that it's elusive, almost ghostly. But with the right tool, you might just be able to catch it.
+Ah, there you are {player}! I've been expecting you. Ready to put those skills to the test? Out here, it's just you, the wilderness, and the hunt. The White Stag is no ordinary game-legend has it that it's elusive, almost ghostly. But with the right tool, you might just be able to catch it.
 
 **Player Input Options**
 
-* Sounds like a real challenge. What's the plan? — opens **p1.1 - Gun presentation** (`272`)
-* Can you tell me more about the area? — dialogue
-* What kind of gun will I be using? — dialogue
+* Sounds like a real challenge. What's the plan? - opens **p1.1 - Gun presentation** (`272`)
+* Can you tell me more about the area? - dialogue
+* What kind of gun will I be using? - dialogue
 
 ---
 
@@ -1098,11 +1098,11 @@ Ah, there you are {player}! I've been expecting you. Ready to put those skills t
 
 **NPC Text**
 
-First, you'll need the right rifle for the job. I've got something special for you—this is a Dragunov. It's a semi-automatic sniper rifle, designed for precision at medium to long range. Perfect for spotting and taking down the Stag without getting too close and spooking it. The 7.62×54mmR round packs a punch, so aim steady and make your shot count.
+First, you'll need the right rifle for the job. I've got something special for you-this is a Dragunov. It's a semi-automatic sniper rifle, designed for precision at medium to long range. Perfect for spotting and taking down the Stag without getting too close and spooking it. The 7.62×54mmR round packs a punch, so aim steady and make your shot count.
 
 **Player Input Options**
 
-* Got it. Where should I start looking? — opens **p1.2 - White stag: where?** (`273`)
+* Got it. Where should I start looking? - opens **p1.2 - White stag: where?** (`273`)
 
 ---
 
@@ -1118,7 +1118,7 @@ The White Stag roams deep within the Pinoros Forest. You'll need to be patient a
 
 **Player Input Options**
 
-* Understood. I won't let it slip away. — opens **p1.3 - Getting started!** (`274`)
+* Understood. I won't let it slip away. - opens **p1.3 - Getting started!** (`274`)
 
 ---
 
@@ -1154,7 +1154,7 @@ Back already? How's the hunt going?
 
 **Player Input Options**
 
-* I'm out of ammo. Can I get more? — opens **t1.1 - ammo supply 2** (`276`)
+* I'm out of ammo. Can I get more? - opens **t1.1 - ammo supply 2** (`276`)
 
 ---
 
@@ -1193,7 +1193,7 @@ Ah, you're back! Thanks for returning the hunting gun. I hope the hunt went well
 
 **Player Input Options**
 
-* Yes, I did. It was quite a challenge, but I got it. — opens **p2.1 - Return** (`278`)
+* Yes, I did. It was quite a challenge, but I got it. - opens **p2.1 - Return** (`278`)
 
 ---
 
@@ -1236,7 +1236,7 @@ Welcome to my workshop! What can I do for you today?
 
 **Player Input Options**
 
-* I have a White Stag carcass that needs to be preserved. Can you help with that? — opens **p1.1 - welcome** (`280`)
+* I have a White Stag carcass that needs to be preserved. Can you help with that? - opens **p1.1 - welcome** (`280`)
 
 ---
 
@@ -1252,7 +1252,7 @@ Ah, a White Stag! That's quite a catch. I can certainly take care of that for yo
 
 **Player Input Options**
 
-* Great. How long will it take to finish? — opens **p1.2 - welcome** (`281`)
+* Great. How long will it take to finish? - opens **p1.2 - welcome** (`281`)
 
 ---
 
@@ -1285,11 +1285,11 @@ Typically, it takes a few days to properly process and mount the stag. Once it's
 
 **NPC Text**
 
-Ah, you must be the contestant Marcus spoke so highly of. Welcome to Suncrest Estate. You've arrived just in time for the tournament. We host this event every year for marksmen like yourself—those looking to prove their skills and earn some recognition. But I assure you, this competition is no easy feat.
+Ah, you must be the contestant Marcus spoke so highly of. Welcome to Suncrest Estate. You've arrived just in time for the tournament. We host this event every year for marksmen like yourself-those looking to prove their skills and earn some recognition. But I assure you, this competition is no easy feat.
 
 **Player Input Options**
 
-* I'm ready for the challenge. What can you tell me about the tournament? — opens **p1.2 - tournament goal** (`291`)
+* I'm ready for the challenge. What can you tell me about the tournament? - opens **p1.2 - tournament goal** (`291`)
 
 ---
 
@@ -1301,11 +1301,11 @@ Ah, you must be the contestant Marcus spoke so highly of. Welcome to Suncrest Es
 
 **NPC Text**
 
-Straight to the point, I see. Good. The tournament will consist of several rounds of target shooting, each testing different aspects of marksmanship—precision, speed, and accuracy over varying distances. Each target has a different score depending on difficulty. The more difficult, the more rewarding. Achieve a high score, and you'll gain more than just the respect of your peers.
+Straight to the point, I see. Good. The tournament will consist of several rounds of target shooting, each testing different aspects of marksmanship-precision, speed, and accuracy over varying distances. Each target has a different score depending on difficulty. The more difficult, the more rewarding. Achieve a high score, and you'll gain more than just the respect of your peers.
 
 **Player Input Options**
 
-* And the rifle I'll be using? — opens **p1.3 - gun description** (`292`)
+* And the rifle I'll be using? - opens **p1.3 - gun description** (`292`)
 
 ---
 
@@ -1321,7 +1321,7 @@ Ah, yes. You'll be using an M14, a fine piece of craftsmanship. This semi-automa
 
 **Player Input Options**
 
-* I appreciate the opportunity, Lord Novskaya. I'll do my best. — opens **p1.4 - good luck!** (`293`)
+* I appreciate the opportunity, Lord Novskaya. I'll do my best. - opens **p1.4 - good luck!** (`293`)
 
 ---
 
@@ -1333,7 +1333,7 @@ Ah, yes. You'll be using an M14, a fine piece of craftsmanship. This semi-automa
 
 **NPC Text**
 
-Good. I expect nothing less. Remember, it's not just about your shooting skill—it's about focus and control. Keep your composure and make each shot count. When you're finished, return to me and we'll see how you fared. May your aim be steady and true.
+Good. I expect nothing less. Remember, it's not just about your shooting skill-it's about focus and control. Keep your composure and make each shot count. When you're finished, return to me and we'll see how you fared. May your aim be steady and true.
 
 **Player Input Options**
 
@@ -1358,7 +1358,7 @@ Back so soon? Have you finished your round?
 
 **Player Input Options**
 
-* Actually, I've run out of ammo. Is there any way I can get some more? — opens **t1.2 - ammo supply** (`295`)
+* Actually, I've run out of ammo. Is there any way I can get some more? - opens **t1.2 - ammo supply** (`295`)
 
 ---
 
@@ -1370,7 +1370,7 @@ Back so soon? Have you finished your round?
 
 **NPC Text**
 
-Ah, I see. Shooting can deplete your resources quickly, especially under pressure. I can provide you with an extra box of ammunition. Just be sure to use it wisely—every shot counts in this tournament.
+Ah, I see. Shooting can deplete your resources quickly, especially under pressure. I can provide you with an extra box of ammunition. Just be sure to use it wisely-every shot counts in this tournament.
 
 > Starts quest: **Ammo Refill** (`91`).
 
@@ -1398,8 +1398,8 @@ Eli isn't known for his grace in defeat. I wouldn't be surprised if he sulks in 
 
 **Player Input Options**
 
-* Thank you, Lord Novskaya! I appreciate the opportunity to compete. — opens **p2.2.1 - continue!** (`298`)
-* I'm glad to have performed well, but I hope Eli doesn't take it too hard. — opens **p2.2.2 - Eli** (`299`)
+* Thank you, Lord Novskaya! I appreciate the opportunity to compete. - opens **p2.2.1 - continue!** (`298`)
+* I'm glad to have performed well, but I hope Eli doesn't take it too hard. - opens **p2.2.2 - Eli** (`299`)
 
 ---
 
@@ -1452,7 +1452,7 @@ Ah, you must be the candidate Marcus Eldridge sent. Welcome to Fort Harbenshire.
 
 **Player Input Options**
 
-* That's right. I've come for the final test. — opens **p1.2** (`306`)
+* That's right. I've come for the final test. - opens **p1.2** (`306`)
 
 ---
 
@@ -1468,7 +1468,7 @@ Good. You've made it this far, but the real challenge is just beginning. Fort Ha
 
 **Player Input Options**
 
-* What can I expect? — opens **p1.3** (`307`)
+* What can I expect? - opens **p1.3** (`307`)
 
 ---
 
@@ -1484,7 +1484,7 @@ We've set up a multi-phase exam. First, I want to see how you handle precision a
 
 **Player Input Options**
 
-* Sounds intense. — opens **p1.4** (`308`)
+* Sounds intense. - opens **p1.4** (`308`)
 
 ---
 
@@ -1502,7 +1502,7 @@ Inside the keep, you'll find the range. Once you're ready, step in and take your
 
 **Player Input Options**
 
-* Got it. I'll head to the range. — opens **p1.5 First Arrival at Fort Harbenshire** (`309`)
+* Got it. I'll head to the range. - opens **p1.5 First Arrival at Fort Harbenshire** (`309`)
 
 ---
 
@@ -1516,7 +1516,7 @@ Inside the keep, you'll find the range. Once you're ready, step in and take your
 
 Before you go, take this Dragunov rifle.
 
-It's a good piece—capable of long-range accuracy. Make sure you give it your best shot. We need to see what you're made of before we move on to the next step of your exam.
+It's a good piece-capable of long-range accuracy. Make sure you give it your best shot. We need to see what you're made of before we move on to the next step of your exam.
 
 Once you're done at the range, I'll brief you on the next part of your exam. Remember, focus on your shooting, and don't get distracted. I expect you to perform well. Now go on, and make sure you hit the targets!
 
@@ -1542,7 +1542,7 @@ Finished already?
 
 **Player Input Options**
 
-* Not quite. I'm running low on ammo, though. — opens **t1.2** (`311`)
+* Not quite. I'm running low on ammo, though. - opens **t1.2** (`311`)
 
 ---
 
@@ -1558,7 +1558,7 @@ Running low? You haven't even finished the first phase, and you're asking for mo
 
 **Player Input Options**
 
-* Just need a bit more to wrap up the practice. — opens **t1.3** (`312`)
+* Just need a bit more to wrap up the practice. - opens **t1.3** (`312`)
 
 ---
 
@@ -1597,7 +1597,7 @@ Alright, now that you've had some practice at the range, it's time for the next 
 
 **Player Input Options**
 
-* How do I start the simulation? — opens **p2.2** (`314`)
+* How do I start the simulation? - opens **p2.2** (`314`)
 
 ---
 
@@ -1613,7 +1613,7 @@ Simple. Just interact with Guardian-RX once you get there, and the simulation wi
 
 **Player Input Options**
 
-* What kind of weapons do I have for this? — opens **p2.3 Instructions for Final Exam** (`315`)
+* What kind of weapons do I have for this? - opens **p2.3 Instructions for Final Exam** (`315`)
 
 ---
 
@@ -1652,7 +1652,7 @@ So... how do you think it went out there? I won't lie, that was no walk in the p
 
 **Player Input Options**
 
-* It was intense, but I managed. I'm just hoping it was enough. — opens **p3.2** (`317`)
+* It was intense, but I managed. I'm just hoping it was enough. - opens **p3.2** (`317`)
 
 ---
 
@@ -1668,7 +1668,7 @@ That'll be for the results to say. Speaking of which, I'm not authorized to reve
 
 **Player Input Options**
 
-* Got it. Anything else? — opens **p3.3** (`318`)
+* Got it. Anything else? - opens **p3.3** (`318`)
 
 ---
 
@@ -1680,11 +1680,11 @@ That'll be for the results to say. Speaking of which, I'm not authorized to reve
 
 **NPC Text**
 
-Yeah, about the stuff you picked up—ammo, medkits, energy drinks... you can keep all of that. Consider it a parting gift from the fort. You'll need it more than we do, I reckon.
+Yeah, about the stuff you picked up-ammo, medkits, energy drinks... you can keep all of that. Consider it a parting gift from the fort. You'll need it more than we do, I reckon.
 
 **Player Input Options**
 
-* Thanks. I'll make good use of it. — opens **p3.4 Debrief with Captain Adrian Falkner** (`319`)
+* Thanks. I'll make good use of it. - opens **p3.4 Debrief with Captain Adrian Falkner** (`319`)
 
 ---
 

@@ -15,7 +15,7 @@
 
 **Objective**
 
-* Collect 1 × `variedcommodities:letter` — **Gun Owning Papers** — Allows you to buy pistols
+* Collect 1 × `variedcommodities:letter` - **Gun Owning Papers** - Allows you to buy pistols
 * Required items are kept when the quest completes.
 
 **Completion**
@@ -30,8 +30,8 @@ Here are the tokens.
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:coin_emerald` — **Gun Token** — Available for: pistols
-  * 5 × `variedcommodities:coin_diamond` — **Ammo Token**
+  * 1 × `variedcommodities:coin_emerald` - **Gun Token** - Available for: pistols
+  * 5 × `variedcommodities:coin_diamond` - **Ammo Token**
 * XP: 0
 
 **Repeatability**
@@ -52,7 +52,7 @@ Here are the tokens.
 
 **Objective**
 
-* Collect 1 × `variedcommodities:letter` — **Gun Owning Papers** — Allows you to buy light-rifles
+* Collect 1 × `variedcommodities:letter` - **Gun Owning Papers** - Allows you to buy light-rifles
 * Required items are kept when the quest completes.
 
 **Completion**
@@ -67,8 +67,8 @@ Here are the tokens.
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:coin_emerald` — **Gun Token** — Available for: light-rifles
-  * 5 × `variedcommodities:coin_diamond` — **Ammo Token**
+  * 1 × `variedcommodities:coin_emerald` - **Gun Token** - Available for: light-rifles
+  * 5 × `variedcommodities:coin_diamond` - **Ammo Token**
 * XP: 0
 
 **Repeatability**
@@ -89,7 +89,7 @@ Here are the tokens.
 
 **Objective**
 
-* Collect 1 × `variedcommodities:letter` — **Gun Owning Papers** — Allows you to buy shotguns
+* Collect 1 × `variedcommodities:letter` - **Gun Owning Papers** - Allows you to buy shotguns
 * Required items are kept when the quest completes.
 
 **Completion**
@@ -104,8 +104,8 @@ Here are the tokens.
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:coin_emerald` — **Gun Token** — Available for: shotguns
-  * 5 × `variedcommodities:coin_diamond` — **Ammo Token**
+  * 1 × `variedcommodities:coin_emerald` - **Gun Token** - Available for: shotguns
+  * 5 × `variedcommodities:coin_diamond` - **Ammo Token**
 * XP: 0
 
 **Repeatability**

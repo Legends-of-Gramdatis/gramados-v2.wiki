@@ -28,7 +28,7 @@ I’ve reached the Gramados Island Hiring Agency. I should talk to the Hiring Ma
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:money` — **Money** — 10G
+  * 1 × `variedcommodities:money` - **Money** - 10G
 * XP: 0
 
 **Repeatability**
@@ -69,7 +69,7 @@ I’ve arrived at the Greenfield Island Hiring Agency. Now I should speak with t
 **Reward**
 
 * Items:
-  * 1 × `variedcommodities:money` — **Money** — 10G
+  * 1 × `variedcommodities:money` - **Money** - 10G
 * XP: 0
 
 **Repeatability**

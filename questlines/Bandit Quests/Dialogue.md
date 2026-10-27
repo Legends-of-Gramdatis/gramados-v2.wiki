@@ -19,7 +19,7 @@ Phellow friend, Yesturday the frekin Police jailed my brother for a stoler burge
 
 **Player Input Options**
 
-* Yes. Go for it. — opens **police kill 10 1 quest** (`30`)
+* Yes. Go for it. - opens **police kill 10 1 quest** (`30`)
 * No thank you.
 
 ---

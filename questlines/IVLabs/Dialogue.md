@@ -25,7 +25,7 @@ I've gots a lotta paperwork ahead of me, after losing my company ID card...
 
 **Player Input Options**
 
-* I could help you find it! (quest) — opens **rd_quest** (`76`)
+* I could help you find it! (quest) - opens **rd_quest** (`76`)
 * Too bad, I hope you can get a new one quick. (close)
 
 ---
@@ -74,7 +74,7 @@ You'd do that 'fer me? That's mighty kind! I reckon I'd last had it 'round Petro
 **Player Input Options**
 
 * Right away! (close)
-* Talk — disabled
+* Talk - disabled
 
 ---
 
@@ -123,8 +123,8 @@ I got a few more favors for ya, if you're willin' and feelin' right kindly.
 
 **Player Input Options**
 
-* Kill 10 Mafia Lakeys (quest) — opens **rd_favors_mafiakill** (`83`)
-* Get 1x Red Port Wine & 1x Root Beer (quest) — opens **rd_favors_alachol** (`84`)
+* Kill 10 Mafia Lakeys (quest) - opens **rd_favors_mafiakill** (`83`)
+* Get 1x Red Port Wine & 1x Root Beer (quest) - opens **rd_favors_alachol** (`84`)
 * Yeesh, maybe later (close)
 
 ---
@@ -237,9 +237,9 @@ What can I help you with?
 
 **Player Input Options**
 
-* Can I buy my vehicle with different parts equipped? — opens **sr_engines** (`87`)
-* What paintjobs are available? — opens **sr_paint** (`89`)
-* How does pricing work? — opens **sr_pricing** (`93`)
+* Can I buy my vehicle with different parts equipped? - opens **sr_engines** (`87`)
+* What paintjobs are available? - opens **sr_paint** (`89`)
+* How does pricing work? - opens **sr_pricing** (`93`)
 * Nothing (close)
 
 ---
@@ -262,8 +262,8 @@ During the purchase of any IVLabs vehicle, you can choose to have it equipped wi
 
 **Player Input Options**
 
-* Oh, okay — opens **sr_menu** (`86`)
-* What if I install an aftermarket part? — opens **sr_engines_aftermarket** (`88`)
+* Oh, okay - opens **sr_menu** (`86`)
+* What if I install an aftermarket part? - opens **sr_engines_aftermarket** (`88`)
 
 ---
 
@@ -285,7 +285,7 @@ Should your vehicle require repair or replacement, the parts listed in the vehic
 
 **Player Input Options**
 
-* Oh, okay — opens **sr_menu** (`86`)
+* Oh, okay - opens **sr_menu** (`86`)
 
 ---
 
@@ -307,7 +307,7 @@ If wool carpet is shown on top of a block, that skin is a two tone color.
 
 **Player Input Options**
 
-* Oh, okay — opens **sr_menu** (`86`)
+* Oh, okay - opens **sr_menu** (`86`)
 
 ---
 
@@ -327,8 +327,8 @@ How can I help you?
 
 **Player Input Options**
 
-* Why are some parts not for sale? — opens **cm_blocked** (`92`)
-* Why do some of the seller NPCs have asterisks? — dialogue
+* Why are some parts not for sale? - opens **cm_blocked** (`92`)
+* Why do some of the seller NPCs have asterisks? - dialogue
 * No thanks (close)
 
 ---
@@ -355,7 +355,7 @@ Often times though, it's likely just restricted for certain jobs due to abusabil
 
 **Player Input Options**
 
-* Oh, okay — opens **cm_menu** (`91`)
+* Oh, okay - opens **cm_menu** (`91`)
 
 ---
 
@@ -375,7 +375,7 @@ The vehicle's base price accounts for its immediate stock engine option, althoug
 
 **Player Input Options**
 
-* Oh, okay — opens **sr_menu** (`86`)
+* Oh, okay - opens **sr_menu** (`86`)
 
 ---
 
@@ -397,7 +397,7 @@ This is used in MSRP pricing to indicate that these parts cannot be included in 
 
 **Player Input Options**
 
-* Oh, okay — opens **cm_menu** (`91`)
+* Oh, okay - opens **cm_menu** (`91`)
 
 ---
 
@@ -418,8 +418,8 @@ Howdy, there. I'm right sorry I can't help ya now, I'm plum busy at the moment. 
 
 **Player Input Options**
 
-* Who are you? (meet) — opens **rd_intro_whoareyou** (`655`)
-* You look troubled... (quest) — opens **rd_start** (`74`)
+* Who are you? (meet) - opens **rd_intro_whoareyou** (`655`)
+* You look troubled... (quest) - opens **rd_start** (`74`)
 * Goodbye (close)
 
 ---
@@ -438,7 +438,7 @@ I'm the manager of this here Atlas Motors Dealership! We take pride in our cars 
 
 **Player Input Options**
 
-* Ah, interesting! (continue) — opens **rd_intro_alt** (`657`)
+* Ah, interesting! (continue) - opens **rd_intro_alt** (`657`)
 
 ---
 
@@ -459,8 +459,8 @@ What else brings 'ya to me?
 
 **Player Input Options**
 
-* Wait... who are you again? (dialog) — opens **rd_intro_whoareyou** (`655`)
-* You look troubled... (quest) — opens **rd_start** (`74`)
+* Wait... who are you again? (dialog) - opens **rd_intro_whoareyou** (`655`)
+* You look troubled... (quest) - opens **rd_start** (`74`)
 * Goodbye (close)
 
 ---

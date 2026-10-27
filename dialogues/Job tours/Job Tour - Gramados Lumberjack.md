@@ -39,12 +39,12 @@ Back again, eh? Ask me anything about your work as a lumberjack. I’ll keep it 
 
 **Player Input Options**
 
-* Where can I plant saplings? — opens **qna Get Saplings** (`576`)
-* How do I sell logs? — opens **qna Sell Logs** (`574`)
-* What crates can I use? — opens **qna Crates for Logs** (`575`)
-* Where do I get saplings? — opens **qna Get Saplings** (`576`)
-* Where do I buy tools? — opens **qna Buy Tools** (`577`)
-* [Other questions] — opens **Lumberjack Questions 2** (`572`)
+* Where can I plant saplings? - opens **qna Get Saplings** (`576`)
+* How do I sell logs? - opens **qna Sell Logs** (`574`)
+* What crates can I use? - opens **qna Crates for Logs** (`575`)
+* Where do I get saplings? - opens **qna Get Saplings** (`576`)
+* Where do I buy tools? - opens **qna Buy Tools** (`577`)
+* [Other questions] - opens **Lumberjack Questions 2** (`572`)
 
 ---
 
@@ -60,9 +60,9 @@ Back again, eh? Ask me anything about your work as a lumberjack. I’ll keep it 
 
 **Player Input Options**
 
-* What do I do with shears? — opens **qna Use Shears** (`578`)
-* What are the quads for? — opens **qna Quads** (`579`)
-* Can I make planks? — opens **qna Planks** (`580`)
+* What do I do with shears? - opens **qna Use Shears** (`578`)
+* What are the quads for? - opens **qna Quads** (`579`)
+* Can I make planks? - opens **qna Planks** (`580`)
 * That's all, thanks.
 
 ---
@@ -81,8 +81,8 @@ Just follow the path north into Pinoros Forest - that’s your lumber field.
 
 **Player Input Options**
 
-* Got it. Back to my questions. — dialogue
-* Got it. Back to my questions. — opens **Lumberjack Questions 1** (`571`)
+* Got it. Back to my questions. - dialogue
+* Got it. Back to my questions. - opens **Lumberjack Questions 1** (`571`)
 
 ---
 
@@ -100,8 +100,8 @@ Speak to the Stock Manager while holding your crate, and he’ll sell its conten
 
 **Player Input Options**
 
-* What crates can I use? — opens **qna Crates for Logs** (`575`)
-* ot it. Back to my questions. — opens **Lumberjack Questions 1** (`571`)
+* What crates can I use? - opens **qna Crates for Logs** (`575`)
+* ot it. Back to my questions. - opens **Lumberjack Questions 1** (`571`)
 
 ---
 
@@ -119,7 +119,7 @@ You can place and pick them up anywhere - they keep their contents and are reusa
 
 **Player Input Options**
 
-* Got it. Back to my questions. — opens **Lumberjack Questions 1** (`571`)
+* Got it. Back to my questions. - opens **Lumberjack Questions 1** (`571`)
 
 ---
 
@@ -137,8 +137,8 @@ Remember: some trees need to be planted in 2x2 formations.
 
 **Player Input Options**
 
-* What do I do left over saplings? — opens **qna Use Shears** (`578`)
-* Got it. Back to my questions. — opens **Lumberjack Questions 1** (`571`)
+* What do I do left over saplings? - opens **qna Use Shears** (`578`)
+* Got it. Back to my questions. - opens **Lumberjack Questions 1** (`571`)
 
 ---
 
@@ -156,8 +156,8 @@ He’s got axes, shears, ladders, scaffolds - everything you need.
 
 **Player Input Options**
 
-* What do I do with shears? — opens **qna Use Shears** (`578`)
-* Got it. Back to my questions. — opens **Lumberjack Questions 1** (`571`)
+* What do I do with shears? - opens **qna Use Shears** (`578`)
+* Got it. Back to my questions. - opens **Lumberjack Questions 1** (`571`)
 
 ---
 
@@ -175,7 +175,7 @@ You can sell the leaves and leftover saplings at the leaf recycling machine in t
 
 **Player Input Options**
 
-* Got it. Back to my questions. — opens **Lumberjack Questions 1** (`571`)
+* Got it. Back to my questions. - opens **Lumberjack Questions 1** (`571`)
 
 ---
 
@@ -193,8 +193,8 @@ Refuel them with a jerrycan - that’s your responsibility.
 
 **Player Input Options**
 
-* Talk — dialogue
-* Got it. Back to my questions. — opens **Lumberjack Questions 1** (`571`)
+* Talk - dialogue
+* Got it. Back to my questions. - opens **Lumberjack Questions 1** (`571`)
 
 ---
 
@@ -212,4 +212,4 @@ Planks can’t even be crafted here, so don’t waste your time.
 
 **Player Input Options**
 
-* Got it. Back to my questions. — opens **Lumberjack Questions 1** (`571`)
+* Got it. Back to my questions. - opens **Lumberjack Questions 1** (`571`)

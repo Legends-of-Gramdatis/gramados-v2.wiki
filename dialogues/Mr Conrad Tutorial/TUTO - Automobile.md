@@ -9,17 +9,17 @@ Ah, you want to know about vehicles in Gramados! Cars are not just a way to get 
 **Player Input Options**
 
 * How do I buy a car?
-  → **387 — p1 - How do I buy a car?**
+  → **387 - p1 - How do I buy a car?**
 * What types of vehicles are available?
-  → **389 — p2 - What types of vehicles are available?**
+  → **389 - p2 - What types of vehicles are available?**
 * What should I know about fuel and maintenance?
-  → **391 — p3 - What should I know about fuel and maintenance?**
+  → **391 - p3 - What should I know about fuel and maintenance?**
 * Tell me about trucks and truck stops.
-  → **392 — p4 - Tell me about trucks and truck stops.**
+  → **392 - p4 - Tell me about trucks and truck stops.**
 * What is Trin, and why is it special?
-  → **393 — p5 - What is Trin, and why is it special?**
+  → **393 - p5 - What is Trin, and why is it special?**
 * Back to Tutorial Overview
-  → **349 — p0.4**
+  → **349 - p0.4**
 
 ---
 
@@ -42,11 +42,11 @@ Whatever your choice, make sure to pick a vehicle that suits your needs. From af
 **Player Input Options**
 
 * What paperwork do I need?
-  → **388 — p1.1 - What paperwork do I need?**
+  → **388 - p1.1 - What paperwork do I need?**
 * How do I find the Drabus Strip dealership?
   → **Unlinked target (`Dialog: -1`)**
 * Back to Automobile Overview
-  → **386 — p0 - Automobile**
+  → **386 - p0 - Automobile**
 
 ---
 
@@ -63,7 +63,7 @@ When you buy a new car, paperwork is optional but highly recommended. Just be aw
 **Player Input Options**
 
 * Back to How to Buy a Car
-  → **387 — p1 - How do I buy a car?**
+  → **387 - p1 - How do I buy a car?**
 
 ---
 
@@ -97,11 +97,11 @@ If you're buying a Trin car, you can customize it using the Trin Online Configur
 **Player Input Options**
 
 * What is the Trin Configurator?
-  → **390 — p2.1 - What is the Trin Configurator?**
+  → **390 - p2.1 - What is the Trin Configurator?**
 * What about trucks specifically?
-  → **392 — p4 - Tell me about trucks and truck stops.**
+  → **392 - p4 - Tell me about trucks and truck stops.**
 * Back to Automobile Overview
-  → **386 — p0 - Automobile**
+  → **386 - p0 - Automobile**
 
 ---
 
@@ -118,7 +118,7 @@ If you decide to go with Trin, you'll enjoy a personalized experience that no ot
 **Player Input Options**
 
 * Back to What Types of Vehicles Are Available
-  → **389 — p2 - What types of vehicles are available?**
+  → **389 - p2 - What types of vehicles are available?**
 
 ---
 
@@ -147,7 +147,7 @@ If no garage owners are online, you can request a staff member to assist, but it
 **Player Input Options**
 
 * Back to Automobile Overview
-  → **386 — p0 - Automobile**
+  → **386 - p0 - Automobile**
 
 ---
 
@@ -166,7 +166,7 @@ If you're serious about trucking, these stops will be your go-to locations for e
 **Player Input Options**
 
 * Back to Automobile Overview
-  → **386 — p0 - Automobile**
+  → **386 - p0 - Automobile**
 
 ---
 
@@ -183,7 +183,7 @@ When you buy a Trin car, you can use the Trin Online Configurator to create a ve
 **Player Input Options**
 
 * Back to Automobile Overview
-  → **386 — p0 - Automobile**
+  → **386 - p0 - Automobile**
 
 ---
 
