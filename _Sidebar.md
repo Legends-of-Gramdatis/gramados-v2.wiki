@@ -11,7 +11,7 @@ Lore
   * Gramadosian Archipelago 
     * [Gramados Island](Island-Gramados)
     * [Solterra Island](Island-Solterra)
-    * [Foréval Island](Island-Foréval)
+    * [Foréval Island](Island-Foréval-history)
     * [Rivetshore Island](Island-Rivetshore)
     * [Farmiston Island](Island-Farmiston)
     * [Monsalac Island](Island-Monsalac)
